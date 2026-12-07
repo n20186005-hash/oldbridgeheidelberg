@@ -419,9 +419,10 @@
     "ctaHint": "with distances, entry info & visitor tips"
   },
   "attractions": {
+    "areas": {"oldtown": "Old Town and Castle Hill", "north": "North bank and Heiligenberg", "outer": "Other Heidelberg districts and hills", "daytrip": "Day trips from Heidelberg"},
     "meta": {
-      "title": "Things to Do in Heidelberg: Top Attractions & Tips 2026",
-      "description": "The best attractions in Heidelberg at a glance: Heidelberg Castle, Königstuhl, Philosophers' Walk, Old Town & more – with distances from the Old Bridge and visitor tips."
+      "title": "Heidelberg Attractions Near the Old Bridge",
+      "description": "Explore Heidelberg sights near the Old Bridge, from Old Town and the Neckar to museums and hilltop viewpoints. Find maps and visit tips."
     },
     "badge": "Heidelberg Travel Guide",
     "title": "Top Things to Do in Heidelberg Around the Old Bridge",
@@ -644,7 +645,40 @@
   "accessibility": { "language": "Switch language", "theme": "Toggle theme", "closeGallery": "Close gallery", "previousPhoto": "Previous photo", "nextPhoto": "Next photo", "photoAltSuffix": "Old Bridge Heidelberg, Germany", "galleryFallback": "Old Bridge Heidelberg", "cookieToggle": "Change cookie setting: {label}", "mapFrame": "Google Maps – Old Bridge Heidelberg" },
   "siteUi": { "since": "Since 1284", "notFoundTitle": "Page not found", "notFoundText": "This address is unavailable.", "notFoundHome": "Back to home" },
   "moreSights": [ { "slug": "brueckentor", "name": "Bridge Gate", "distance": "At the bridge", "desc": "Historic gate towers overlooking the Neckar." }, { "slug": "brueckenaffe", "name": "Heidelberg Bridge Monkey", "distance": "By the gate", "desc": "The famous bronze sculpture beside the Old Bridge entrance." }, { "slug": "jesuitenkirche", "name": "Jesuit Church", "distance": "Old Town", "desc": "A light-filled Baroque church near University Square." }, { "slug": "studentenkarzer", "name": "Student Jail", "distance": "University Quarter", "desc": "Historic detention rooms covered in student drawings." } ],
+  "nearbyAttractions": {
+    "photos": "Photos of the site",
+    "title": "Explore nearby",
+    "all": "Browse all nearby attractions",
+    "about": "About {name}",
+    "directions": "Find {name} on Google Maps"
+  },
   "guideUi": {
+    "kind": "Type of attraction",
+    "area": "Area",
+    "visitorNotes": "Read the visitor notes",
+    "types": {
+      "square": "Public square",
+      "church": "Church",
+      "monument": "Historic landmark",
+      "museum": "Museum or memorial",
+      "castle": "Castle or palace",
+      "outdoors": "Walking path or public green space",
+      "viewpoint": "Viewpoint",
+      "quarter": "Historic district",
+      "monastery": "Monastery or ruins",
+      "building": "Historic building",
+      "science": "Astronomy venue",
+      "cemetery": "Historic cemetery",
+      "familyPark": "Family amusement park"
+    },
+    "stayByArea": {
+      "oldtown": "Stay near Hauptstraße to combine this visit with the Old Bridge and Old Town museums on foot. With luggage, check whether the hotel entrance is in the pedestrian zone.",
+      "north": "Stay in Neuenheim for riverside walks and outings up Heiligenberg from the north bank. If you dine in the Old Town, allow time to walk back across the river.",
+      "outer": "Use the main station area as a base if your itinerary covers several districts. For Königstuhl, choose between connecting to the Old Town funicular and checking local bus options.",
+      "daytrip": "Base yourself in Heidelberg and set aside a separate day for this trip. If you plan to stay for dinner, look up the last connections back to Heidelberg before setting out."
+    },
+    "transitPlanner": "Check connections with VRN",
+    "operator": "Operator or steward",
     "back": "All attractions",
     "explore": "Explore",
     "tips": "Plan your visit",
@@ -653,7 +687,7 @@
     "basic": "Essential information",
     "location": "Location",
     "time": "Suggested visit length",
-    "access": "Access and admission",
+    "access": "Access on site",
     "check": "Check current notices on site",
     "history": "History and architecture",
     "route": "Walking itinerary",

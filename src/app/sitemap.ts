@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { SITE_URL, SITE_LOCALES } from '@/lib/seo';
-import { guides } from '@/lib/attraction-guides';
+import { attractionSlugs } from '@/lib/attraction-directory';
 
 export const dynamic = 'force-static';
 
@@ -40,22 +40,19 @@ const PAGES: PageDef[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   const sitemap: MetadataRoute.Sitemap = [];
 
   for (const locale of SITE_LOCALES) {
     for (const page of PAGES) {
       sitemap.push({
         url: `${SITE_URL}/${locale}${page.suffix}`,
-        lastModified,
         changeFrequency: page.changeFrequency,
         priority: page.priority,
       });
     }
-    for (const slug of Object.keys(guides)) {
+    for (const slug of attractionSlugs) {
       sitemap.push({
         url: `${SITE_URL}/${locale}/attractions/${slug}`,
-        lastModified,
         changeFrequency: 'monthly',
         priority: 0.8,
       });

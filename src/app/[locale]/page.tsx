@@ -11,6 +11,7 @@ import WeatherSection from '@/components/WeatherSection';
 import TransportSection from '@/components/TransportSection';
 import RouteSection from '@/components/RouteSection';
 import TopSights from '@/components/TopSights';
+import NearbyAttractions from '@/components/NearbyAttractions';
 import BridgeJsonLd from '@/components/BridgeJsonLd';
 import PhotoSpotsSection from '@/components/PhotoSpotsSection';
 import HotelsSection from '@/components/HotelsSection';
@@ -45,6 +46,7 @@ export default async function HomePage({
         <TransportSection />
         <RouteSection />
         <TopSights />
+        <NearbyAttractions />
         <PhotoSpotsSection />
         <HotelsSection />
         <Gallery />

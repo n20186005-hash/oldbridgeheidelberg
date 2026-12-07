@@ -1,0 +1,1802 @@
+[
+  {
+    "slug": "bergfriedhof",
+    "mapQuery": "Bergfriedhof Steigerweg Heidelberg",
+    "source": "https://www.heidelberg.de/hd/HD/Rathaus/Bergfriedhof%2Bmit%2BKrematorium.html",
+    "address": "Steigerweg 20, 69115 Heidelberg",
+    "duration": "45–75 min",
+    "photo": "Haupteingang Kapelle Bergfriedhof HD.JPG",
+    "area": "outer",
+    "de": {
+      "name": "Heidelberger Bergfriedhof",
+      "subtitle": "Historische Grabkunst am Hang der Weststadt",
+      "intro": "Am Steigerweg beginnt ein bewaldeter Hangfriedhof, dessen Wege von älteren Grabfeldern in höher gelegene Terrassen führen. Wer sich Zeit nimmt, erkennt den Übergang vom städtischen Friedhof zur gestalteten Erinnerungslandschaft.",
+      "operator": "Die Friedhofsverwaltung der Stadt Heidelberg betreut den kommunalen Bergfriedhof und informiert über den Zugang.",
+      "history": "Der Neue Friedhof an der Steige wurde 1844 unter kommunaler Leitung eröffnet. Das Gelände wuchs von der früheren Lage am Fuß eines Weinbergs zum größten Friedhof Heidelbergs.",
+      "features": [
+        "Historischer Eingang am Steigerweg",
+        "Hangwege und Terrassen",
+        "Grabstätten aus unterschiedlichen Epochen"
+      ],
+      "plan": "Wer nur kurz Zeit hat, bleibt auf den Wegen in Eingangsnähe. Für den oberen Hang lohnt sich eine längere Runde mit festem Schuhwerk.",
+      "photo": "Kapelle und Eingangsbereich lassen sich vom Hauptweg aufnehmen. Personen bei Trauerfeiern und private Gräber bitte nicht ungefragt fotografieren.",
+      "transport": "Mit der Straßenbahn bis Bergfriedhof oder West-/Südstadt, alternativ mit der S-Bahn bis Heidelberg-Weststadt/Südstadt. Am Steigerweg dem Friedhofseingang folgen.",
+      "access": "Die Hangwege sind teilweise steil. Auf Hauptwegen bleiben und Beisetzungen ungestört lassen.",
+      "hours": "Die Stadt bittet darum, das Gelände bei Einbruch der Dämmerung zu verlassen.",
+      "tickets": "Für den Besuch der öffentlich zugänglichen Friedhofswege ist kein Ticket erforderlich.",
+      "cultural": "Viele Grabzeichen sind zugleich Zeugnisse der Stadtgeschichte. Gehen Sie langsam und lassen Sie Trauernden Platz.",
+      "observe": "An historischen Grabmälern verraten Schrift, Material und Form, wie sich das Gedenken im Laufe der Zeit verändert hat.",
+      "route": [
+        "Am Steigerweg eintreten und die Lage der Hauptwege ansehen.",
+        "Auf den Hauptwegen zwischen älteren Grabfeldern bergauf gehen.",
+        "Über den Hauptweg zum Eingang zurückkehren."
+      ],
+      "faq": [
+        [
+          "Ist das Gelände für Rollstühle geeignet?",
+          "Die oberen Bereiche liegen steil. Bleiben Sie für eine kürzere Besichtigung nahe am Eingang."
+        ],
+        [
+          "Was ist beim Fotografieren zu beachten?",
+          "Beschränken Sie sich auf Architektur und allgemeine Ansichten, wenn Trauernde anwesend sind."
+        ],
+        [
+          "Kann man noch nach Sonnenuntergang bleiben?",
+          "Die Stadt bittet Besucher, den Friedhof bei Dämmerung zu verlassen."
+        ],
+        [
+          "Wo beginnt die Runde?",
+          "Der Friedhofseingang für diesen Rundgang liegt am Steigerweg 20."
+        ],
+        [
+          "Welche Haltestelle ist für den Spaziergang sinnvoll?",
+          "Die Stadt nennt Bergfriedhof und West-/Südstadt für die Straßenbahn. Die S-Bahn hält in Weststadt/Südstadt."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heidelberg Mountain Cemetery",
+      "subtitle": "Historic funerary art on the Weststadt hillside",
+      "intro": "A wooded hillside cemetery begins at Steigerweg. Its paths lead from older burial grounds to terraces higher up the slope. A slow walk reveals how the municipal cemetery developed into a landscaped place of remembrance.",
+      "operator": "Heidelberg’s municipal cemetery administration manages the cemetery and publishes access information.",
+      "history": "The New Cemetery on the Slope opened under municipal management in 1844. Originally at the foot of a vineyard, the grounds grew into the largest cemetery in Heidelberg.",
+      "features": [
+        "Historic Steigerweg entrance",
+        "Hillside paths and terraces",
+        "Burial sites from different eras"
+      ],
+      "plan": "For a short visit, stay on the paths near the entrance. Wear sturdy shoes if you plan to explore the upper slope.",
+      "photo": "Photograph the chapel and entrance from the main path. Ask before photographing people attending services or individual private graves.",
+      "transport": "Take the tram to Bergfriedhof or West-/Südstadt, or the S-Bahn to Heidelberg-Weststadt/Südstadt. Follow Steigerweg to the cemetery entrance.",
+      "access": "Some hillside paths are steep. Stay on the main paths and give funerals room and privacy.",
+      "hours": "The city asks visitors to leave the grounds at dusk.",
+      "tickets": "There is no ticket for the public cemetery paths.",
+      "cultural": "Many memorials form part of the city’s history. Walk quietly and give people visiting graves plenty of room.",
+      "observe": "Compare lettering, materials and shapes to see how remembrance practices have changed over time.",
+      "route": [
+        "Enter from Steigerweg and get your bearings on the main paths.",
+        "Follow the main paths uphill between the older burial plots.",
+        "Return to the entrance on a main path."
+      ],
+      "faq": [
+        [
+          "Is the site suitable for wheelchairs?",
+          "The upper sections are steep. For a short visit, keep to the entrance area."
+        ],
+        [
+          "What should I know about photography?",
+          "Focus on architecture and general views when people are visiting graves."
+        ],
+        [
+          "Can I stay after sunset?",
+          "The city asks visitors to leave at dusk."
+        ],
+        [
+          "Where does the walk start?",
+          "Use the cemetery entrance at Steigerweg 20."
+        ],
+        [
+          "Which stop should I use?",
+          "The city lists Bergfriedhof and West-/Südstadt for trams. The S-Bahn stops at Weststadt/Südstadt."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡山地公墓",
+      "subtitle": "西城区山坡上的历史墓园与纪念艺术",
+      "intro": "从 Steigerweg 进入墓园后，步道穿过林荫下的老墓区，再通向更高处的台地。放慢脚步，可以看清这处市立公墓如何逐渐形成兼具纪念与园林功能的空间。",
+      "operator": "海德堡市墓园管理部门负责管理，并发布参访信息。",
+      "history": "这处墓园于 1844 年在市政府管理下启用。最初位于葡萄园山脚，后来扩展为海德堡最大的墓园。",
+      "features": [
+        "Steigerweg 一侧的历史入口",
+        "沿山坡延伸的步道与台地",
+        "不同时期的墓葬与纪念碑"
+      ],
+      "plan": "时间不多可以只走入口附近的主路。想到上方墓区，宜穿抓地力好的鞋。",
+      "photo": "站在主路上拍入口与礼拜堂，遇到追思活动或私人墓位，请尊重隐私。",
+      "transport": "可乘电车到 Bergfriedhof 或 West-/Südstadt，也可搭城市快铁到 Heidelberg-Weststadt/Südstadt。沿 Steigerweg 找墓园入口。",
+      "access": "部分山坡路段较陡。沿主路通行，为安葬仪式和悼念者留出空间。",
+      "hours": "海德堡市请访客在天色转暗时离开。",
+      "tickets": "步行进入公共墓园区域无需门票。",
+      "cultural": "墓碑也记录着城市历史。请安静步行，为来悼念亲友的人留出空间。",
+      "observe": "比较墓碑上的字体、石材与形状，能看到纪念方式如何随时代变化。",
+      "route": [
+        "从 Steigerweg 进场，先辨认主步道路线。",
+        "沿主路穿过较早的墓区往上走。",
+        "循主路回到入口。"
+      ],
+      "faq": [
+        [
+          "轮椅适合走全程吗？",
+          "高处坡度较大，短时间参观可留在入口附近。"
+        ],
+        [
+          "拍照要注意什么？",
+          "有人悼念时，请把镜头留给建筑和整体环境。"
+        ],
+        [
+          "可以在日落后停留吗？",
+          "市政府请访客在天色转暗时离开。"
+        ],
+        [
+          "步行路线从哪里开始？",
+          "使用 Steigerweg 20 号的墓园入口。"
+        ],
+        [
+          "乘公共交通在哪站下？",
+          "市政府列出的电车站为 Bergfriedhof 与 West-/Südstadt，城市快铁可在 Weststadt/Südstadt 下车。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "christuskirche-weststadt",
+    "mapQuery": "Christuskirche Heidelberg Zähringerstraße 30",
+    "source": "https://clm.ekihd.de/ueber-uns/gebaeude-und-orte/detail/ort/id/8805-evang-christuskirche/?cb-id=177026",
+    "address": "Zähringerstraße 30, 69115 Heidelberg",
+    "duration": "20–35 min",
+    "photo": "Heidelberg Christuskirche Südseite.JPG",
+    "area": "outer",
+    "de": {
+      "name": "Christuskirche in der Weststadt",
+      "subtitle": "Der 65 Meter hohe Kirchturm über der Gründerzeit-Weststadt",
+      "intro": "Über den Wohnhäusern der Weststadt steht der schlanke Turm der evangelischen Christuskirche. Aus der Entfernung fasst er die ganze Straßenachse, aus der Nähe fallen die Übergänge von den niedrigen Seitenpartien zum hohen Turm auf.",
+      "operator": "Die evangelische Christus-Luther-Markus-Gemeinde nutzt die Christuskirche und veröffentlicht Gottesdienste und Veranstaltungen.",
+      "history": "Hermann Behaghel entwarf die Kirche, die 1904 geweiht wurde. Ihr 65 Meter hoher Turm ist ein Wahrzeichen des Heidelberger Westens.",
+      "features": [
+        "Steinbau und hoher Turm",
+        "Evangelische Gemeindekirche",
+        "Wohnstraßen der Weststadt"
+      ],
+      "plan": "Am besten mit einem kurzen Weststadt-Spaziergang kombinieren. Wer die evangelische und die katholische Kirche vergleichen möchte, geht anschließend zum Wilhelmsplatz.",
+      "photo": "Von der gegenüberliegenden Seite der Zähringerstraße lassen sich Turm und Sockel gemeinsam aufnehmen. Seitlich wirkt der Höhenunterschied zwischen den Bauteilen besonders deutlich.",
+      "transport": "Von der Haltestelle Stadtbücherei über die Wohnstraßen der Weststadt zur Zähringerstraße gehen.",
+      "access": "Der Außenraum lässt sich von öffentlichen Gehwegen ansehen. Für stufenfreien Zugang zum Innenraum die Gemeinde kontaktieren.",
+      "hours": "Die Außenansicht ist vom Gehweg aus möglich. Für den Innenraum gilt das Programm der Gemeinde.",
+      "tickets": "Die Außenansicht ist frei. Für Konzerte gelten die Angaben des Veranstalters.",
+      "cultural": "Der Turm ist ein Orientierungspunkt der Weststadt und hilft, die Kirche schon aus mehreren Straßen weiter zu finden.",
+      "observe": "Vergleichen Sie das steile Turmdach mit der Breite des Kirchenschiffs und dem Maßstab der benachbarten Häuser.",
+      "route": [
+        "In der Zähringerstraße die gesamte Kirche betrachten.",
+        "An der Südseite das Verhältnis von Turm und Seitenteilen ansehen.",
+        "Über die Wohnstraßen weiter zum Wilhelmsplatz gehen."
+      ],
+      "faq": [
+        [
+          "Kann ich einfach hineingehen?",
+          "Planen Sie die Fassade als festen Teil ein und orientieren Sie einen Innenbesuch am Gemeindeprogramm."
+        ],
+        [
+          "Lohnt sich der Stopp ohne Innenbesuch?",
+          "Ja. Gerade der Turm und die Stellung im Wohnviertel sind vom Straßenraum gut zu erkennen."
+        ],
+        [
+          "Ist das die Heiliggeistkirche?",
+          "Die Christuskirche liegt in der Weststadt, die Heiliggeistkirche am Marktplatz der Altstadt."
+        ],
+        [
+          "Wo sehe ich den Turm am besten vollständig?",
+          "Gehen Sie auf die gegenüberliegende Seite der Zähringerstraße und gehen Sie einige Schritte zurück."
+        ],
+        [
+          "Welche Adresse soll ich für die Navigation verwenden?",
+          "Zähringerstraße 30 im Heidelberger Stadtteil Weststadt."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Christ Church in Weststadt",
+      "subtitle": "A 65-metre spire above the residential streets",
+      "intro": "The slender tower of Heidelberg’s Protestant Christ Church rises above Weststadt’s houses. Farther back it anchors the street view, while close up you can see how the lower side sections meet the base of the tower.",
+      "operator": "The Protestant Christus-Luther-Markus congregation uses the church and publishes its service and event calendar.",
+      "history": "Architect Hermann Behaghel designed the church, which was consecrated in 1904. Its 65-metre tower became a landmark in western Heidelberg.",
+      "features": [
+        "Stone church and tall tower",
+        "Active Protestant parish",
+        "Weststadt residential architecture"
+      ],
+      "plan": "Combine the church with a short Weststadt walk. Continue to Wilhelmsplatz to compare the neighbourhood’s Protestant and Catholic churches.",
+      "photo": "From across Zähringerstraße, frame the tower and lower façade together. From the side, the difference in height between the building’s sections is clear.",
+      "transport": "From the Stadtbücherei stop, follow the residential streets into Weststadt to Zähringerstraße.",
+      "access": "Public pavements give a view of the exterior. Contact the congregation about step-free access to the interior.",
+      "hours": "The exterior is visible from the street. Use the parish calendar to plan an indoor visit.",
+      "tickets": "There is no charge to see the exterior. Concert arrangements are set by the organiser.",
+      "cultural": "The tower is a useful Weststadt landmark, visible from several streets away.",
+      "observe": "Compare the steep spire and the width of the nave with the scale of the neighbouring homes.",
+      "route": [
+        "Begin on Zähringerstraße for a full view of the church.",
+        "Continue to the south side to compare the tower and lower sections.",
+        "Follow residential streets on to Wilhelmsplatz."
+      ],
+      "faq": [
+        [
+          "Can I walk straight in?",
+          "Plan to see the exterior and check the parish calendar for access inside."
+        ],
+        [
+          "Is it worth stopping without going inside?",
+          "Yes. The tall tower and the church’s position among the residential streets are easy to see from outside."
+        ],
+        [
+          "Is this the Church of the Holy Spirit?",
+          "Christ Church is in Weststadt. The Church of the Holy Spirit faces Market Square in the Old Town."
+        ],
+        [
+          "Where can I see the full tower?",
+          "Cross to the opposite side of Zähringerstraße and stand back a few steps."
+        ],
+        [
+          "Which address should I enter?",
+          "Use Zähringerstraße 30 in Heidelberg’s Weststadt district."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡西城区基督教堂",
+      "subtitle": "西城区住宅街上方的 65 米尖塔",
+      "intro": "从西城区住宅街远望，新教基督教堂的细长尖塔正好为街道定住视线。走到近处，再看较低的侧翼怎样衔接高塔的基部。",
+      "operator": "新教 Christus-Luther-Markus 教会使用这座教堂，并发布礼拜与活动日程。",
+      "history": "教堂由赫尔曼·贝哈格尔设计，于 1904 年举行祝圣礼。65 米高的塔楼成为海德堡西部的地标。",
+      "features": [
+        "石砌教堂和高尖塔",
+        "仍在使用的新教教堂",
+        "西城区历史住宅街景"
+      ],
+      "plan": "适合安排在西城区短程散步中。看完可前往威廉广场，对照附近的天主教建筑。",
+      "photo": "隔着 Zähringerstraße 将尖塔与底层立面放进同一画面。移到侧面，更容易看出不同体量的高度差。",
+      "transport": "可在 Stadtbücherei 站下车，穿过西城区住宅街，步行到 Zähringerstraße。",
+      "access": "外部可从公共人行道观看。若需要无台阶入内，请向教会询问。",
+      "hours": "外观可从公共街道观看。入内按照教会日程安排。",
+      "tickets": "外观免费参观，音乐会按主办方规定。",
+      "cultural": "从数条街之外已能凭尖塔辨认方向，可把它当作西城区步行的参照。",
+      "observe": "看看陡尖的塔顶和宽阔的中殿，再对照近处住宅的高度。",
+      "route": [
+        "从 Zähringerstraße 看整体外观。",
+        "绕到南侧比较高塔和低矮侧翼。",
+        "穿过住宅街前往威廉广场。"
+      ],
+      "faq": [
+        [
+          "可以直接进教堂吗？",
+          "先把外观列入路线，入内参观参照教会活动日程。"
+        ],
+        [
+          "只看外观值得去吗？",
+          "值得。高塔及教堂在街区中的位置，从人行道就能看清。"
+        ],
+        [
+          "这里是圣灵教堂吗？",
+          "基督教堂在西城区。圣灵教堂在老城的集市广场。"
+        ],
+        [
+          "在哪能看到完整塔楼？",
+          "过到 Zähringerstraße 对面，再往后走几步。"
+        ],
+        [
+          "导航应该输入哪里？",
+          "输入海德堡西城区 Zähringerstraße 30。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "bonifatiuskirche-weststadt",
+    "mapQuery": "St. Bonifatius Kirche Wilhelmsplatz Heidelberg",
+    "source": "https://www.stadtkirche-heidelberg.de/philipp-neri/unsere-gemeinde/",
+    "address": "Am Wilhelmsplatz, 69115 Heidelberg",
+    "duration": "20–35 min",
+    "photo": "Heidelberg - Kleinschmidtstraße - View SSE along Sankt Bonifacius Kirche towards Wilhelmsplatz.jpg",
+    "area": "outer",
+    "de": {
+      "name": "St. Bonifatius am Wilhelmsplatz",
+      "subtitle": "Zwei neuromanische Türme an einem Weststadt-Platz",
+      "intro": "Die katholische Bonifatiuskirche steht direkt am Wilhelmsplatz. Der freie Platz gibt dem Blick auf die beiden Türme Raum, während sich in der Kleinschmidtstraße ein schräger Blick entlang der Seitenwand öffnet.",
+      "operator": "St. Bonifatius gehört zur katholischen Stadtkirche Heidelberg und zur Gemeinde Philipp Neri.",
+      "history": "Die Stadt datiert den Bau der neuromanischen Basilika mit Querhaus auf 1898 bis 1903. Ihre Doppelturmfront und die ausgemalten Decken prägen das Gebäude.",
+      "features": [
+        "Doppelturmfront am Wilhelmsplatz",
+        "Neuromanische Basilika mit Querhaus",
+        "Deckenmalerei im Kirchenraum"
+      ],
+      "plan": "Beginnen Sie auf dem Platz. Ist die Kirche geöffnet und findet kein Gottesdienst statt, gehen Sie für einen kurzen Blick auf die Decke hinein.",
+      "photo": "Symmetrisch vom Platz aufnehmen oder von der Kleinschmidtstraße die seitliche Flucht mit den Türmen kombinieren.",
+      "transport": "Von der Haltestelle Kaiserstraße wenige Straßen bis zum Wilhelmsplatz in der Weststadt gehen.",
+      "access": "Am Haupteingang verzeichnet Heidelbergs Wegweiser eine Rampe. Während Gottesdiensten die Besichtigung zurückstellen.",
+      "hours": "Ein Innenbesuch richtet sich nach dem Gemeindeprogramm und nach den Aushängen an der Kirche.",
+      "tickets": "Für den Blick vom Platz ist keine Eintrittskarte nötig. Sonderveranstaltungen folgen den Angaben der Gemeinde.",
+      "cultural": "Die Kirche bildet mit dem Wilhelmsplatz eine Einheit aus Sakralbau und Alltagsort. Rundbögen und Doppel­türme machen den neuromanischen Entwurf lesbar.",
+      "observe": "Suchen Sie außen die Rundbögen und folgen Sie im Innenraum, wenn er offen ist, der Blickachse zur bemalten Decke.",
+      "route": [
+        "Am Wilhelmsplatz die Doppelturmfassade ansehen.",
+        "An der Ecke zur Kleinschmidtstraße die Seitenansicht vergleichen.",
+        "Bei offenem Eingang und ohne Gottesdienst kurz in den Innenraum gehen."
+      ],
+      "faq": [
+        [
+          "Gibt es einen Zugang ohne Stufen?",
+          "Der Heidelberger Wegweiser nennt am Haupteingang eine Rampe."
+        ],
+        [
+          "Was lohnt sich im Inneren?",
+          "Die farbigen Deckenflächen lassen sich vom Mittelschiff aus betrachten."
+        ],
+        [
+          "Kann ich St. Bonifatius mit der Christuskirche verbinden?",
+          "Ja. Beide liegen in der Weststadt und eignen sich für einen kurzen Architekturspaziergang."
+        ],
+        [
+          "Welche Haltestelle liegt in der Nähe?",
+          "Von der Haltestelle Kaiserstraße führt der kurze Fußweg zum Wilhelmsplatz."
+        ],
+        [
+          "Was soll ich bei einem laufenden Gottesdienst tun?",
+          "Bleiben Sie für die Außenbesichtigung auf dem Platz und kommen Sie später für den Innenraum zurück."
+        ]
+      ]
+    },
+    "en": {
+      "name": "St Boniface Church at Wilhelmsplatz",
+      "subtitle": "Twin Romanesque Revival towers beside a Weststadt square",
+      "intro": "The Catholic church of St Boniface faces Wilhelmsplatz. The open square gives you room to see both towers, while Kleinschmidtstraße offers an oblique view along the side wall.",
+      "operator": "St Boniface is part of Heidelberg’s Catholic city church and the Philipp Neri congregation.",
+      "history": "The city dates construction of the Romanesque Revival basilica and transept to 1898–1903. The twin-tower front and painted ceiling are its distinctive features.",
+      "features": [
+        "Twin towers facing Wilhelmsplatz",
+        "Romanesque Revival basilica with transept",
+        "Painted ceiling inside the church"
+      ],
+      "plan": "Begin on the square. If the building is open and no service is taking place, step inside briefly to look at the ceiling.",
+      "photo": "Take a symmetrical photograph from the square or frame the towers and the side of the church from Kleinschmidtstraße.",
+      "transport": "From the Kaiserstraße stop, walk a few streets to Wilhelmsplatz in Weststadt.",
+      "access": "Heidelberg’s accessibility guide lists a ramp at the main entrance. Wait until services are over before sightseeing inside.",
+      "hours": "Plan interior visits around the parish calendar and the notices at the church.",
+      "tickets": "There is no ticket to view the church from the square. Check the parish’s information for special events.",
+      "cultural": "Wilhelmsplatz brings the church into the everyday life of the district. Round arches and paired towers make the Romanesque Revival design easy to read.",
+      "observe": "Look for round arches outside. Inside, when open, use the nave as a line of sight towards the ceiling painting.",
+      "route": [
+        "Look squarely at the twin-tower façade from Wilhelmsplatz.",
+        "Compare the side view at Kleinschmidtstraße.",
+        "Step inside briefly if the entrance is open and no service is under way."
+      ],
+      "faq": [
+        [
+          "Is there a step-free entrance?",
+          "Heidelberg’s accessibility guide lists a ramp at the main entrance."
+        ],
+        [
+          "What is worth seeing inside?",
+          "The painted ceiling is clearly visible from the central nave."
+        ],
+        [
+          "Can I combine St Boniface with Christ Church?",
+          "Yes. Both are in Weststadt and make a short architecture walk."
+        ],
+        [
+          "Which stop is nearby?",
+          "From Kaiserstraße, it is a short walk to Wilhelmsplatz."
+        ],
+        [
+          "What if a service is under way?",
+          "See the exterior from the square and come back later for the interior."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "威廉广场圣博尼法斯教堂",
+      "subtitle": "面向西城区广场的新罗曼式双塔",
+      "intro": "天主教圣博尼法斯教堂正对威廉广场。广场留出空间，可以并看两座塔楼。拐到 Kleinschmidtstraße，又可斜着沿教堂侧墙观察。",
+      "operator": "圣博尼法斯教堂属于海德堡天主教城市教会的菲利普·内里堂区。",
+      "history": "海德堡市记载，这座带横向翼部的新罗曼式巴西利卡建于 1898 至 1903 年。双塔正面与彩绘天花板构成两处主要看点。",
+      "features": [
+        "正对威廉广场的双塔",
+        "带横向翼部的新罗曼式教堂",
+        "中殿上方的彩绘天花板"
+      ],
+      "plan": "先站在广场看整体。教堂开放且没有礼拜时，可短暂停留，抬头观察彩绘天花板。",
+      "photo": "在广场中央取对称构图，或到 Kleinschmidtstraße 把塔楼与侧墙一起拍入画面。",
+      "transport": "从 Kaiserstraße 站步行几条街，即可到西城区的威廉广场。",
+      "access": "海德堡无障碍指南标注主入口有坡道。礼拜期间请让出参观空间。",
+      "hours": "入内参观按堂区日程和教堂门口公告安排。",
+      "tickets": "在广场看外观无需门票，特别活动查看堂区规定。",
+      "cultural": "威廉广场将教堂融入街区日常。双塔与圆拱是辨认新罗曼式设计的好线索。",
+      "observe": "先观察外部的圆拱。开放时沿中殿的视线抬头看彩绘天花板。",
+      "route": [
+        "在威廉广场正面观察双塔。",
+        "在 Kleinschmidtstraße 街角对比侧面。",
+        "入口开放且没有礼拜时，短暂入内看看。"
+      ],
+      "faq": [
+        [
+          "有无台阶入口吗？",
+          "海德堡无障碍指南标注主入口有坡道。"
+        ],
+        [
+          "室内最值得看什么？",
+          "从中殿抬头看彩绘天花板。"
+        ],
+        [
+          "能与基督教堂一起参观吗？",
+          "可以。两处都在西城区，可以连成短程建筑散步路线。"
+        ],
+        [
+          "附近在哪站下车？",
+          "从 Kaiserstraße 站步行一小段即到威廉广场。"
+        ],
+        [
+          "赶上礼拜怎么办？",
+          "先留在广场看外观，等仪式结束后再按开放安排入内。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "maerchenparadies",
+    "mapQuery": "Märchenparadies Heidelberg Königstuhl 5",
+    "source": "https://maerchen-paradies.de/einrittspreise/",
+    "address": "Königstuhl 5, 69117 Heidelberg",
+    "duration": "90–150 min",
+    "photo": "Maerchenpark Heidelberg Eisenbahn.jpg",
+    "area": "outer",
+    "de": {
+      "name": "Märchenparadies Heidelberg",
+      "subtitle": "Märchenfiguren und kleine Fahrgeschäfte auf dem Königstuhl",
+      "intro": "Der Freizeitpark liegt am Königstuhl nahe der Bergstation. Märchenszenen und kleinere Fahrgeschäfte geben Familien mit jüngeren Kindern einen eigenen Ausflugsstopp, bevor es zum Aussichtspunkt oder in den Wald weitergeht.",
+      "operator": "Betreiber ist die Märchenparadies Heidelberg GmbH & Co. KG. Sie veröffentlicht Saisonzeiten, Eintrittspreise und Fahrregeln.",
+      "history": "Ein klassischer Märchenpark mit Figuren und Spielstationen ergänzt die Bergbahn und den Waldspaziergang. Die kleine Parkbahn gehört zu den Motiven, an denen man den eigenen Charakter des Parks erkennt.",
+      "features": [
+        "Märchenszenen für Kinder",
+        "Kleine Parkbahn und Fahrgeschäfte",
+        "Kurzer Weg von der Bergstation"
+      ],
+      "plan": "Zuerst die Märchenszenen entdecken und dann gezielt die gewünschten Fahrgeschäfte auswählen. Für ein kombiniertes Ausflugsprogramm den Parkbesuch vor der Talfahrt einplanen.",
+      "photo": "Die Parkbahn lässt sich vom vorgesehenen Zuschauerbereich fotografieren. Beim Warten die Bahnstrecke und den Zustieg freihalten.",
+      "transport": "Mit der Bergbahn vom Kornmarkt über die Molkenkur zum Königstuhl fahren. Alternativ führt nach Fahrplan die Buslinie 39 in den Gipfelbereich.",
+      "access": "Bei kleinen Fahrgeschäften die Alters- und Aufsichtsregeln beachten. Die letzten Rückfahrten am Königstuhl vorab prüfen.",
+      "hours": "Der Park arbeitet mit einem Saisonkalender. Prüfen Sie den konkreten Tag vor der Bergfahrt.",
+      "tickets": "Eintritt ist kostenpflichtig. Elektrische Fahrgeschäfte benötigen zusätzlich Wertmünzen, die der Betreiber im Park verkauft.",
+      "cultural": "Märchenszenen und Parkbahn verbinden Erzählen und Spielen. Dieses Format eignet sich am besten für Familien mit jüngeren Kindern.",
+      "observe": "Lassen Sie Kinder vor einer Fahrt die Märchenfiguren selbst entdecken und vergleichen, welche Szenen sie schon kennen.",
+      "route": [
+        "Von der Bergstation zum Parkeingang gehen.",
+        "Erst die Märchenszenen und Spielbereiche erkunden.",
+        "Für ausgewählte elektrische Fahrgeschäfte Wertmünzen holen und anschließend zur Bergstation zurückkehren."
+      ],
+      "faq": [
+        [
+          "Ist die Bergbahn im Parkeintritt enthalten?",
+          "Bergbahn und Park sind getrennte Angebote. Planen Sie beide Fahr- bzw. Eintrittskarten getrennt."
+        ],
+        [
+          "Braucht man für jede Attraktion eine Wertmünze?",
+          "Der Betreiber nennt Wertmünzen für die elektrischen Fahrgeschäfte."
+        ],
+        [
+          "Für welches Alter lohnt sich der Park?",
+          "Vor allem für jüngere Kinder, die Märchenfiguren, Spielgelegenheiten und kleine Fahrgeschäfte mögen."
+        ],
+        [
+          "Wo gibt es die Wertmünzen?",
+          "Laut Betreiber werden sie an der Kasse und im Park verkauft. Überschüssige Münzen können zurückgegeben werden."
+        ],
+        [
+          "Kann ich den Park mit einem Waldausflug verbinden?",
+          "Ja, der Verkehrsverbund nennt einen Walderlebnispfad in der Umgebung des Parks."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heidelberg Fairytale Park",
+      "subtitle": "Storybook scenes and small rides on Königstuhl",
+      "intro": "The family park sits on Königstuhl near the upper funicular station. Storybook scenes and small rides give families with younger children a stop of their own before continuing to the overlook or the forest.",
+      "operator": "Märchenparadies Heidelberg GmbH & Co. KG runs the park and publishes season dates, admission and ride rules.",
+      "history": "The classic fairytale park adds character scenes and play stations to a mountain trip. The little park train is one of the details that sets it apart from the surrounding forest and funicular.",
+      "features": [
+        "Fairytale scenes for children",
+        "Small park train and rides",
+        "Short walk from the upper station"
+      ],
+      "plan": "Explore the story scenes first, then pick the rides you want. If combining it with the funicular, allow enough time for the park before the ride downhill.",
+      "photo": "Photograph the park train from the designated viewing area. Keep the track and boarding point clear while you wait.",
+      "transport": "Take the funicular from Kornmarkt via Molkenkur to Königstuhl. Bus 39 also serves the summit area according to the timetable.",
+      "access": "Observe age and supervision rules at the rides. Check the final downhill departures before going up the mountain.",
+      "hours": "The park uses a seasonal calendar. Check your exact date before heading uphill.",
+      "tickets": "Admission is charged. Electric rides require separate tokens, available from the park.",
+      "cultural": "The combination of storybook figures and a small train suits families with younger children.",
+      "observe": "Before boarding a ride, give children time to find the figures and compare which stories they already recognise.",
+      "route": [
+        "Walk from the upper station to the park entrance.",
+        "Explore the fairytale scenes and play areas first.",
+        "Get tokens for any selected electric rides, then walk back to the upper station."
+      ],
+      "faq": [
+        [
+          "Is the funicular part of park admission?",
+          "The park and funicular are separate services. Budget for each separately."
+        ],
+        [
+          "Do all attractions need a token?",
+          "The park lists tokens for its electric rides."
+        ],
+        [
+          "What age is the park best for?",
+          "It particularly suits younger children who enjoy storybook figures, play spaces and small rides."
+        ],
+        [
+          "Where do I get ride tokens?",
+          "The park sells them at the entrance and inside. The operator says spare tokens can be exchanged back."
+        ],
+        [
+          "Can I combine the park with a forest walk?",
+          "Yes. The regional transport authority lists a woodland discovery trail around the park."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡童话乐园",
+      "subtitle": "王座山上的童话场景和小型游乐设施",
+      "intro": "乐园在王座山缆车终点站附近。童话人物和小型游乐设施适合带年幼孩子的家庭，可以先在园内停留，再往山顶观景点或林间步道走。",
+      "operator": "乐园由 Märchenparadies Heidelberg GmbH & Co. KG 运营，开放日期、门票与乘坐规则由运营方公布。",
+      "history": "传统童话主题公园把人物场景和游戏设施带进山顶游览路线。园内小火车是这里不同于周边林地和缆车设施的一处特色。",
+      "features": [
+        "适合儿童辨认的童话场景",
+        "小火车和小型游乐设施",
+        "距缆车山顶站不远"
+      ],
+      "plan": "先慢慢看童话场景，再选想玩的项目。与缆车组合出游时，把乐园游玩安排在下山之前。",
+      "photo": "在指定观看区拍小火车。等候时保持轨道和上下车区域畅通。",
+      "transport": "从 Kornmarkt 搭缆车，经 Molkenkur 换乘上王座山。也可按当日班次乘 39 路公交到山顶一带。",
+      "access": "遵守游乐设施的年龄和陪同要求，上山前查看回程末班时间。",
+      "hours": "乐园采用季节开放日历，上山前查看所选日期。",
+      "tickets": "需要购票入园，电动游乐设施另用代币，可在乐园购买。",
+      "cultural": "童话人物和小火车把故事与游戏结合起来，尤其适合年幼的儿童。",
+      "observe": "排队前可以让孩子先自己找童话人物，看看哪些故事已经认识。",
+      "route": [
+        "从缆车山顶站步行到乐园入口。",
+        "先逛童话场景和游戏区。",
+        "为想玩的电动项目购买代币，最后返回缆车山顶站。"
+      ],
+      "faq": [
+        [
+          "缆车票包含乐园门票吗？",
+          "公园和缆车分别运营，应分别安排票券。"
+        ],
+        [
+          "所有项目都要代币吗？",
+          "运营方要求电动游乐设施使用代币。"
+        ],
+        [
+          "什么年龄的孩子比较适合？",
+          "适合喜欢童话人物、游戏设施和小型游乐项目的低龄儿童。"
+        ],
+        [
+          "代币在哪里买？",
+          "运营方在入园售票处和园内出售代币，多买的代币可以退换。"
+        ],
+        [
+          "能顺路走森林步道吗？",
+          "可以。当地交通联盟介绍，公园周边有一条森林体验步道。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "landessternwarte",
+    "mapQuery": "Landessternwarte Königstuhl 12 Heidelberg",
+    "source": "https://www.lsw.uni-heidelberg.de/",
+    "address": "Königstuhl 12, 69117 Heidelberg",
+    "duration": "45–105 min",
+    "photo": "Heidelberg Sternwarte.jpg",
+    "area": "outer",
+    "de": {
+      "name": "Landessternwarte Königstuhl",
+      "subtitle": "Historische Teleskope auf Heidelbergs Forschungsberg",
+      "intro": "Die Landessternwarte am Königstuhl verbindet historische Beobachtungsgebäude mit lebendiger Universitätsforschung. Wer sich für die Instrumente interessiert, sollte eine Führung wählen, die den historischen Teleskopen ausdrücklich Zeit widmet.",
+      "operator": "Die Landessternwarte ist Teil des Zentrums für Astronomie der Universität Heidelberg. Für gemeinsame öffentliche Führungen arbeitet sie mit dem Max-Planck-Institut und dem Haus der Astronomie zusammen.",
+      "history": "Großherzog Friedrich I. von Baden eröffnete die Sternwarte 1898. Seit 2005 gehört sie zum Zentrum für Astronomie der Universität Heidelberg.",
+      "features": [
+        "Historische Teleskope und Beobachtungsgebäude",
+        "Universitäre Stern- und Galaxienforschung",
+        "Führungen nach Programm"
+      ],
+      "plan": "Vor der Bergfahrt einen Termin prüfen. Wer die historischen Geräte sehen möchte, fragt im Voraus nach, ob die Teleskope Teil der gebuchten Führung sind.",
+      "photo": "Die klassische Form eines Beobachtungsgebäudes lässt sich bei erlaubtem Zugang von einem ausgewiesenen Weg aus aufnehmen. Auf dem Forschungsgelände den Anweisungen der Führung folgen.",
+      "transport": "Zur Haltestelle Sternwarte fahren oder vom Bergbahnhof Königstuhl den Hinweisen zur Landessternwarte folgen. Bei gebuchter Führung den Treffpunkt aus der Bestätigung verwenden.",
+      "access": "Forschungsbereiche nicht selbstständig betreten. Fragen zu Steigungen und Treppen bei der Tourbuchung klären.",
+      "hours": "Besichtigungen richten sich nach dem veröffentlichten Führungsprogramm und gegebenenfalls nach Voranmeldung.",
+      "tickets": "Führungsentgelte richten sich nach dem ausgewählten Termin. Einzelheiten stehen im Buchungsangebot.",
+      "cultural": "Am selben Standort treffen historische Astronomie und heutige Astrophysik aufeinander. Der Reiz liegt darin, die unterschiedlichen Arten der Beobachtung zu vergleichen.",
+      "observe": "Bei einer Führung nachfragen, wie ein historisches Teleskop ausgerichtet wurde und welche Daten moderne Instrumente erfassen.",
+      "route": [
+        "Mit der Buchungsbestätigung den vereinbarten Treffpunkt aufsuchen.",
+        "Den zugänglichen Campus mit der Führung erkunden.",
+        "Bei vereinbartem Teleskopbesuch auf Kuppel und Instrumentenmechanik achten."
+      ],
+      "faq": [
+        [
+          "Kann ich ohne Führung ein historisches Teleskop besichtigen?",
+          "Planen Sie den Teleskopbesuch über eine Führung und klären Sie den Umfang vorab."
+        ],
+        [
+          "Ist eine Sternbeobachtung garantiert?",
+          "Die veröffentlichten Führungen sind Forschungs- und Campusbesuche. Prüfen Sie, ob ein konkretes Angebot Beobachtung umfasst."
+        ],
+        [
+          "Ist der Treffpunkt immer an der Sternwarte?",
+          "Gemeinsame Führungen können anderswo am Königstuhl beginnen. Die Bestätigung nennt den Treffpunkt."
+        ],
+        [
+          "Welche Adresse ist die Sternwarte?",
+          "Königstuhl 12. Bei einer Führung geht der Treffpunkt in der Buchungsbestätigung vor."
+        ],
+        [
+          "Wie lange dauert eine gemeinsame Campusführung?",
+          "Für das gemeinsame Angebot nennen die Einrichtungen rund eine Stunde und 45 Minuten. Der Umfang des Teleskopbesuchs kann davon abhängen, was vereinbart wurde."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Königstuhl State Observatory",
+      "subtitle": "Historic telescopes on Heidelberg’s research hill",
+      "intro": "The Königstuhl observatory combines historic observing buildings with active university research. If you want to see the instruments, choose a tour that specifically includes time at the historic telescopes.",
+      "operator": "The observatory belongs to Heidelberg University’s Centre for Astronomy and works with the Max Planck Institute and House of Astronomy on joint public tours.",
+      "history": "Grand Duke Friedrich I of Baden opened the observatory in 1898. It became part of Heidelberg University’s Centre for Astronomy in 2005.",
+      "features": [
+        "Historic telescopes and observing buildings",
+        "University research on stars and galaxies",
+        "Guided visits on scheduled dates"
+      ],
+      "plan": "Check the tour schedule before going uphill. If you want to see the historic instruments, ask in advance whether they are included in your tour.",
+      "photo": "Where entry is permitted, use a designated path to photograph the observing building’s distinctive shape. Follow your guide’s directions on the research campus.",
+      "transport": "Travel to the Sternwarte stop or follow signs for Landessternwarte from the Königstuhl funicular station. Use the meeting point in your confirmation if you booked a tour.",
+      "access": "Stay out of research areas unless your guide takes you in. Ask about slopes and stairs when booking.",
+      "hours": "Visits follow the published tour programme and may require advance registration.",
+      "tickets": "Tour charges depend on the chosen programme. See the booking listing for details.",
+      "cultural": "Historic astronomy and modern astrophysics share a hilltop. Compare their tools to see how the ways astronomers observe have changed.",
+      "observe": "On the tour, ask how observers aimed the historic telescope and what kinds of data modern instruments record.",
+      "route": [
+        "Use your booking confirmation to find the agreed meeting point.",
+        "Explore the open parts of the campus with a guide.",
+        "On a tour that includes the telescopes, look at the dome and how the instrument moves."
+      ],
+      "faq": [
+        [
+          "Can I see a historic telescope without a tour?",
+          "Arrange the telescope visit with a guided tour and confirm that it is included before booking."
+        ],
+        [
+          "Is stargazing guaranteed?",
+          "The advertised tours are campus and research visits. Check whether your chosen event includes observation."
+        ],
+        [
+          "Do all tours start at the observatory?",
+          "Joint tours may start elsewhere on Königstuhl. Check the meeting point on your confirmation."
+        ],
+        [
+          "What is the observatory’s address?",
+          "Königstuhl 12. For a tour, use the meeting point on your booking confirmation."
+        ],
+        [
+          "How long does the joint campus tour last?",
+          "The institutions give about one hour and 45 minutes for their joint programme. Access to historic telescopes depends on the arrangements."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "王座山州立天文台",
+      "subtitle": "海德堡科研山顶的历史望远镜",
+      "intro": "王座山天文台的历史观测建筑与大学科研设施并存。对观测仪器感兴趣，宜挑选明确安排参观历史望远镜的导览。",
+      "operator": "天文台属于海德堡大学天文学中心，与马克斯·普朗克天文研究所和天文学之家共同提供公众导览。",
+      "history": "巴登大公腓特烈一世于 1898 年主持天文台启用。2005 年起，天文台成为海德堡大学天文学中心的一部分。",
+      "features": [
+        "历史望远镜与观测建筑",
+        "大学恒星及星系科研",
+        "按日程安排的导览"
+      ],
+      "plan": "上山前先选导览时间。若此行重点是历史仪器，请先确认所订场次包含望远镜参观。",
+      "photo": "从允许通行的指定道路拍观测建筑的外部轮廓。在科研园区内请遵从导览人员的指引。",
+      "transport": "可搭公共交通到 Sternwarte 站，或从缆车王座山站按路牌步行。已预约导览的访客应按确认信上的位置集合。",
+      "access": "不要自行进入科研区域。若需了解坡路、台阶情况，请在预订时询问。",
+      "hours": "公众参观按导览日程安排，部分场次需预约。",
+      "tickets": "费用视导览场次而定，查看预约页面。",
+      "cultural": "历史天文学与现代天体物理在同一山顶相遇，适合比较不同时期的观测方法。",
+      "observe": "在导览中可询问历史望远镜如何调整指向，现代观测设备又会记录哪些数据。",
+      "route": [
+        "先按预约确认信前往指定集合点。",
+        "随导览参观对访客开放的园区。",
+        "如已安排仪器参观，观察圆顶和望远镜的转动结构。"
+      ],
+      "faq": [
+        [
+          "能不参加导览直接看历史望远镜吗？",
+          "建议通过导览安排，并提前确认行程范围。"
+        ],
+        [
+          "参加导览一定能观星吗？",
+          "常规导览以科研和园区参观为主，请看具体活动是否包含观测。"
+        ],
+        [
+          "集合点一定在天文台吗？",
+          "联合导览有时在王座山其他地点集合，请看预约凭证。"
+        ],
+        [
+          "天文台的地址是什么？",
+          "Königstuhl 12。已预约导览时，以预约确认信上的集合地点为准。"
+        ],
+        [
+          "联合园区导览有多长？",
+          "机构公布的常规联合活动约一小时四十五分钟，历史望远镜参观则依约定安排。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "haus-der-astronomie",
+    "mapQuery": "Haus der Astronomie Königstuhl 17 Heidelberg",
+    "source": "https://www.haus-der-astronomie.de/de/kontakt-anfahrt",
+    "address": "Königstuhl 17, 69117 Heidelberg",
+    "duration": "60–105 min",
+    "photo": "Haus der Astronomie on Königstuhl mountain in Heidelberg (iau1911a).jpg",
+    "area": "outer",
+    "de": {
+      "name": "Haus der Astronomie",
+      "subtitle": "Ein galaktisch geformtes Haus mit digitalem Planetarium",
+      "intro": "Das Haus der Astronomie liegt auf dem Gelände des Max-Planck-Instituts am Königstuhl. Der Grundriss erinnert an die Spiralgalaxie M51. Im Auditorium kann die Kuppel bei ausgewählten Veranstaltungen zum digitalen Planetarium werden.",
+      "operator": "Die Max-Planck-Gesellschaft betreibt das Bildungszentrum über das Max-Planck-Institut für Astronomie. Partner sind die Klaus Tschira Stiftung, die Universität und die Stadt Heidelberg.",
+      "history": "Das Zentrum wurde 2008 gegründet. Die Klaus Tschira Stiftung ließ das von der Spiralgalaxie M51 inspirierte Gebäude errichten, das 2011 eröffnet wurde.",
+      "features": [
+        "Architektur nach der Spiralgalaxie M51",
+        "Digitales Planetarium bei geeigneten Programmen",
+        "Vorträge und Familienworkshops"
+      ],
+      "plan": "Wählen Sie zuerst einen Vortrag, einen Familienworkshop oder eine Führung. Stimmen Sie die Bergfahrt auf den Einlass ab und prüfen Sie bei Abendveranstaltungen die Rückfahrt.",
+      "photo": "Von einem freigegebenen Campusweg erkennt man die gebogenen Gebäudeflügel besser als direkt vor dem Eingang. Bei Veranstaltungen die Hausregeln für Fotos beachten.",
+      "transport": "Am Königstuhl Richtung Max-Planck-Institut für Astronomie und Haus der Astronomie gehen. Für die Navigation Königstuhl 17 wählen. Der große Parkplatz an der Bergbahn liegt laut Haus etwa 10–15 Gehminuten entfernt.",
+      "access": "Für Campuszugang und den Innenraum gelten die Hinweise zum gebuchten Programm. Bei Bedarf Stufen, Steigung und Sitzgelegenheit mit dem Veranstalter klären.",
+      "hours": "Es gibt keine allgemeinen Museumsöffnungszeiten. Besuche erfolgen im Rahmen veröffentlichter Termine und vereinbarter Programme.",
+      "tickets": "Kosten und Anmeldung richten sich nach dem jeweiligen Vortrags-, Workshop- oder Führungsprogramm.",
+      "cultural": "Der Bau übersetzt ein astronomisches Motiv in Architektur. Veranstaltungen und Kuppelprojektionen machen die Forschung unterschiedlichen Altersgruppen zugänglich.",
+      "observe": "Vergleichen Sie vor dem Eintritt den Schwung der Außenwände mit dem Spiralmuster, nach dem das Gebäude gestaltet wurde.",
+      "route": [
+        "Von der Bergstation oder der Haltestelle zum MPIA-Campus gehen.",
+        "Am Haus der Astronomie den angegebenen Eingang und Treffpunkt aufsuchen.",
+        "Das gebuchte Programm besuchen und rechtzeitig zur Haltestelle zurückgehen."
+      ],
+      "faq": [
+        [
+          "Kann ich das Planetarium spontan sehen?",
+          "Die Projektionen sind Teil bestimmter Veranstaltungen. Wählen Sie vorher einen passenden Termin."
+        ],
+        [
+          "Gibt es Angebote für Familien?",
+          "Das Haus veröffentlicht Familienworkshops und besondere Familienveranstaltungen."
+        ],
+        [
+          "Wohin soll das Navigationsgerät führen?",
+          "Königstuhl 17 eingeben und den Schildern zum Haus der Astronomie folgen."
+        ],
+        [
+          "Ist die Anfahrt mit dem Auto bis zum Gebäude möglich?",
+          "Der Veranstalter verweist Gruppen in privaten Pkw auf den großen Parkplatz bei Bergbahn und Märchenparadies. Von dort sind es etwa 10–15 Minuten zu Fuß."
+        ],
+        [
+          "Welches Objekt diente als Vorbild für das Gebäude?",
+          "Die Spiralgalaxie M51 inspirierte den geschwungenen Grundriss."
+        ]
+      ]
+    },
+    "en": {
+      "name": "House of Astronomy",
+      "subtitle": "A galaxy-shaped education centre with a digital planetarium",
+      "intro": "The House of Astronomy stands on the Max Planck Institute campus on Königstuhl. Its floor plan recalls the spiral galaxy M51. For selected programmes, the auditorium dome becomes a digital planetarium.",
+      "operator": "The Max Planck Society runs the centre through the Max Planck Institute for Astronomy, with the Klaus Tschira Foundation, Heidelberg University and the City of Heidelberg as partners.",
+      "history": "The centre was founded in 2008. The Klaus Tschira Foundation commissioned the M51-inspired building, which opened in 2011.",
+      "features": [
+        "Architecture inspired by spiral galaxy M51",
+        "Digital planetarium in selected programmes",
+        "Talks and family workshops"
+      ],
+      "plan": "Choose a talk, family workshop or guided tour first. Time your journey uphill for admission, and check the return trip for evening events.",
+      "photo": "Look for a permitted campus path that gives enough distance to see the wings curve. Follow event rules for indoor photography.",
+      "transport": "On Königstuhl, follow signs for the Max Planck Institute for Astronomy and House of Astronomy. Enter Königstuhl 17 in navigation. The centre puts the large funicular car park about 10–15 minutes away on foot.",
+      "access": "Follow your event instructions for campus and indoor access. Ask the organiser about steps, gradients and seating if needed.",
+      "hours": "There are no general walk-in museum hours. Visits are through scheduled or arranged programmes.",
+      "tickets": "Fees and registration depend on the talk, workshop or tour you choose.",
+      "cultural": "The building turns an astronomical image into architecture. Public events and dome projections make the subject approachable to different ages.",
+      "observe": "Before going in, compare the curves of the exterior with the spiral shape that inspired the design.",
+      "route": [
+        "Walk to the institute campus from the upper station or bus stop.",
+        "Find the entrance and meeting point named in your event information.",
+        "Attend your chosen programme and allow time to return to the stop."
+      ],
+      "faq": [
+        [
+          "Can I see the planetarium on a walk-in visit?",
+          "The projections are part of selected programmes. Choose a suitable event in advance."
+        ],
+        [
+          "Does the centre offer family programmes?",
+          "The House of Astronomy publishes dedicated family events and workshops."
+        ],
+        [
+          "What address should I enter for navigation?",
+          "Use Königstuhl 17 and follow signs to Haus der Astronomie."
+        ],
+        [
+          "Can I park right at the building?",
+          "The centre directs groups travelling in private cars to the large car park by the funicular and Fairytale Park. From there, allow about 10–15 minutes on foot."
+        ],
+        [
+          "What inspired the building?",
+          "The spiral galaxy M51 inspired its curved plan."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "天文学之家",
+      "subtitle": "以星系为造型的科普中心与数字天象厅",
+      "intro": "天文学之家坐落于王座山的马克斯·普朗克天文研究所园区，平面布局取意于螺旋星系 M51。选定活动期间，讲堂穹顶用于数字天象放映。",
+      "operator": "马克斯·普朗克学会通过天文研究所运营中心，克劳斯·齐拉基金会、海德堡大学和海德堡市参与合作。",
+      "history": "科普中心创立于 2008 年。克劳斯·齐拉基金会委托兴建以 M51 为灵感的馆舍，建筑于 2011 年启用。",
+      "features": [
+        "借鉴螺旋星系 M51 的建筑",
+        "部分活动使用数字天象厅",
+        "公开讲座与家庭工作坊"
+      ],
+      "plan": "先选好讲座、家庭工作坊或导览，再按入场时间上山。参加晚间场次，还要看回程班次。",
+      "photo": "从访客允许通行的园区路段稍微退后，更容易拍清两翼的弧线。室内摄影遵守活动规则。",
+      "transport": "在王座山按路牌往马克斯·普朗克天文研究所与天文学之家方向走。导航输入 Königstuhl 17。馆方给出的缆车站大停车场步行距离约为 10–15 分钟。",
+      "access": "园区和室内通行按预约活动说明安排。如需了解台阶、坡道和座位，可向主办方询问。",
+      "hours": "场馆没有日常自由入场时段，可参加公开日程或预先安排的活动。",
+      "tickets": "费用和报名方式按所选讲座、工作坊或导览公布。",
+      "cultural": "场馆把天文学中的星系图案变成建筑，公开活动和穹顶放映面向不同年龄层。",
+      "observe": "入场前对照 M51 的旋臂图案，看建筑外墙的弧形如何模拟这种形状。",
+      "route": [
+        "从山顶缆车站或公交站前往研究所园区。",
+        "在天文学之家按活动说明找到指定入口。",
+        "参加预订活动，留足回到车站的时间。"
+      ],
+      "faq": [
+        [
+          "能临时进场看天象放映吗？",
+          "放映是部分活动的内容，建议先选合适场次。"
+        ],
+        [
+          "有亲子活动吗？",
+          "中心会发布家庭活动和工作坊。"
+        ],
+        [
+          "导航应该输哪个地址？",
+          "输入 Königstuhl 17，按天文学之家路牌前往。"
+        ],
+        [
+          "可以把车停到馆门口吗？",
+          "馆方请乘私家车到访的团队使用缆车和童话乐园附近的大停车场，再步行约 10–15 分钟。"
+        ],
+        [
+          "建筑以什么为原型？",
+          "弧形平面以螺旋星系 M51 为灵感。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "wolfsbrunnen",
+    "mapQuery": "Wolfsbrunnen Wolfsbrunnensteige 15 Heidelberg Schlierbach",
+    "source": "https://www.wolfsbrunnen-kultur.de/wolfsbrunnen",
+    "address": "Wolfsbrunnensteige 15, 69118 Heidelberg",
+    "duration": "35–75 min",
+    "photo": "Wolfsbrunenn Heidelberg (DSC08784).jpg",
+    "area": "outer",
+    "de": {
+      "name": "Wolfsbrunnen in Schlierbach",
+      "subtitle": "Quellen, Teiche und Kultur am bewaldeten Hang",
+      "intro": "Der Wolfsbrunnen liegt oberhalb von Schlierbach. Zwischen Quellfassungen, Wasserflächen und dem historischen Gebäude lässt sich eine ruhige Runde gehen. Ein beschilderter Rundweg erklärt, wie Wasserläufe und Gelände zusammenhängen.",
+      "operator": "Die Wolfsbrunnen gGmbH und der Förderverein Wolfsbrunnen kümmern sich um den Ort und sein Kulturprogramm. Restaurant und Veranstaltungen veröffentlichen eigene Termine.",
+      "history": "Die Quellfassungen und das historische Anwesen erinnern an den kurfürstlich genutzten Wolfsbrunnen. Das Kulturangebot knüpft heute an den historischen Ort an, während der Rundweg die Natur und Landschaft erklärt.",
+      "features": [
+        "Historische Quellfassungen und Wasserflächen",
+        "Beschilderter Rundweg zu Natur und Geschichte",
+        "Kulturveranstaltungen im historischen Anwesen"
+      ],
+      "plan": "Die Quellrunde lässt sich als eigener kurzer Spaziergang planen. Für eine Ausstellung, ein Konzert oder einen Restaurantbesuch Zeiten getrennt prüfen.",
+      "photo": "Wasser und historische Bauteile vom Weg aus zusammen aufnehmen. Für Spiegelungen eignet sich eine windstille Phase.",
+      "transport": "Aus Schlierbach der Wolfsbrunnensteige bergauf bis Hausnummer 15 folgen. Bei Anreise mit Bus oder Bahn den Fußweg am Hang in die Planung aufnehmen.",
+      "access": "Am Wasser auf den Wegen bleiben und Kinder beaufsichtigen. Der Anstieg vom Stadtteil liegt am Hang.",
+      "hours": "Den Rundweg am besten bei Tageslicht besuchen. Museum, Veranstaltungen und Gastronomie haben jeweils eigene Zeiten.",
+      "tickets": "Der Rundweg ist frei zugänglich. Für Konzerte und andere Veranstaltungen gelten die jeweiligen Ticketangaben.",
+      "cultural": "Die Kombination von Quelle, historischem Anwesen und kleinen Kulturformaten macht den Halt für Natur- und Geschichtsinteressierte interessant.",
+      "observe": "Achten Sie auf Unterschiede zwischen den gefassten Quellen, den sichtbaren Wasserläufen und den ruhigen Becken.",
+      "route": [
+        "An der Wolfsbrunnensteige zum historischen Anwesen gehen.",
+        "Dem ausgeschilderten Rundweg an den Quellen und Wasserflächen folgen.",
+        "Zum Eingang zurückkehren oder ein gebuchtes Kulturangebot besuchen."
+      ],
+      "faq": [
+        [
+          "Gibt es vor Ort etwas zu essen?",
+          "Die Kulturseite verweist auf die Gastronomie im Anwesen. Öffnung und Reservierung separat prüfen."
+        ],
+        [
+          "Kann man den Rundweg ohne Veranstaltung gehen?",
+          "Ja. Der Rundweg lässt sich als eigener Spaziergang einplanen."
+        ],
+        [
+          "Was gibt es im Museum?",
+          "Die Dauerausstellung behandelt die Geschichte des Wolfsbrunnens, ergänzt durch wechselnde Ausstellungen."
+        ],
+        [
+          "Ist der Zugang vom Stadtteil flach?",
+          "Nein, die Wolfsbrunnensteige führt bergauf. Rechnen Sie vom Verkehrshalt zusätzlichen Fußweg ein."
+        ],
+        [
+          "Was eignet sich als kurzer Besuch ohne Innenprogramm?",
+          "Gehen Sie vom historischen Anwesen zur Quellfassung und folgen Sie der Beschilderung für die Wasserrunde."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Wolfsbrunnen in Schlierbach",
+      "subtitle": "Springs, pools and culture on a wooded hillside",
+      "intro": "Wolfsbrunnen lies above Schlierbach. The spring structures, water and historic building make a quiet loop. Signs on the circular path explain how the watercourses and surrounding terrain fit together.",
+      "operator": "Wolfsbrunnen gGmbH and the Wolfsbrunnen support association look after the site and its cultural programme. The restaurant and event organisers publish their own schedules.",
+      "history": "The spring structures and historic property recall the Wolfsbrunnen used by the electors. The cultural programme now brings people to the historic site, while the trail interprets its landscape and nature.",
+      "features": [
+        "Historic spring structures and water",
+        "Signed circular path about landscape and history",
+        "Cultural events in a historic property"
+      ],
+      "plan": "Treat the spring loop as a short outing in its own right. Check the separate schedules for an exhibition, concert or restaurant visit.",
+      "photo": "Frame the water and historic structures from the path. Try when there is little wind for reflections.",
+      "transport": "Follow Wolfsbrunnensteige uphill from Schlierbach to number 15. If arriving by bus or rail, allow for the walk up the hillside.",
+      "access": "Stay on the paths near water and supervise children. The approach from the district is uphill.",
+      "hours": "Visit the outdoor trail in daylight. The museum, events and restaurant each set their own hours.",
+      "tickets": "The circular trail is free to visit. Concerts and other events follow their individual ticket arrangements.",
+      "cultural": "The springs, historic building and small cultural events make this a stop for visitors interested in both landscape and local history.",
+      "observe": "Look for the differences between the stone spring structures, moving channels and still pools.",
+      "route": [
+        "Follow Wolfsbrunnensteige to the historic property.",
+        "Take the signed circular walk past the springs and water.",
+        "Return to the entrance or stay for a booked cultural event."
+      ],
+      "faq": [
+        [
+          "Is there somewhere to eat?",
+          "The cultural site lists the restaurant in the property. Check its opening and reservations separately."
+        ],
+        [
+          "Can I walk the loop without attending an event?",
+          "Yes. It works as a visit in its own right."
+        ],
+        [
+          "What can I see in the museum?",
+          "Its permanent exhibition explains the history of Wolfsbrunnen, alongside a changing programme."
+        ],
+        [
+          "Is the walk up from Schlierbach level?",
+          "Wolfsbrunnensteige climbs uphill. Allow extra walking time from the bus or train stop."
+        ],
+        [
+          "What works for a quick visit without an indoor programme?",
+          "Walk from the historic property to the spring and follow the signs around the water."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡狼泉",
+      "subtitle": "施利尔巴赫山坡上的泉眼、水池与文化活动",
+      "intro": "狼泉位于施利尔巴赫上方。泉眼构筑物、池水与历史建筑串成一段安静的散步路线。环线说明牌解释水流与周边地形的关系。",
+      "operator": "狼泉公益有限公司和狼泉支持协会照管场地及文化项目，餐厅和各场活动另有时间安排。",
+      "history": "泉眼构筑物和历史建筑保留了普法尔茨选侯时期狼泉的痕迹。如今文化活动延续了历史场地的使用，环线也解释周边自然景观。",
+      "features": [
+        "历史泉眼构筑物与水面",
+        "介绍自然与历史的环形小径",
+        "历史建筑内的文化活动"
+      ],
+      "plan": "可以只走泉水环线。若要看展、听音乐会或用餐，应分别查询时间。",
+      "photo": "从步道把水面与老建筑一起纳入画面。等风小时，更容易拍到倒影。",
+      "transport": "从施利尔巴赫沿 Wolfsbrunnensteige 上坡至 15 号。若搭公交或火车到该区，需留出步行上坡时间。",
+      "access": "临水路段沿步道通行，照看同行儿童。从街区过来需要上坡。",
+      "hours": "建议白天走户外环线。博物馆、活动和餐饮各有开放安排。",
+      "tickets": "环线免费，音乐会及其他活动按各场次规定购票。",
+      "cultural": "泉水、历史建筑与小型文化活动相邻，适合同时对当地自然和历史有兴趣的游客。",
+      "observe": "比较石造泉眼、流动的水渠和较平静的水池，能看懂这里的水系布局。",
+      "route": [
+        "沿 Wolfsbrunnensteige 到历史建筑。",
+        "跟着环线路牌走过泉眼与水面。",
+        "回到入口，或参加已预约的文化活动。"
+      ],
+      "faq": [
+        [
+          "现场能用餐吗？",
+          "文化官网列有场地内的餐饮信息，开放和预约请分开查询。"
+        ],
+        [
+          "不参加活动能走环线吗？",
+          "可以。环线可单独作为散步目的地。"
+        ],
+        [
+          "博物馆看什么？",
+          "常设展介绍狼泉的历史，另有更换展览。"
+        ],
+        [
+          "从街区步行过来平坦吗？",
+          "Wolfsbrunnensteige 是上坡路，从公交站或火车站出发应多留一点时间。"
+        ],
+        [
+          "不参加室内活动，短时间看什么？",
+          "从老建筑走到泉眼，按水边环线路牌走一圈。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "zollhofgarten",
+    "mapQuery": "Zollhofgarten Bahnstadt Heidelberg",
+    "source": "https://www.heidelberg.de/7071_34581_34997_35029_213755_316535_407657_2473112_5508826_5512677.html",
+    "address": "Am Zollhofgarten, 69115 Heidelberg",
+    "duration": "30–60 min",
+    "photo": "Bahnstadt Zollhofgarten.jpg",
+    "area": "outer",
+    "de": {
+      "name": "Zollhofgarten",
+      "subtitle": "Spielplatz und Eisenbahnspuren in der Bahnstadt",
+      "intro": "Der langgestreckte Park verbindet im neuen Heidelberger Stadtteil ehemalige Güterhallen, Rasenflächen und Spielbereiche. Der große Spielplatz ist ein guter Grund für einen Familienhalt, während die geraden Wege die alte Eisenbahnstruktur ablesbar machen.",
+      "operator": "Die Stadt Heidelberg hat die öffentliche Anlage der Bahnstadt angelegt und informiert über Park und Spielbereiche.",
+      "history": "Die Freifläche öffnete 2014. Die Planung übernahm das Motiv der ehemaligen Rangiergleise und erhielt Teile der Laderampen an den benachbarten Güterhallen.",
+      "features": [
+        "Großer Spielplatz mit Kletterfelsen",
+        "Rasen, Basketball und Beachvolleyball",
+        "Wege mit Motiven des früheren Bahnhofs"
+      ],
+      "plan": "Mit Kindern erst den Spielplatz einplanen, anschließend die lineare Anlage bis zu den ehemaligen Güterhallen entlanggehen. Bälle und anderes Spielgerät bei Bedarf selbst mitbringen.",
+      "photo": "Vom Rand des Wegs entlang der alten Güterhallen fotografieren. So lässt sich die lange Form des Parks im Verhältnis zu den Gebäuden zeigen.",
+      "transport": "Vom Hauptbahnhof auf der Bahnstadtseite zu Fuß oder mit der Straßenbahn bis Gadamerplatz fahren und zum Zollhofgarten weitergehen.",
+      "access": "Die öffentlichen Wege um die Grünanlage eignen sich für eine kurze Runde mit Kinderwagen. Spiel- und Sportflächen gemeinsam nutzen.",
+      "hours": "Öffentliche Grünanlage. Für Spiel- und Sportflächen örtliche Hinweise beachten.",
+      "tickets": "Der Eintritt zum Park ist frei. Veranstaltungen in den benachbarten Hallen haben eigene Regeln.",
+      "cultural": "Im Park kann man den Umbau des Rangierbahnhofs in einen Stadtteil an den erhaltenen Rampen und Gleismotiven nachvollziehen.",
+      "observe": "Suchen Sie im Wegeverlauf nach eingebauten Gleiselementen und vergleichen Sie deren Richtung mit der Fassade der Güterhallen.",
+      "route": [
+        "Vom Hauptbahnhof oder Gadamerplatz zu den Rasenflächen gehen.",
+        "Spielbereich und Sportflächen nach Interesse einplanen.",
+        "Entlang der ehemaligen Güterhallen zurückgehen."
+      ],
+      "faq": [
+        [
+          "Gibt es Spielgeräte für Kinder?",
+          "Die Stadt nennt ein Holzklettergerüst, Schaukeln und einen eigens entworfenen Kletterfelsen."
+        ],
+        [
+          "Was kann ich sehen, wenn ich keinen Spielplatzbesuch plane?",
+          "Vergleichen Sie die linearen Wege und alten Laderampen als Spuren des Rangierbahnhofs."
+        ],
+        [
+          "Ist der Park vom Hauptbahnhof zu Fuß erreichbar?",
+          "Ja, verlassen Sie den Bahnhof in Richtung Bahnstadt."
+        ],
+        [
+          "Kann man im Park Sport treiben?",
+          "Ja. Die Stadt nennt Basketball und Beachvolleyball. Bringen Sie bei Bedarf einen Ball mit."
+        ],
+        [
+          "Welches Detail erinnert am stärksten an den alten Bahnhof?",
+          "Achten Sie auf die Gleiselemente im Weg und die erhaltenen Laderampen der Güterhallen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Zollhofgarten Park",
+      "subtitle": "Playground and railway traces in Bahnstadt",
+      "intro": "This long park connects former freight sheds, lawns and play areas in Heidelberg’s newer Bahnstadt district. The large playground makes a family stop worthwhile, while the straight paths preserve the old railway layout in the landscape.",
+      "operator": "The City of Heidelberg created the public park and publishes information about its grounds and play areas.",
+      "history": "The park opened in 2014. Its design echoes the old sidings and retains parts of the loading platforms at the adjoining freight sheds.",
+      "features": [
+        "Large playground with climbing rock",
+        "Lawns, basketball and beach volleyball",
+        "Paths inspired by the former freight yard"
+      ],
+      "plan": "With children, start at the playground and then walk the length of the park past the former sheds. Bring any balls or other play equipment you need.",
+      "photo": "Use the edge of the path by the former freight sheds to show the long park in relation to the industrial buildings.",
+      "transport": "Walk from the main station on the Bahnstadt side, or take a tram to Gadamerplatz and continue to Zollhofgarten on foot.",
+      "access": "Public paths around the green make a short stroller loop. Share the play and sports facilities with other users.",
+      "hours": "Public park. Follow posted instructions for the play and sports areas.",
+      "tickets": "The park is free. Events in the adjacent halls have their own admission arrangements.",
+      "cultural": "The ramps and railway motifs show how the former freight yard became part of a new district.",
+      "observe": "Look for rail elements set into the routes and compare their direction with the sides of the freight sheds.",
+      "route": [
+        "Walk from the main station or Gadamerplatz to the lawns.",
+        "Choose the play or sports areas that suit your group.",
+        "Return along the former freight sheds."
+      ],
+      "faq": [
+        [
+          "Are there play facilities for children?",
+          "The city lists a wooden climbing frame, swings and a purpose-designed climbing rock."
+        ],
+        [
+          "What if I am not visiting the playground?",
+          "Compare the linear paths and the old loading ramps to trace the former freight yard."
+        ],
+        [
+          "Can I walk from the main station?",
+          "Yes. Leave the station on the Bahnstadt side."
+        ],
+        [
+          "Can I play sport in the park?",
+          "Yes. The city lists basketball and beach volleyball courts. Bring a ball if you need one."
+        ],
+        [
+          "What is the clearest link to the former railway yard?",
+          "Look for the track elements in the paths and the former loading ramps beside the freight sheds."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "佐尔霍夫花园",
+      "subtitle": "铁路新区里的儿童游乐场与旧货运线索",
+      "intro": "这座狭长的公园把海德堡铁路新区的旧货运仓库、草地和游戏区串在一起。家庭可在大型游乐场停留，沿笔直步道散步时也能读出旧铁路的布局。",
+      "operator": "海德堡市建设这处公共绿地，并发布公园及游戏设施信息。",
+      "history": "公园于 2014 年开放，设计借用了旧调车轨道的走向，也保留了相邻货运仓库的部分装卸平台。",
+      "features": [
+        "带攀爬石的大型儿童游乐场",
+        "草地、篮球和沙滩排球",
+        "借鉴铁路布局的步道"
+      ],
+      "plan": "带小孩可以先去游戏区，再沿公园往旧货运仓库走。想打球或玩其他项目，可自带器材。",
+      "photo": "在旧货运仓库旁的步道边拍摄，把线形公园和原工业建筑放在同一画面里。",
+      "transport": "从海德堡中央车站的铁路新区一侧步行，或搭电车到 Gadamerplatz 后走到公园。",
+      "access": "绿地周边公共步道适合推婴儿车走一小圈。游戏和运动区域请与其他游客共同使用。",
+      "hours": "公共绿地，游乐和运动区遵守现场提示。",
+      "tickets": "公园免费开放，相邻场馆内的活动有各自入场规则。",
+      "cultural": "保留下来的装卸平台和轨道元素，能看出原调车场怎样被改造成新社区。",
+      "observe": "找找步道内嵌的轨道元素，对照它们与旧货运仓库外墙的方向。",
+      "route": [
+        "从中央车站或 Gadamerplatz 步行到草坪。",
+        "按同行者兴趣逛游戏区和球场。",
+        "沿旧货运仓库步行返回。"
+      ],
+      "faq": [
+        [
+          "有哪些儿童设施？",
+          "市政府介绍园内有木制攀爬架、秋千和为公园设计的攀爬石。"
+        ],
+        [
+          "不去游乐场还能看什么？",
+          "顺着笔直的步道看老装卸平台，辨认货运站的遗迹。"
+        ],
+        [
+          "中央车站能走过去吗？",
+          "可以，从车站往铁路新区方向出站。"
+        ],
+        [
+          "公园可以做哪些运动？",
+          "市政府列出篮球与沙滩排球场，有需要可以自带球。"
+        ],
+        [
+          "哪里最容易看出旧铁路用途？",
+          "留意步道里的轨道元素，以及货运仓库旁保留的装卸平台。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tankturm",
+    "mapQuery": "TANKTURM Eppelheimer Straße 46 Heidelberg",
+    "source": "https://www.tankturm.de/anfahrt",
+    "address": "Eppelheimer Straße 46, 69115 Heidelberg",
+    "duration": "25–90 min",
+    "photo": "Tankturm Heidelberg (DSC05114).jpg",
+    "area": "outer",
+    "de": {
+      "name": "TANKTURM Heidelberg",
+      "subtitle": "Backsteinerner Bahnwasserturm mit Kulturprogramm",
+      "intro": "Der TANKTURM steht an der Eppelheimer Straße. Der hohe Turm über den niedrigen Seitenflügeln macht die frühere Aufgabe des Eisenbahnbaus sichtbar. Heute kommt man für ausgewählte Ausstellungen und Kulturveranstaltungen ins Haus.",
+      "operator": "Das von den AAg Architekten erworbene Denkmal wird als TANKTURM betrieben. Das Team veröffentlicht Kulturtermine und Besuchshinweise.",
+      "history": "Der Bahnwasserturm entstand Ende der 1920er Jahre. Bis in die 1970er Jahre diente sein Speicher zur Wasserversorgung der Dampflokomotiven. Nach dem Umbau eröffnete der neue TANKTURM Ende 2015.",
+      "features": [
+        "Ehemaliger Bahnwasserturm aus Backstein",
+        "Seitliche Werkstattflügel",
+        "Kunst und Veranstaltungen im umgenutzten Denkmal"
+      ],
+      "plan": "Planen Sie die Außenansicht bei einem Bahnstadt-Spaziergang ein. Für den Innenraum vorab eine öffentliche Veranstaltung oder Ausstellung auswählen.",
+      "photo": "Aus etwas Abstand an der Eppelheimer Straße fotografieren, damit Turm und Seitenflügel gemeinsam ins Bild passen. Auf öffentlichen Wegen bleiben.",
+      "transport": "Vom Heidelberger Hauptbahnhof Richtung Bahnstadt und weiter zur Eppelheimer Straße. Für Autofahrten die aktuelle Wegbeschreibung des Betreibers nutzen.",
+      "access": "Zuschauerräume und Zugänge hängen von der konkreten Veranstaltung ab. Bei Bedarf die stufenfreie Anreise und den Saalzugang vorab erfragen.",
+      "hours": "Außenansicht vom Straßenraum. Innenbesuche richten sich nach dem jeweiligen Kulturprogramm.",
+      "tickets": "Die Außenansicht ist frei. Karten und Eintritt für einzelne Veranstaltungen werden gesondert bekanntgegeben.",
+      "cultural": "Die Umnutzung lässt Technikgeschichte und heutige Kultur am gleichen Gebäude sichtbar werden. Der ehemalige Wasserbau gibt dem Veranstaltungsort seine Form.",
+      "observe": "Vergleichen Sie von außen den hohen Speicherbereich mit den niedrigen Seitenflügeln. So werden die früheren Funktionen des Baus gut lesbar.",
+      "route": [
+        "Zur Eppelheimer Straße 46 gehen.",
+        "Den ehemaligen Wasserbau und die Seitenflügel vom Gehweg aus ansehen.",
+        "Bei entsprechendem Termin den ausgewiesenen Veranstaltungseingang nutzen."
+      ],
+      "faq": [
+        [
+          "Kann ich den TANKTURM spontan innen besichtigen?",
+          "Wählen Sie für einen Innenbesuch einen veröffentlichten Kulturtermin."
+        ],
+        [
+          "Ist dies der Wasserturm am Czernyring?",
+          "Der TANKTURM liegt an der Eppelheimer Straße 46. Der Wasserturm am Czernyring ist ein eigenständiger Bau."
+        ],
+        [
+          "Was lief durch den früheren Turm?",
+          "Von hier wurden Dampflokomotiven mit Wasser versorgt."
+        ],
+        [
+          "Wie plane ich die Anfahrt bei Arbeiten in der Eppelheimer Straße?",
+          "Vor einer Autofahrt die aktuelle Anfahrtsseite des TANKTURMS mit Hinweisen zu Umleitungen prüfen."
+        ],
+        [
+          "Kann ich für eine kurze Architekturroute noch etwas in der Bahnstadt ansehen?",
+          "Ja. Am Zollhofgarten sind entlang der ehemaligen Güterhallen weitere Spuren des Güterbahnhofs zu sehen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "TANKTURM Heidelberg",
+      "subtitle": "A brick railway water tower with a cultural programme",
+      "intro": "TANKTURM stands on Eppelheimer Straße. The high tower and low side wings reveal the building’s former railway function. Today visitors can go inside for selected exhibitions and cultural events.",
+      "operator": "AAg Architects acquired the historic building. The TANKTURM team publishes cultural dates and visitor instructions.",
+      "history": "The railway water tower was built in the late 1920s. Its reservoir supplied steam locomotives into the 1970s. The converted TANKTURM opened in late 2015.",
+      "features": [
+        "Former brick railway water tower",
+        "Low former workshop wings",
+        "Art and events in an adapted industrial building"
+      ],
+      "plan": "Include the exterior on a walk through Bahnstadt. For the interior, choose a public event or exhibition before you go.",
+      "photo": "Step back on the public pavement along Eppelheimer Straße to fit the tower and wings together in the frame.",
+      "transport": "From Heidelberg Hauptbahnhof, head towards Bahnstadt and continue to Eppelheimer Straße. Drivers should check the venue’s current directions.",
+      "access": "Rooms and entrances vary by event. If needed, ask in advance about step-free approach and room access.",
+      "hours": "The exterior is visible from the street. Indoor access follows the venue’s cultural programme.",
+      "tickets": "There is no charge to see the exterior. Individual events publish their own ticket arrangements.",
+      "cultural": "The reuse keeps railway engineering visible in a cultural venue. The former water-storage function still determines the building’s shape.",
+      "observe": "Compare the high reservoir section with the low side wings to see how the former functions shaped the building.",
+      "route": [
+        "Go to Eppelheimer Straße 46.",
+        "See the water tower and side wings from the public pavement.",
+        "Use the indicated event entrance if attending a scheduled programme."
+      ],
+      "faq": [
+        [
+          "Can I walk in to see the interior?",
+          "Pick a published cultural event for an indoor visit."
+        ],
+        [
+          "Is this the water tower at Czernyring?",
+          "TANKTURM is at Eppelheimer Straße 46. The Czernyring water tower is a separate structure."
+        ],
+        [
+          "What was the tower used for?",
+          "It stored water for steam locomotives."
+        ],
+        [
+          "How should I plan for roadworks on Eppelheimer Straße?",
+          "Check TANKTURM’s directions for current diversions before driving."
+        ],
+        [
+          "What else can I see on a short Bahnstadt architecture walk?",
+          "Zollhofgarten retains more freight railway details next to the former goods sheds."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡坦克塔文化空间",
+      "subtitle": "由铁路储水塔改建的砖砌文化场馆",
+      "intro": "坦克塔位于 Eppelheimer Straße。中央塔身高于两侧附属建筑，旧铁路设施的功能仍能从外形读出来。现在，可以通过部分展览和文化活动入内。",
+      "operator": "AAg 建筑事务所购入这处工业遗产。坦克塔场馆团队公布文化活动日程和访客须知。",
+      "history": "铁路水塔建于 1920 年代末，直至 1970 年代仍为蒸汽机车供水。改造后的坦克塔空间于 2015 年底启用。",
+      "features": [
+        "砖砌铁路水塔",
+        "低矮的旧工场侧翼",
+        "工业遗产内的艺术与活动"
+      ],
+      "plan": "可将外观安排在铁路新区散步途中。想入内参观，先选一场公开活动或展览。",
+      "photo": "在 Eppelheimer Straße 的公共人行道稍退几步，把塔身和两翼放在一起拍摄。",
+      "transport": "从海德堡中央车站往铁路新区方向走，再前往 Eppelheimer Straße。驾车宜看场馆最新抵达指引。",
+      "access": "活动使用的房间和入口可能不同。需要无台阶通行，可提前向主办方询问路线。",
+      "hours": "外部可从街道观看。室内参观随场馆文化日程安排。",
+      "tickets": "看外观免费，各场活动另行公布入场和票务规定。",
+      "cultural": "这次改造把旧铁路工程与当代文化放在同一座建筑里，储水结构仍决定着场馆的外形。",
+      "observe": "对照高处储水部分和低矮的两翼，从建筑体量辨认过去的不同用途。",
+      "route": [
+        "到 Eppelheimer Straße 46 号。",
+        "从公共人行道看旧水塔及两翼。",
+        "如果有预定活动，再按公告使用指定入口。"
+      ],
+      "faq": [
+        [
+          "能临时入内看看吗？",
+          "若想参观内部，请挑选场馆公布的文化活动。"
+        ],
+        [
+          "这是 Czernyring 的水塔吗？",
+          "坦克塔在 Eppelheimer Straße 46 号，Czernyring 的水塔是另一座建筑。"
+        ],
+        [
+          "原先的水塔有什么用途？",
+          "为蒸汽机车储存并供应水。"
+        ],
+        [
+          "Eppelheimer Straße 若施工，该怎么走？",
+          "驾车前查看场馆抵达页面公布的临时绕行路线。"
+        ],
+        [
+          "铁路新区还有什么适合顺路看的建筑？",
+          "佐尔霍夫花园相邻的旧货运仓库和装卸平台保留着更多铁路痕迹。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "schloss-schwetzingen",
+    "mapQuery": "Schloss und Schlossgarten Schwetzingen Haupteingang Schlossplatz",
+    "source": "https://www.schloss-schwetzingen.de/besuchsinformation/anfahrt/",
+    "address": "Schloss Mittelbau, 68723 Schwetzingen",
+    "duration": "2–4 h",
+    "photo": "Schloss Schwetzingen - Schwetzingen Castle - 2026 - 01.jpg",
+    "area": "daytrip",
+    "de": {
+      "name": "Schloss und Schlossgarten Schwetzingen",
+      "subtitle": "Kurfürstliche Sommerresidenz und Gartenkunst westlich von Heidelberg",
+      "intro": "Vom Schlossplatz führt der Weg über den Ehrenhof in die Gartenanlage. Das barock geordnete Parterre eröffnet den Besuch; in den weiter entfernten Partien wechseln gerade Blickachsen mit landschaftlichen Wegen. Das Schloss und der Garten bilden zusammen einen halbtägigen Ausflug.",
+      "operator": "Die Staatlichen Schlösser und Gärten Baden-Württemberg betreuen Schloss und Schlossgarten und veröffentlichen Führungen und Öffnungszeiten.",
+      "history": "Das Ensemble diente Kurfürst Carl Theodor als Sommerresidenz. Die Anlage verbindet höfische Architektur mit unterschiedlichen Stilen der Gartenkunst des 18. Jahrhunderts.",
+      "features": [
+        "Schlossfassade und Ehrenhof",
+        "Barocke Gartenachse und landschaftliche Partien",
+        "Gartenmoschee und weitere Gartenbauten"
+      ],
+      "plan": "Für die Innenräume zuerst einen Führungstermin wählen. Ohne Führung lässt sich der Schwerpunkt auf das Parterre, die landschaftlichen Wege und die Gartenmoschee legen.",
+      "photo": "Vom zentralen Gartenweg lässt sich die Schlossfassade über die Symmetrie des Parterres aufnehmen. Am Rückweg die Blickrichtung umkehren.",
+      "transport": "Vom Bahnhof Schwetzingen führt der Fußweg über die Carl-Theodor-Straße zum Schlossplatz. Ab Heidelberg nennt der Betreiber unter anderem den Bus 717 oder Straßenbahn 22 mit Umstieg in Eppelheim auf Bus 713.",
+      "access": "Für längere Gartenwege bequeme Schuhe einplanen. Informationen zur Zugänglichkeit einzelner Räume und Gartenbauten liefert der Betreiber.",
+      "hours": "Der Garten hat saisonale Öffnungszeiten und einen letzten Einlass. Schlossräume sind im Rahmen einer Führung zu besichtigen.",
+      "tickets": "Für den Garten wird Eintritt erhoben. Vorab prüfen, welcher Tarif oder welche Führung den gewünschten Schlossbesuch umfasst.",
+      "cultural": "Die barocke Symmetrie und die freieren Gartenteile zeigen, welche Vorstellungen von Gestaltung an einem kurfürstlichen Hof nebeneinanderstanden.",
+      "observe": "Gehen Sie erst auf der zentralen Achse und dann bewusst auf einen gebogenen Weg. So verändert sich, welche Bauwerke und Aussichten auftauchen.",
+      "route": [
+        "Am Schlossplatz in den Ehrenhof zur Kasse gehen.",
+        "Vom Parterre über seitliche Wege zu den landschaftlichen Gartenpartien gehen.",
+        "Den Rückweg passend zur reservierten Führung oder zum Gartenschluss planen."
+      ],
+      "faq": [
+        [
+          "Kann man Schlossräume ohne Führung ansehen?",
+          "Die Innenräume werden im Rahmen einer Führung besichtigt."
+        ],
+        [
+          "Wie viel Zeit braucht der Garten?",
+          "Für einen Rundgang mit einigen Gartenbauten sind zwei bis drei Stunden ein sinnvoller Richtwert."
+        ],
+        [
+          "Wo liegt der Haupteingang?",
+          "Am Schlossplatz, mit Kasse und Gartenzugang im Ehrenhof."
+        ],
+        [
+          "Kann ich mit öffentlichen Verkehrsmitteln aus Heidelberg kommen?",
+          "Der Betreiber nennt unter anderem Bus 717 oder Straßenbahn 22 mit Umstieg auf den Bus 713 in Eppelheim."
+        ],
+        [
+          "Wo lasse ich mein Fahrrad stehen?",
+          "Laut Betreiber gibt es Fahrradständer im Ehrenhof rechts hinter dem Kassenhäuschen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Schwetzingen Palace and Gardens",
+      "subtitle": "An electoral summer residence and garden west of Heidelberg",
+      "intro": "From Schlossplatz, cross the entrance court to the gardens. The formal Baroque parterre opens the visit; farther in, straight sightlines give way at times to curving landscape paths. The palace and grounds make a half-day outing together.",
+      "operator": "The State Palaces and Gardens of Baden-Württemberg manages the palace and gardens and publishes tour and opening information.",
+      "history": "The ensemble was Elector Carl Theodor’s summer residence. It combines court architecture with different styles of eighteenth-century garden design.",
+      "features": [
+        "Palace façade and entrance court",
+        "Formal garden axis and landscape paths",
+        "Garden mosque and other garden buildings"
+      ],
+      "plan": "Choose a palace tour first if you want to see the rooms. Otherwise focus on the parterre, landscape paths and garden mosque.",
+      "photo": "Use the central path and the parterre’s symmetry to frame the palace. On the return, turn around to photograph the opposite view down the axis.",
+      "transport": "From Schwetzingen station, follow Carl-Theodor-Straße to Schlossplatz. The operator lists bus 717 from Heidelberg or tram 22 with a transfer to bus 713 in Eppelheim.",
+      "access": "Wear comfortable shoes for the longer garden paths. The operator explains access to individual interiors and garden buildings.",
+      "hours": "The garden has seasonal opening hours and a final admission time. Palace interiors are visited on a guided tour.",
+      "tickets": "The gardens charge admission. Check which ticket or tour covers the parts of the palace you want to see.",
+      "cultural": "Formal symmetry and freer garden layouts coexist here, showing how different design ideas were used at an electoral court.",
+      "observe": "Walk along the main axis first and then deliberately take a winding path. Notice how the buildings and views appear in a different order.",
+      "route": [
+        "Enter from Schlossplatz and go to the ticket office in the court.",
+        "Walk through the parterre and take side paths into the landscape garden.",
+        "Time your return for your booked tour or the garden’s closing time."
+      ],
+      "faq": [
+        [
+          "Can I see the palace rooms without a tour?",
+          "The interiors are visited on guided tours."
+        ],
+        [
+          "How long should I allow for the gardens?",
+          "Two to three hours works for a walk with stops at several garden buildings."
+        ],
+        [
+          "Where is the main entrance?",
+          "At Schlossplatz. The entrance court contains the ticket office and the gate to the garden."
+        ],
+        [
+          "Can I come from Heidelberg by public transport?",
+          "The operator lists bus 717 or tram 22 with a transfer to bus 713 in Eppelheim."
+        ],
+        [
+          "Where can I park a bicycle?",
+          "The operator lists bicycle racks in the entrance court on the right behind the ticket booth."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "施韦青根宫与宫廷花园",
+      "subtitle": "海德堡以西的选侯夏宫和园林",
+      "intro": "从宫殿广场穿过前庭，即可进入花园。先看整齐对称的巴洛克花坛，再往深处走，直线轴景与曲折的风景式小径交替出现。宫殿和花园合起来适合半日游。",
+      "operator": "巴登-符腾堡州宫殿与园林管理机构负责宫殿和花园，并公布导览和开放安排。",
+      "history": "这组建筑与花园曾是选侯卡尔·特奥多尔的夏宫，宫廷建筑与多种 18 世纪园艺设计在此结合。",
+      "features": [
+        "宫殿立面与礼仪前庭",
+        "巴洛克园林中轴和风景式步道",
+        "园林清真寺及其他园林建筑"
+      ],
+      "plan": "想看宫殿室内，先选导览场次。只逛花园，可把时间留给花坛、自然式小径和园林清真寺。",
+      "photo": "站在花园中轴线上，以对称花坛引导视线拍向宫殿。返程时转身沿中轴拍摄反向景致。",
+      "transport": "从 Schwetzingen 火车站沿 Carl-Theodor-Straße 步行到宫殿广场。运营方列出从海德堡来的 717 路公交，也可搭 22 路电车，在 Eppelheim 转 713 路公交。",
+      "access": "花园步行距离较长，宜穿舒适鞋。各室内空间和园林建筑的通行情况请看管理方说明。",
+      "hours": "花园按季节开放并设最晚入场时间。宫殿室内须随导览参观。",
+      "tickets": "进入花园需要购票。若还要看室内，先确定所购门票或导览涵盖哪些区域。",
+      "cultural": "规整的花坛与更自由的风景式布局相邻，可以看出选侯宫廷如何并用不同的园林设计。",
+      "observe": "先沿中轴直行，再有意拐入一条曲径，留意建筑和风景出现的顺序有何变化。",
+      "route": [
+        "从宫殿广场进前庭，到售票处。",
+        "经过花坛，从侧径走到较自然的花园部分。",
+        "按照预约导览或闭园时间安排回程。"
+      ],
+      "faq": [
+        [
+          "可以自由进入宫殿房间吗？",
+          "室内随导览参观。"
+        ],
+        [
+          "花园该留多久？",
+          "想步行环游并看几处园林建筑，建议预留两至三小时。"
+        ],
+        [
+          "主入口在哪里？",
+          "从宫殿广场进入，售票处和花园入口都在前庭。"
+        ],
+        [
+          "能从海德堡搭公共交通去吗？",
+          "运营方列有 717 路公交，或搭 22 路电车在 Eppelheim 换乘 713 路。"
+        ],
+        [
+          "自行车停哪里？",
+          "运营方说明，自行车架在前庭售票亭后方右侧。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "burgfeste-dilsberg",
+    "mapQuery": "Burgfeste Dilsberg Burghofweg 3a Neckargemünd",
+    "source": "https://www.burgfeste-dilsberg.de/en/visitor-information",
+    "address": "Burghofweg 3a, 69151 Neckargemünd",
+    "duration": "60–100 min",
+    "photo": "Bergfeste Dilsberg.jpg",
+    "area": "daytrip",
+    "de": {
+      "name": "Burgfeste Dilsberg",
+      "subtitle": "Ringmauer und Brunnenstollen hoch über dem Neckar",
+      "intro": "Dilsberg liegt auf einer Anhöhe oberhalb des Neckars. Hinter den Gassen der Bergsiedlung öffnet sich die Burgfeste mit Burgmauer und Blick ins Tal. Der Brunnenstollen bietet während der passenden Saison eine zweite, ganz andere Perspektive auf die Anlage.",
+      "operator": "Die Staatlichen Schlösser und Gärten Baden-Württemberg betreuen das Denkmal über die Schlossverwaltung Heidelberg. Gruppenführungen vermittelt die Tourist-Information Neckargemünd.",
+      "history": "Die Höhenburg wurde im Mittelalter angelegt. Teile wurden im 19. Jahrhundert abgetragen und später für den Besuch wieder hergerichtet. Burg und Siedlung zeigen, wie der Berg als gemeinsamer Verteidigungsstandort genutzt wurde.",
+      "features": [
+        "Ringmauer und Ausblick ins Neckartal",
+        "Burgsiedlung auf der Anhöhe",
+        "Saisonal begehbarer Brunnenstollen"
+      ],
+      "plan": "Reisen Sie mit Zeit für die Gassen und den Mauerrundgang an. Wer den Stollen sehen möchte, prüft vorab Saison, letzten Einlass und Hinweise zum Fledermausschutz.",
+      "photo": "Von der zugänglichen Mauer in Richtung Tal fotografieren. Die Türme, Dächer und Flussbiegungen wirken zusammen besser mit etwas Abstand zur Brüstung.",
+      "transport": "Vom Heidelberger Hauptbahnhof mit der Bahn nach Neckargemünd und dort in Bus 753 umsteigen. An Dilsberg Vor dem Tor aussteigen und durch die Bergsiedlung zur Burg gehen.",
+      "access": "Mauer- und Stollenbesuch können Stufen, Enge und unebenen Boden einschließen. Für stufenarme Bereiche die Angaben des Betreibers nutzen.",
+      "hours": "Burg und Burghof sind saisonal geöffnet. Für den Stollen gelten eigene Termine und ein früherer letzter Einlass.",
+      "tickets": "Für die Burg wird Eintritt erhoben. Führungen und ihr Leistungsumfang sind getrennt im Besucherangebot aufgeführt.",
+      "cultural": "Auf dem Berg lässt sich das Verhältnis von Siedlung, Ringmauer und Flusstal unmittelbar ablesen. Der Stollen zeigt, wie wichtig die Wassererschließung für die Festung war.",
+      "observe": "Oben die Lage des Flusses zur Ringmauer vergleichen. Im Stollen nur den freigegebenen Abschnitt begehen.",
+      "route": [
+        "Von der Haltestelle Vor dem Tor ins Dorf gehen.",
+        "Durch den Burghof zur zugänglichen Mauer und zum Aussichtspunkt gehen.",
+        "Bei geöffnetem Stollen den Besuch vor dessen letztem Einlass abschließen."
+      ],
+      "faq": [
+        [
+          "Ist der Stollen ganzjährig geöffnet?",
+          "Nein. Er hat eine eigene Saison, unter anderem zum Schutz überwinternder Fledermäuse."
+        ],
+        [
+          "Kann man ohne Auto kommen?",
+          "Ja. In Neckargemünd von der Bahn in Bus 753 umsteigen und bei Dilsberg Vor dem Tor aussteigen."
+        ],
+        [
+          "Was lohnt sich bei kurzer Zeit?",
+          "Den Burghof und den Blick von der zugänglichen Mauer verbinden."
+        ],
+        [
+          "Wo ist der Eingang zur Burgfeste?",
+          "Die Besuchsadresse lautet Burghofweg 3a. Die Haltestelle Vor dem Tor liegt außerhalb der Gassen der Bergsiedlung."
+        ],
+        [
+          "Muss ich mich um eine Gruppenführung vorab kümmern?",
+          "Gruppenführungen laufen nach Vereinbarung mit der Tourist-Information in Neckargemünd."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Dilsberg Fortress Ruins",
+      "subtitle": "A ring wall and well tunnel high above the Neckar",
+      "intro": "Dilsberg stands on a hill above the Neckar. Beyond the village lanes, the fortress opens onto its wall and a view of the valley. In season, the well tunnel gives a different way to understand the site.",
+      "operator": "The State Palaces and Gardens of Baden-Württemberg manages the monument through the Heidelberg palace administration. Neckargemünd Tourist Information arranges group tours.",
+      "history": "The hilltop castle dates to the Middle Ages. Some parts were dismantled in the nineteenth century and later restored for visitors. The fortress and village show how the hill served both settlement and defence.",
+      "features": [
+        "Ring wall with views into the Neckar valley",
+        "Fortified hilltop village",
+        "Seasonal access to the well tunnel"
+      ],
+      "plan": "Allow time for both the village lanes and the wall. If you want to see the tunnel, check its season, last admission, and notices about bat protection.",
+      "photo": "Photograph the valley from the accessible wall. Stand back from the parapet to give the rooftops, towers and river bends enough room in the frame.",
+      "transport": "Take the train from Heidelberg Hauptbahnhof to Neckargemünd and change to bus 753. Get off at Dilsberg Vor dem Tor and walk through the village to the fortress.",
+      "access": "The wall and tunnel may include steps, confined sections and uneven surfaces. Check the operator’s access information if you need an easier route.",
+      "hours": "The fortress and courtyard open seasonally. The tunnel has a separate season and an earlier final admission.",
+      "tickets": "The fortress charges admission. Guided tours and what they include are listed in the visitor information.",
+      "cultural": "The position of the village, ring wall and river valley makes the defensive terrain easy to read. The tunnel shows the importance of securing water for the fortress.",
+      "observe": "From above, compare the river’s position with the ring wall. Inside the tunnel, stay within the section open to visitors.",
+      "route": [
+        "Walk into the village from the Vor dem Tor stop.",
+        "Cross the castle courtyard to the accessible wall and viewpoint.",
+        "If the tunnel is open, visit it before its last admission."
+      ],
+      "faq": [
+        [
+          "Is the tunnel open year-round?",
+          "No. It has its own season, in part to protect hibernating bats."
+        ],
+        [
+          "Can I reach it without a car?",
+          "Yes. Change from the train to bus 753 in Neckargemünd and get off at Dilsberg Vor dem Tor."
+        ],
+        [
+          "What if I only have a short time?",
+          "Combine the castle courtyard with the view from the accessible wall."
+        ],
+        [
+          "Where is the fortress entrance?",
+          "The visitor address is Burghofweg 3a. The Vor dem Tor stop is outside the hill village lanes."
+        ],
+        [
+          "Do I need to arrange a group tour in advance?",
+          "Neckargemünd Tourist Information arranges group tours by appointment."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "迪尔斯贝格山堡",
+      "subtitle": "内卡河上方的环形城墙与水井隧道",
+      "intro": "迪尔斯贝格坐落在内卡河上方的高地。穿过山村小巷后，可到山堡城墙眺望河谷。水井隧道在开放季提供另一种观察山堡的角度。",
+      "operator": "巴登-符腾堡州宫殿与园林管理机构通过海德堡宫殿管理处管理遗址，内卡格明德旅游咨询处协助安排团体导览。",
+      "history": "山堡始建于中世纪。部分建筑在 19 世纪拆除，后来修整供访客参观。山堡和村落展示了这片高地如何同时服务于聚居和防御。",
+      "features": [
+        "环形城墙和内卡河谷景观",
+        "高地上的防御聚落",
+        "按季节开放的水井隧道"
+      ],
+      "plan": "为村巷和城墙都留出时间。想进入隧道，先查开放季、最晚入场时间和保护蝙蝠的安排。",
+      "photo": "从允许通行的城墙段向河谷拍摄。离女墙稍远，构图更容易容纳屋顶、塔楼和河湾。",
+      "transport": "从海德堡中央车站搭火车到内卡格明德，换乘 753 路公交。在 Dilsberg Vor dem Tor 下车，穿过山村前往城堡。",
+      "access": "城墙和隧道可能有台阶、狭窄空间和不平路面。希望少走台阶请查看管理方的无障碍信息。",
+      "hours": "城堡及庭院按季节开放。隧道另有开放期，最晚入场时间也更早。",
+      "tickets": "山堡需要购票，导览及所含项目见游客信息。",
+      "cultural": "站在高处可以看清聚落、环墙和河谷之间的防御地形。隧道展示了水源对城堡的重要性。",
+      "observe": "在高处对照内卡河与环墙的位置。进入隧道后只走已开放的部分。",
+      "route": [
+        "从 Vor dem Tor 公交站走入山村。",
+        "穿过城堡庭院到开放的城墙和观景点。",
+        "隧道开放时，在停止入场前安排参观。"
+      ],
+      "faq": [
+        [
+          "隧道一年四季都开放吗？",
+          "隧道另有开放季，其中一项原因是保护越冬的蝙蝠。"
+        ],
+        [
+          "不开车能到吗？",
+          "可以。在内卡格明德从火车换乘 753 路公交，到 Dilsberg Vor dem Tor 下车。"
+        ],
+        [
+          "时间很短先看哪里？",
+          "把城堡庭院和城墙观景段连起来走。"
+        ],
+        [
+          "山堡入口在哪里？",
+          "参观地址为 Burghofweg 3a。Vor dem Tor 车站在山村巷道之外。"
+        ],
+        [
+          "团体导览需要提前安排吗？",
+          "需要通过内卡格明德旅游咨询处预约。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "neckargemuend-altstadt",
+    "mapQuery": "Stadttor Waltscher Platz Altstadt Neckargemünd",
+    "source": "https://www.neckargemuend.de/start/entdecken/altstadt.html",
+    "address": "Waltscher Platz, 69151 Neckargemünd",
+    "duration": "45–90 min",
+    "photo": "Altstadt Neckargemund von Hohkreuzaukopfweg.jpg",
+    "area": "daytrip",
+    "de": {
+      "name": "Altstadt Neckargemünd",
+      "subtitle": "Stadttor, Rathausgeschichte und Neckarufer östlich von Heidelberg",
+      "intro": "Zwischen dem klassizistischen Stadttor und dem Neckar liegt der historische Kern von Neckargemünd. Von der Hauptstraße öffnen sich kleine Abzweige zum Wasser und zu Gebäuden mit wechselnden Nutzungen, etwa dem ehemaligen Rathaus.",
+      "operator": "Die Stadt Neckargemünd veröffentlicht den Altstadtrundgang. Beim Alten Rathaus und anderen Innenräumen gelten die Angaben der jeweiligen Einrichtung.",
+      "history": "Das Stadttor wurde laut Stadtgeschichte 1788 zu Ehren Kurfürst Karl Theodors fertiggestellt. Das Alte Rathaus begann als lutherische Kirche und wurde nach der Vereinigung der evangelischen Kirchen im 19. Jahrhundert städtisch genutzt.",
+      "features": [
+        "Frühklassizistisches Stadttor am Waltscher Platz",
+        "Altes Rathaus an der Hauptstraße",
+        "Spaziergang zum Neckarufer"
+      ],
+      "plan": "Starten Sie am Tor, wenn Architektur im Mittelpunkt steht. Gehen Sie für einen längeren Rundgang über die Hauptstraße hinunter an den Neckar.",
+      "photo": "Am Stadttor auf der Platzseite genug Abstand für Torbogen und Aufsätze lassen. Am Ufer bieten die Häuser und die Wasserlinie ein breiteres Motiv.",
+      "transport": "Von Heidelberg mit der Bahn nach Neckargemünd oder Neckargemünd Altstadt fahren. Der Weg durchs Zentrum führt zur Hauptstraße und zum Waltscher Platz.",
+      "access": "Öffentliche Straßen und Uferwege nutzen. Oberflächen können in den Gassen wechseln; am Neckar bei Hochwasser örtliche Sperren beachten.",
+      "hours": "Stadttor, Straßen und frei gegebene Uferwege sind öffentliche Außenbereiche. Innenräume folgen eigenen Öffnungszeiten.",
+      "tickets": "Für den Spaziergang im öffentlichen Raum braucht man kein Ticket. Preise und Termine von Ausstellungen separat prüfen.",
+      "cultural": "Tor und Altes Rathaus zeigen, wie sich Repräsentation und der Alltag einer Neckarstadt in vergleichsweise kurzen Wegen überlagern.",
+      "observe": "Am Tor nach Amphoren und Wappenschmuck suchen. Anschließend an der Hauptstraße beobachten, wie sich Sakralbau und einstiges Rathaus in derselben Fassade verbinden.",
+      "route": [
+        "Am Waltscher Platz das Stadttor ansehen.",
+        "Über die Hauptstraße am Alten Rathaus vorbeigehen.",
+        "Über die Altstadtgassen ans Neckarufer gehen und entlang des Wassers zurückkehren."
+      ],
+      "faq": [
+        [
+          "Ist die Altstadt zu Fuß ab dem Bahnhof erreichbar?",
+          "Ja. Wählen Sie je nach Verbindung Neckargemünd oder Neckargemünd Altstadt und gehen Sie ins Zentrum."
+        ],
+        [
+          "Wie lässt sich der Besuch mit Dilsberg verbinden?",
+          "Für Dilsberg ist ein eigener Aufstieg oder die Busfahrt ab Neckargemünd nötig. Rechnen Sie beide Stationen als getrennte Besuche."
+        ],
+        [
+          "Welches Detail lohnt sich am Tor?",
+          "Achten Sie auf die Amphoren, das Wappen und die Inschrift."
+        ],
+        [
+          "Wo beginnt die Runde am Stadttor?",
+          "Am Waltscher Platz. Von dort folgen Sie der Hauptstraße am Alten Rathaus vorbei in die Altstadt."
+        ],
+        [
+          "Was ist das Gebäude am Alten Rathaus heute?",
+          "Die Stadt nennt dort das Museum im Alten Rathaus und die Stadtbücherei."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Neckargemünd Old Town",
+      "subtitle": "A town gate, former town hall and riverside east of Heidelberg",
+      "intro": "The historic centre of Neckargemünd lies between its Neoclassical gate and the Neckar. Short turns from the main street lead to the water and to buildings that have changed roles, including the former town hall.",
+      "operator": "The municipality publishes the Old Town walking route. Access inside the former town hall and other buildings follows the individual venue’s information.",
+      "history": "The town dates completion of its gate to 1788 and explains that it honoured Elector Karl Theodor. The old town hall began as a Lutheran church and took on a municipal role after the Protestant churches united in the nineteenth century.",
+      "features": [
+        "Early Neoclassical gate at Waltscher Platz",
+        "Old Town Hall on Hauptstraße",
+        "A walk to the Neckar waterfront"
+      ],
+      "plan": "Start at the gate if architecture is your focus. For a longer route, follow Hauptstraße and turn down to the waterfront.",
+      "photo": "From the square, leave space around the gateway for the arch and decorative details. On the river, the houses and waterline make a wider composition.",
+      "transport": "Take the train from Heidelberg to Neckargemünd or Neckargemünd Altstadt. Walk into the centre for Hauptstraße and Waltscher Platz.",
+      "access": "Use public streets and the river path. Lane surfaces vary, and flood closures may affect the waterfront.",
+      "hours": "The gate, streets and open river paths are public outdoor areas. Indoor venues have separate opening hours.",
+      "tickets": "There is no admission charge for the outdoor walk. Check exhibition prices and dates separately.",
+      "cultural": "The gate and old town hall show how ceremonial architecture and everyday civic life fit into a compact river town.",
+      "observe": "Look for the urns and coat of arms on the gate. At the old town hall, notice how its former religious and civic uses can be read in the same building.",
+      "route": [
+        "Start at Waltscher Platz and look at the town gate.",
+        "Follow Hauptstraße past the Old Town Hall.",
+        "Take the lanes down to the Neckar and return along the water."
+      ],
+      "faq": [
+        [
+          "Can I walk from the railway station to the Old Town?",
+          "Yes. Depending on your service, use Neckargemünd or Neckargemünd Altstadt and walk into the centre."
+        ],
+        [
+          "How can I combine this with Dilsberg?",
+          "Dilsberg needs a separate uphill trip or a bus from Neckargemünd. Plan them as two separate stops."
+        ],
+        [
+          "What details should I look for on the gate?",
+          "Look for the decorative urns, coat of arms and inscription."
+        ],
+        [
+          "Where does the gate walk begin?",
+          "Start at Waltscher Platz and follow Hauptstraße past the old town hall into the historic centre."
+        ],
+        [
+          "What is in the old town hall now?",
+          "The municipality lists the Museum im Alten Rathaus and the town library."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "内卡格明德老城",
+      "subtitle": "海德堡以东的古城门、旧市政厅和内卡河岸",
+      "intro": "从早期新古典主义城门到内卡河之间，是内卡格明德的历史城区。主街的小岔路通往河岸，也经过用途曾经改变的历史建筑，如旧市政厅。",
+      "operator": "内卡格明德市发布老城步行路线。旧市政厅和其他室内空间的通行按各场馆说明。",
+      "history": "据当地市政府记载，城门于 1788 年建成，用以纪念选侯卡尔·特奥多尔。旧市政厅前身是路德宗教堂，19 世纪新教教会合并后转作市政用途。",
+      "features": [
+        "瓦尔彻广场的早期新古典主义城门",
+        "主街上的旧市政厅",
+        "步行可达的内卡河岸"
+      ],
+      "plan": "喜欢历史建筑可以从城门出发。想多走一段，就沿主街再拐向河边。",
+      "photo": "在广场一侧退后，给城门拱洞和顶部装饰留出空间。河边适合把老屋与水线一起拍进较宽的画面。",
+      "transport": "从海德堡乘火车到 Neckargemünd 或 Neckargemünd Altstadt，再步行到市中心的 Hauptstraße 和 Waltscher Platz。",
+      "access": "使用公共街巷和河岸步道。巷道路面会变化，内卡河涨水时留意河边封路。",
+      "hours": "城门、街巷和已开放的河岸步道属于公共户外区域。室内场馆另设开放时间。",
+      "tickets": "在公共街区步行不需购票，展览费用和日期分别查询。",
+      "cultural": "城门和旧市政厅把选侯纪念建筑与市镇日常生活放在同一条短步行路线里。",
+      "observe": "先在城门找瓶形装饰和纹章，再观察旧市政厅的外观怎样保留早期教堂的痕迹。",
+      "route": [
+        "在 Waltscher Platz 看城门。",
+        "沿主街走过旧市政厅。",
+        "从老城小巷下到内卡河，沿水边返回。"
+      ],
+      "faq": [
+        [
+          "可以从火车站步行到老城吗？",
+          "可以。按乘坐车次选择 Neckargemünd 或 Neckargemünd Altstadt，步行往中心。"
+        ],
+        [
+          "能接着去迪尔斯贝格吗？",
+          "可以，但迪尔斯贝格需要另走上坡路线或另搭公交，建议作为两站分别安排。"
+        ],
+        [
+          "城门该留意哪些细节？",
+          "留意瓶形装饰、纹章和铭文。"
+        ],
+        [
+          "城门步行线从哪里开始？",
+          "从 Waltscher Platz 出发，沿主街经旧市政厅继续往老城内部走。"
+        ],
+        [
+          "旧市政厅如今是什么场所？",
+          "市政府列出的用途为旧市政厅博物馆和市立图书馆。"
+        ]
+      ]
+    }
+  }
+]

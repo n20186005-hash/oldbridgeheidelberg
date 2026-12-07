@@ -419,9 +419,10 @@
     "ctaHint": "mit Entfernungen, Eintritt & Besuchertipps"
   },
   "attractions": {
+    "areas": {"oldtown": "Altstadt und Schlossberg", "north": "Neckarnordufer und Heiligenberg", "outer": "Weitere Heidelberger Stadtteile und Höhen", "daytrip": "Tagesausflüge ab Heidelberg"},
     "meta": {
-      "title": "Heidelberg Sehenswürdigkeiten: Top-Attraktionen & Tipps 2026",
-      "description": "Die besten Sehenswürdigkeiten in Heidelberg im Überblick: Heidelberger Schloss, Königstuhl, Philosophenweg, Altstadt & mehr – mit Entfernungen zur Alten Brücke und Besuchertipps."
+      "title": "Sehenswürdigkeiten in Heidelberg rund um die Alte Brücke",
+      "description": "Sehenswürdigkeiten rund um Heidelbergs Alte Brücke: Altstadt, Neckarufer, Museen und Aussichtspunkte mit Anfahrt und Besuchstipps."
     },
     "badge": "Heidelberg Reiseführer",
     "title": "Die Top-Sehenswürdigkeiten in Heidelberg rund um die Alte Brücke",
@@ -644,7 +645,40 @@
   "accessibility": { "language": "Sprache wechseln", "theme": "Darstellung umschalten", "closeGallery": "Bildergalerie schließen", "previousPhoto": "Vorheriges Foto", "nextPhoto": "Nächstes Foto", "photoAltSuffix": "Alte Brücke Heidelberg, Deutschland", "galleryFallback": "Alte Brücke Heidelberg", "cookieToggle": "Cookie-Einstellung ändern: {label}", "mapFrame": "Google Maps – Alte Brücke Heidelberg" },
   "siteUi": { "since": "Seit 1284", "notFoundTitle": "Seite nicht gefunden", "notFoundText": "Diese Adresse ist nicht verfügbar.", "notFoundHome": "Zur Startseite" },
   "moreSights": [ { "slug": "brueckentor", "name": "Brückentor", "distance": "Direkt an der Brücke", "desc": "Historische Tortürme mit Blick auf den Neckar." }, { "slug": "brueckenaffe", "name": "Heidelberger Brückenaffe", "distance": "Am Brückentor", "desc": "Die bekannte Bronzefigur am Zugang zur Alten Brücke." }, { "slug": "jesuitenkirche", "name": "Jesuitenkirche", "distance": "In der Altstadt", "desc": "Barocke Kirche mit hellem Innenraum nahe dem Universitätsplatz." }, { "slug": "studentenkarzer", "name": "Studentenkarzer", "distance": "Bei der Universität", "desc": "Historische Arrestzellen mit studentischer Wandkunst." } ],
+  "nearbyAttractions": {
+    "photos": "Fotos vor Ort",
+    "title": "Ausflugsziele in der Nähe",
+    "all": "Alle Sehenswürdigkeiten entdecken",
+    "about": "Über diesen Ort: {name}",
+    "directions": "{name} auf Google Maps finden"
+  },
   "guideUi": {
+    "kind": "Art der Sehenswürdigkeit",
+    "area": "Gebiet",
+    "visitorNotes": "Besuchshinweise lesen",
+    "types": {
+      "square": "Öffentlicher Platz",
+      "church": "Kirche",
+      "monument": "Historische Sehenswürdigkeit",
+      "museum": "Museum oder Gedenkstätte",
+      "castle": "Burg oder Schloss",
+      "outdoors": "Spazierweg oder öffentliche Grünfläche",
+      "viewpoint": "Aussichtspunkt",
+      "quarter": "Historisches Viertel",
+      "monastery": "Kloster oder Ruine",
+      "building": "Historisches Gebäude",
+      "science": "Astronomische Einrichtung",
+      "cemetery": "Historischer Friedhof",
+      "familyPark": "Familienfreizeitpark"
+    },
+    "stayByArea": {
+      "oldtown": "Eine Unterkunft nahe der Hauptstraße eignet sich, wenn Sie diesen Besuch zu Fuß mit der Alten Brücke und Museen der Altstadt verbinden. Mit Gepäck lohnt ein Blick darauf, ob der Hoteleingang in der Fußgängerzone liegt.",
+      "north": "Neuenheim ist ein guter Ausgangspunkt für Spaziergänge am Nordufer und Ausflüge auf den Heiligenberg. Wer abends in der Altstadt isst, plant den Rückweg über den Neckar mit ein.",
+      "outer": "Das Hauptbahnhofviertel eignet sich als Ausgangspunkt für Besuche in mehreren Stadtteilen. Für den Königstuhl können Sie über die Altstadt zur Bergbahn fahren oder eine Busverbindung prüfen.",
+      "daytrip": "Übernachten Sie in Heidelberg und planen Sie für dieses Ziel einen eigenen Ausflugstag ein. Wenn Sie abends vor Ort essen möchten, suchen Sie vorher die letzten Verbindungen zurück nach Heidelberg heraus."
+    },
+    "transitPlanner": "Verbindungen beim VRN prüfen",
+    "operator": "Träger oder Betreuung",
     "back": "Alle Sehenswürdigkeiten",
     "explore": "Entdecken",
     "tips": "Besuch planen",
@@ -653,7 +687,7 @@
     "basic": "Grundinformationen",
     "location": "Standort",
     "time": "Empfohlene Besuchsdauer",
-    "access": "Zugang und Eintritt",
+    "access": "Zugang vor Ort",
     "check": "Aktuelle Hinweise vor Ort prüfen",
     "history": "Geschichte und Architektur",
     "route": "Spazierroute",

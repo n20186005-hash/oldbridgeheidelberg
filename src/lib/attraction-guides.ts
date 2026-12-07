@@ -451,7 +451,7 @@ export const guidePractical: Record<GuideSlug, {
     routeStops: { de: ['Am südlichen Brückenkopf starten', 'Westlich des Brückentores den Affen und Spiegel ansehen', 'Über das Brückentor in die Altstadt weitergehen'], en: ['Start at the south end of the bridge', 'Find the monkey and mirror west of the gate', 'Continue through the gate into Old Town'], zh: ['从老桥南端起步', '在城门西侧观察猴像与镜子', '经老桥门进入老城'] },
   },
   jesuitenkirche: {
-    address: 'Merianstraße 2, 69117 Heidelberg, Deutschland', duration: '20–40 min',
+    address: 'Richard-Hauser-Platz, 69117 Heidelberg, Deutschland', duration: '20–40 min',
     access: { de: 'Aktive katholische Kirche; Besichtigung nach aktuellen Gemeindehinweisen.', en: 'Active Catholic church; visits depend on parish notices.', zh: '仍在使用的天主教堂，参观安排以教会公告为准。' },
     routeStops: { de: ['Vom Universitätsplatz Richtung Merianstraße gehen', 'Fassade und geöffneten Innenraum betrachten', 'Zur Heiliggeistkirche und zum Marktplatz weitergehen'], en: ['Walk from University Square to Merianstraße', 'See the façade and interior when open', 'Continue to the Church of the Holy Spirit and Market Square'], zh: ['从大学广场走向 Merianstraße', '观察立面并在开放时参观内部', '继续步行至圣灵教堂与集市广场'] },
   },
@@ -563,6 +563,7 @@ export const guidePhotos: Partial<Record<GuideSlug, { src: string; credit: strin
     { src: '/attractions/altstadt-lanes.jpg', credit: 'II. Heidelberg-Altstadt Blick von der Hauptstraße Heidelberg in die Karl-Ludwig-Straße.jpg' },
   ],
   universitaet: [
+    { src: '/attractions/alte-universitaet-facade.jpg', credit: 'Universitätsplatz Alte Universität Heidelberg.jpg' },
     { src: '/attractions/studentenkarzer.jpg', credit: 'Uni-Heidelberg Studentenkarzer.jpg' },
     { src: '/attractions/studentenkarzer-interior.jpg', credit: 'Studentenkarzer, Heidelberg (1).jpg' },
   ],

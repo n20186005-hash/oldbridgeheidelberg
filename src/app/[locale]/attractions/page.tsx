@@ -13,7 +13,9 @@ import {
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
-import { guides, type GuideSlug, type GuideLocale } from '@/lib/attraction-guides';
+import type { GuideLocale } from '@/lib/attraction-guides';
+import { attractionDirectory } from '@/lib/attraction-directory';
+import { nearbyAreas } from '@/lib/nearby-attractions';
 
 export async function generateMetadata({
   params,
@@ -116,7 +118,7 @@ function AttractionsBody() {
   const items = (messages?.attractions?.items || []) as AttractionItem[];
   const tips = (messages?.attractions?.tips?.list || []) as string[];
   const home = homeHref(locale);
-  const guideSlugs = Object.keys(guides) as GuideSlug[];
+  const directory = attractionDirectory(locale as GuideLocale);
 
   return (
     <>
@@ -249,13 +251,20 @@ function AttractionsBody() {
               </article>
             ))}
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-3">
-            {guideSlugs.map(slug => (
-              <a key={slug} href={`/${locale}/attractions/${slug}`} className="block rounded-xl p-5 transition-opacity hover:opacity-80" style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }}>
-                <h3 className="font-display text-lg font-semibold mb-2" style={{ color: 'var(--text-primary)' }}>{guides[slug][locale as GuideLocale].name}</h3>
-                <p className="text-sm mb-4" style={{ color: 'var(--text-secondary)' }}>{guides[slug][locale as GuideLocale].subtitle}</p>
-                <span className="font-medium" style={{ color: 'var(--accent)' }}>→</span>
-              </a>
+          <div className="mt-12 space-y-9">
+            {nearbyAreas.filter(area => directory.some(entry => entry.area === area)).map(area => (
+              <section key={area} aria-labelledby={`attractions-${area}`}>
+                <h3 id={`attractions-${area}`} className="font-display text-xl font-semibold mb-4" style={{ color: 'var(--text-primary)' }}>{t(`areas.${area}`)}</h3>
+                <div className="grid gap-4 sm:grid-cols-3">
+                  {directory.filter(entry => entry.area === area).map(entry => (
+                    <a key={entry.slug} href={`/${locale}/attractions/${entry.slug}`} className="block rounded-xl p-5 transition-opacity hover:opacity-80" style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }}>
+                      <h4 className="font-display text-lg font-semibold mb-2" style={{ color: 'var(--text-primary)' }}>{entry.name}</h4>
+                      <p className="text-sm mb-4" style={{ color: 'var(--text-secondary)' }}>{entry.subtitle}</p>
+                      <span aria-hidden="true" className="font-medium" style={{ color: 'var(--accent)' }}>→</span>
+                    </a>
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         </div>

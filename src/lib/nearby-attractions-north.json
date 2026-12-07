@@ -1,0 +1,1502 @@
+[
+  {
+    "slug": "thingstaette",
+    "area": "north",
+    "mapQuery": "Thingstätte Heiligenberg Heidelberg",
+    "source": "https://www.heidelberg.de/hd%2CLds/HD/Besuchen/thingstaette.html",
+    "address": "Oberer Klosterweg, 69121 Heidelberg",
+    "duration": "25–45 min",
+    "photo": "Thingstaette Heidelberg.jpg",
+    "de": {
+      "name": "Thingstätte Heidelberg",
+      "subtitle": "Historische Freilichtbühne am Heiligenberg",
+      "intro": "Aus dem Wald tritt man in eine breite Arena mit gestaffelten Steinreihen. Der Blick von der Bühne auf die Sitzränge vermittelt die Größe der Anlage, die als Zeugnis nationalsozialistischer Propagandaarchitektur erhalten ist.",
+      "operator": "Die Stadt Heidelberg informiert über dieses frei zugängliche Kulturdenkmal und regelt die Nutzung bei besonderen Anlässen.",
+      "history": "Der Reichsarbeitsdienst und Heidelberger Studierende bauten die Anlage 1934–1935. Als Vorbild dienten antike griechische Theater; vorgesehen war sie vor allem für Propagandaveranstaltungen.",
+      "features": [
+        "Halbrunder Zuschauerraum",
+        "Bühnenachse im Wald",
+        "Historischer Kontext der NS-Zeit"
+      ],
+      "plan": "Den Besuch bei Tageslicht beginnen und die Arena von unten und oben betrachten. Danach auf dem beschilderten Weg zur Michaelsbasilika weitergehen.",
+      "photo": "Vom oberen Rand lassen sich die Staffelung der Reihen und die Bühnenachse gemeinsam aufnehmen. Eine zweite Aufnahme von unten zeigt ihre Höhe.",
+      "transport": "Ab Philosophenweg auf den markierten Waldwegen zum Heiligenberg aufsteigen. Wer mit dem Auto kommt, nutzt den zentralen Wanderparkplatz als Ausgangspunkt.",
+      "access": "Die Steinreihen sind steil und die Anlage unbeleuchtet. Bei Nässe auf dem Hauptweg bleiben und für die Rückkehr Tageslicht einplanen.",
+      "hours": "Die Anlage ist frei zugänglich. Für den Besuch eignet sich Tageslicht.",
+      "tickets": "Für den Zugang zur Freilichtbühne wird kein Eintritt erhoben.",
+      "cultural": "Die räumliche Anordnung war auf große Versammlungen ausgelegt. Ein Besuch vermittelt, wie Architektur zur Inszenierung politischer Massenveranstaltungen eingesetzt wurde.",
+      "observe": "Vom Bühnenboden wirkt das Halbrund besonders steil; vom obersten Rang lässt sich die Symmetrie der Anlage besser lesen.",
+      "route": [
+        "Vom Wanderparkplatz der Beschilderung zur Thingstätte folgen.",
+        "Am Bühnenrand die Sitzreihen betrachten und über die vorgesehenen Stufen hinaufgehen.",
+        "Am oberen Ausgang dem Weg zur Michaelsbasilika oder zurück zum Parkplatz folgen."
+      ],
+      "faq": [
+        [
+          "Muss ich Eintritt zahlen?",
+          "Die Freilichtbühne ist kostenlos zugänglich."
+        ],
+        [
+          "Ist die Arena beleuchtet?",
+          "Nein. Plane Hin- und Rückweg bei Tageslicht."
+        ],
+        [
+          "Womit lässt sich der Besuch verbinden?",
+          "Die Ruine der Michaelsbasilika liegt weiter oben am selben Berg. Bei einer kurzen Runde liegen auch das Heidenloch und der Heiligenbergturm nahe am Wanderparkplatz."
+        ],
+        [
+          "Wo versteht man den Aufbau am besten?",
+          "Am Bühnenrand sieht man die gestaffelten Steinreihen. Der obere Ausgang zeigt ihre Achse zur Bühne."
+        ],
+        [
+          "Muss ich alle Ränge hinaufgehen?",
+          "Nein. Die Bühne und die unteren Reihen zeigen bereits die Größe der Arena."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heidelberg Thingstätte",
+      "subtitle": "A historic open-air arena on Heiligenberg",
+      "intro": "The forest opens into a wide arena with tiered stone seating. Looking up from the stage conveys the scale of this surviving example of architecture built for Nazi propaganda.",
+      "operator": "The City of Heidelberg publishes visitor information and regulates special uses of the freely accessible monument.",
+      "history": "The Reich Labour Service and Heidelberg students built it in 1934–1935. Modelled on ancient Greek theatres, it was intended mainly for propaganda events.",
+      "features": [
+        "Semicircular auditorium",
+        "Stage axis in the forest",
+        "Historical context of the Nazi era"
+      ],
+      "plan": "Visit during daylight and look at the arena from the stage and upper levels. Continue uphill on the signed path to St Michael’s Basilica.",
+      "photo": "From the upper edge, frame the tiered seats and stage axis together. A second image from below shows the height of the seating.",
+      "transport": "From Philosophers’ Walk take the signed woodland paths uphill to Heiligenberg. Drivers can start at the central hikers’ car park.",
+      "access": "The stone tiers are steep and the site is unlit. Keep to the main paths in wet conditions and leave enough daylight for the return.",
+      "hours": "The arena is freely accessible. Plan your visit for daylight hours.",
+      "tickets": "There is no admission charge for the arena.",
+      "cultural": "The layout was designed for mass gatherings. It shows how architecture was used to stage political events for large crowds.",
+      "observe": "From the stage the half circle feels especially steep. The upper tier shows the symmetry of the layout most clearly.",
+      "route": [
+        "Follow the signs from the hikers’ car park to Thingstätte.",
+        "Pause beside the stage to see the stone tiers, then use the designated steps.",
+        "Take the upper exit for St Michael’s Basilica or return to the car park."
+      ],
+      "faq": [
+        [
+          "Is there an admission charge?",
+          "Access to the arena is free."
+        ],
+        [
+          "Is the site lit?",
+          "No. Plan to travel both ways in daylight."
+        ],
+        [
+          "What else can I visit nearby?",
+          "St Michael’s Basilica is farther uphill. Heidenloch and the Heiligenberg Tower also fit a short circuit near the hikers’ car park."
+        ],
+        [
+          "Where can I best see the layout?",
+          "The stage edge shows the tiered seats. The upper exit reveals their alignment with the stage."
+        ],
+        [
+          "Do I have to climb all the way?",
+          "No. The stage and lower tiers already show the scale of the arena."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡圣山露天剧场",
+      "subtitle": "森林中的历史露天集会场",
+      "intro": "走出林间步道，层层石座向两侧展开。从舞台向上望，最能体会这座剧场的规模。它保存了纳粹时期为政治宣传而建的集会建筑。",
+      "operator": "海德堡市发布这座免费开放的文化遗迹的参观信息，并管理特殊活动的使用安排。",
+      "history": "德意志国家劳役团和海德堡学生于 1934 至 1935 年修建了这座剧场。建筑借鉴古希腊剧场，原本主要用于宣传集会。",
+      "features": [
+        "半圆形石座看台",
+        "森林中的舞台轴线",
+        "纳粹时期的历史背景"
+      ],
+      "plan": "白天到访，先从舞台看整体，再走上看台观察布局。之后沿路标继续上行，可到圣米迦勒教堂遗址。",
+      "photo": "从看台上沿可以同时拍到层叠座位和舞台中线。再到下方拍一张，更能交代看台的高度。",
+      "transport": "从哲学家小径沿指向圣山的林间步道上行。自驾可从圣山中央徒步停车场起步。",
+      "access": "看台石阶较陡，现场没有照明。雨后沿主路走，给返程留足日照时间。",
+      "hours": "剧场可自由进入，建议在白天参观。",
+      "tickets": "参观露天剧场无需门票。",
+      "cultural": "整个空间为大型集会而设。从舞台和观众席的关系可以看出，建筑如何服务于政治集会的组织和呈现。",
+      "observe": "站在舞台上会感到看台很陡。走到最高一排后，布局的对称关系更清楚。",
+      "route": [
+        "从中央徒步停车场沿路标前往 Thingstätte。",
+        "在舞台边看石砌看台，再沿正式台阶上行。",
+        "从上方出口继续去圣米迦勒教堂遗址，或沿步道折返停车场。"
+      ],
+      "faq": [
+        [
+          "剧场收费吗？",
+          "露天剧场免费参观。"
+        ],
+        [
+          "晚上有照明吗？",
+          "没有，建议把去程和返程都安排在白天。"
+        ],
+        [
+          "可以和哪里一起走？",
+          "继续上行可到圣米迦勒教堂遗址。中央徒步停车场附近还可串联古井和圣山瞭望塔。"
+        ],
+        [
+          "站在哪里最容易看懂剧场布局？",
+          "从舞台边看阶梯式座位，再到上方出口回望舞台轴线。"
+        ],
+        [
+          "需要爬到最高处吗？",
+          "不需要，从舞台和下层座位也能体会剧场的尺度。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "michaelskloster",
+    "area": "north",
+    "mapQuery": "Michaelskloster Heiligenberg Heidelberg",
+    "source": "https://www.heidelberg.de/HD/Presse/25_02_2025michaelsbasilika%2Bund%2Bheiligenbergturm%2Bab%2Bmaerz%2Bwieder%2Bgeoeffnet.html",
+    "address": "Oberer Klosterweg, 69121 Heidelberg",
+    "duration": "25–45 min",
+    "photo": "Michaelskloster Heiligenberg.jpg",
+    "de": {
+      "name": "Michaelskloster Heidelberg",
+      "subtitle": "Grundmauern einer mittelalterlichen Basilika auf dem Heiligenberg",
+      "intro": "Auf dem nördlichen Gipfel des Heiligenbergs markieren niedrige Mauern den Grundriss der Michaelsbasilika. Wer vom Eingang durch die Anlage geht, erkennt die Länge des ehemaligen Kirchenraums und die Lage der Türme.",
+      "operator": "Die Stadt Heidelberg veröffentlicht Öffnungszeiten und witterungsbedingte Schließungen der Michaelsbasilika.",
+      "history": "Die Kirche gehört zur mittelalterlichen Klostergeschichte des Berges. In der Gipfelregion sind auch ältere keltische und römische Siedlungsspuren dokumentiert.",
+      "features": [
+        "Grundriss einer Basilika",
+        "Erhaltene Turm- und Mauerteile",
+        "Waldlage am nördlichen Gipfel"
+      ],
+      "plan": "Den Rundgang am Eingang beginnen, dem ehemaligen Mittelschiff folgen und die Mauerzüge vom Rand aus betrachten. Mit der Thingstätte auf demselben Aufstieg verbinden.",
+      "photo": "Eine Aufnahme entlang der Längsachse zeigt den Grundriss. Tief stehendes Licht trennt niedrige Mauern optisch von der Wiese.",
+      "transport": "Über die signierten Waldwege zum Heiligenberg, dann an der Thingstätte vorbei zum Gipfel. Vom zentralen Wanderparkplatz bleibt ein Anstieg zu Fuß.",
+      "access": "Der Zugang ist saisonal geregelt. Innerhalb des Geländes gibt es Gras, unebenen Boden und historische Mauerreste.",
+      "hours": "Mittwoch bis Sonntag, März bis September 10–19 Uhr, Oktober bis Dezember 10–16:30 Uhr. Im Januar und Februar geschlossen. Wetterbedingte Schließungen sind möglich.",
+      "tickets": "Für die zugängliche Klosterruine ist kein regulärer Ticketverkauf vorgesehen.",
+      "cultural": "Kirche und Kloster geben dem Gipfel eine mittelalterliche Schicht. Die ebenfalls am Berg sichtbaren Ringwälle erzählen von einer deutlich älteren Nutzung.",
+      "observe": "Das Mittelschiff an den parallelen Mauerzügen erkennen, dann den Blick Richtung Chor und Turmreste lenken.",
+      "route": [
+        "Vom Wanderparkplatz den Weg Richtung Thingstätte nehmen.",
+        "An der Freilichtbühne vorbei zum Eingang der Klosterruine aufsteigen.",
+        "Den Grundriss lesen und auf demselben beschilderten Weg zurückkehren."
+      ],
+      "faq": [
+        [
+          "Sind Michaels- und Stephanskloster dasselbe?",
+          "Nein. St. Michael liegt auf dem nördlichen Hauptgipfel; St. Stephan beim Heiligenbergturm auf der südlichen Kuppe."
+        ],
+        [
+          "Kann man im Januar hinein?",
+          "Der Zugang ist im Januar und Februar geschlossen."
+        ],
+        [
+          "Wie viel Zeit vor Ort?",
+          "Für Grundriss und Fotostopps sind 25–45 Minuten ein guter Richtwert. Den Waldaufstieg separat einplanen."
+        ],
+        [
+          "Ist die Kirche noch in Betrieb?",
+          "Die Michaelsbasilika ist heute eine Ruine. Sichtbar sind vor allem die Mauern und der ehemalige Grundriss."
+        ],
+        [
+          "Was sehe ich bei kurzer Zeit am besten?",
+          "Geh vom Eingang entlang der Längsachse. Dort lässt sich die Ausdehnung der ehemaligen Kirche ablesen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "St Michael’s Monastery, Heidelberg",
+      "subtitle": "Foundations of a medieval basilica on Heiligenberg",
+      "intro": "On the northern summit, low walls trace the plan of St Michael’s Basilica. Walking through the ruins reveals how long the church once was and where the towers stood.",
+      "operator": "The City of Heidelberg publishes opening hours and weather-related closures for St Michael’s Basilica.",
+      "history": "The church is part of the hill’s medieval monastic history. The summit area also preserves evidence of earlier Celtic and Roman activity.",
+      "features": [
+        "Basilica floor plan",
+        "Surviving wall and tower sections",
+        "Woodland setting on the northern summit"
+      ],
+      "plan": "Start at the entrance, follow the line of the former nave and read the wall layout from the sides. Combine it with Thingstätte on the same uphill walk.",
+      "photo": "A photo looking down the church’s long axis shows the floor plan. Low sunlight helps distinguish the wall tops from the grass.",
+      "transport": "Use the signed woodland paths to Heiligenberg, then continue past Thingstätte to the summit. The central hikers’ car park still leaves a walk uphill.",
+      "access": "Access is seasonal. The grounds include grass, uneven surfaces and historic wall remains.",
+      "hours": "Wednesday–Sunday, 10 am–7 pm March–September and 10 am–4:30 pm October–December. Closed in January and February. Weather may force additional closures.",
+      "tickets": "There is no regular ticket sales point for the accessible ruins.",
+      "cultural": "The monastery and church add a medieval layer to the summit. The hill’s ring ramparts tell the story of much earlier activity.",
+      "observe": "Spot the parallel walls of the nave before looking towards the choir and tower remains.",
+      "route": [
+        "Take the path from the hikers’ car park towards Thingstätte.",
+        "Walk past the arena and uphill to the monastery entrance.",
+        "Explore the church layout, then return along the signed trail."
+      ],
+      "faq": [
+        [
+          "Are St Michael’s and St Stephen’s the same monastery?",
+          "No. St Michael’s is on the northern summit and St Stephen’s is by the Heiligenberg Tower on the southern hilltop."
+        ],
+        [
+          "Can I enter in January?",
+          "The ruins are closed in January and February."
+        ],
+        [
+          "How long should I spend at the ruins?",
+          "Allow 25–45 minutes for the layout and photos. Budget separately for the woodland approach."
+        ],
+        [
+          "Is the church still active?",
+          "St Michael’s Basilica is a ruin. Most of what you see is surviving masonry and the church plan."
+        ],
+        [
+          "What should I look for on a short visit?",
+          "Follow the long axis from the entrance to see the size of the former church."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "圣米迦勒修道院遗址",
+      "subtitle": "圣山北峰的中世纪教堂平面",
+      "intro": "圣山北峰的矮墙勾勒出圣米迦勒教堂的轮廓。沿着建筑原有的纵向空间走进去，可以辨认昔日教堂中殿的长度和塔楼的位置。",
+      "operator": "海德堡市发布教堂遗址的开放时间及天气原因造成的临时关闭安排。",
+      "history": "教堂属于圣山中世纪修道院遗存。山顶一带还留下更早的凯尔特人和古罗马活动痕迹。",
+      "features": [
+        "巴西利卡式教堂平面",
+        "保存下来的塔与墙段",
+        "圣山北峰森林环境"
+      ],
+      "plan": "从入口循原来中殿的走向前进，再从侧面观察墙基。上山途中可顺路停留露天剧场。",
+      "photo": "沿教堂中轴拍摄最容易表现遗址平面。低角度阳光照在墙顶时，矮墙与草地的层次更明显。",
+      "transport": "沿林间路标登圣山，经过露天剧场后继续上行。即使从中央徒步停车场出发，也有一段山路需要步行。",
+      "access": "遗址按季节开放。场地有草地、不平整路面和历史墙基。",
+      "hours": "周三至周日开放。3–9 月 10:00–19:00，10–12 月 10:00–16:30。1–2 月关闭，恶劣天气时也可能临时关闭。",
+      "tickets": "开放参观的遗址没有常设售票点。",
+      "cultural": "修道院和教堂代表山顶的中世纪历史。圣山别处的环形土垒则是更早时期的遗存。",
+      "observe": "先从两条平行的墙基辨认中殿，再把视线移向圣坛和两侧塔楼遗存。",
+      "route": [
+        "从中央徒步停车场朝露天剧场方向走。",
+        "经过剧场后继续沿指示上行，到达修道院入口。",
+        "沿墙基辨认教堂格局，随后循原步道返回。"
+      ],
+      "faq": [
+        [
+          "圣米迦勒和圣斯德望修道院是同一个地方吗？",
+          "不是。圣米迦勒在北侧主峰，圣斯德望在南侧山头的圣山瞭望塔旁。"
+        ],
+        [
+          "一月能进去吗？",
+          "每年一月和二月关闭。"
+        ],
+        [
+          "遗址要看多久？",
+          "现场看格局和拍照可留 25–45 分钟，上山时间另计。"
+        ],
+        [
+          "这里还是一座开放礼拜的教堂吗？",
+          "圣米迦勒教堂现为遗址，现场主看墙体与原有建筑布局。"
+        ],
+        [
+          "时间短怎么参观？",
+          "从入口沿建筑纵轴走一段，就可以体会昔日教堂的规模。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "heiligenbergturm",
+    "area": "north",
+    "mapQuery": "Heiligenbergturm Stephanskloster Heidelberg",
+    "source": "https://www.heidelberg.de/HD/Presse/25_02_2025michaelsbasilika%2Bund%2Bheiligenbergturm%2Bab%2Bmaerz%2Bwieder%2Bgeoeffnet.html",
+    "address": "Auf dem Heiligenberg, 69121 Heidelberg",
+    "duration": "20–40 min",
+    "photo": "Heiligenbergturm 01.jpg",
+    "de": {
+      "name": "Heiligenbergturm und Stephanskloster",
+      "subtitle": "Aussichtsturm und mittelalterliche Mauerreste auf der südlichen Kuppe",
+      "intro": "Der steinerne Turm steht bei den Resten des Stephansklosters. Am Fuß lässt sich der Klostergrundriss vor dem Aufstieg erkunden; oben öffnet sich bei klarer Sicht der Blick über Heidelberg, Schloss und Königstuhl.",
+      "operator": "Die Stadt Heidelberg informiert über Zutritt, Schließungen und Aussicht am Heiligenbergturm.",
+      "history": "Für den 1885 errichteten, 16,5 Meter hohen Turm wurde nach Angaben der Stadt Stein aus der früheren Klosteranlage verwendet. So stehen mittelalterliche Siedlungsgeschichte und historischer Aussichtsbau an einem Platz.",
+      "features": [
+        "Steinerner Aussichtsturm",
+        "Reste des Stephansklosters",
+        "Blick zur Altstadt und zum Königstuhl"
+      ],
+      "plan": "Zuerst um die Klostermauern gehen und die Lage erfassen, dann bei geöffnetem Turm hinaufsteigen. Für eine kurze Runde den Schacht Heidenloch ergänzen.",
+      "photo": "Vom Rand der Klosterreste Turm und Grundmauern gemeinsam fotografieren. Oben hilft ein längerer Bildausschnitt, das Schloss zwischen den Bäumen hervorzuheben.",
+      "transport": "Vom zentralen Wanderparkplatz den Hinweis zum Heiligenbergturm nehmen. Von Neuenheim ist der Zustieg über die Waldwege am Heiligenberg ein eigener Aufstieg.",
+      "access": "Der Turmaufstieg führt über Stufen. Wer unten bleibt, kann die erhaltenen Mauerzüge vom Weg aus betrachten.",
+      "hours": "Mittwoch bis Sonntag, März bis September 10–19 Uhr, Oktober bis Dezember 10–16:30 Uhr. Im Januar und Februar geschlossen. Wetterbedingte Schließungen sind möglich.",
+      "tickets": "Der Aussichtspunkt hat keinen regulären Ticketverkauf.",
+      "cultural": "Der Turm entstand als Aussichtsbau des 19. Jahrhunderts. Die Grundmauern erklären, warum die Kuppe schon im Mittelalter als Standort genutzt wurde.",
+      "observe": "Die Silhouette des Schlosses liegt südlich über der Altstadt. Bei eingeschränkter Fernsicht lohnt der Blick auf die Mauerzüge direkt am Turmfuß.",
+      "route": [
+        "Vom Wanderparkplatz zur südlichen Kuppe gehen.",
+        "Zuerst die Klosterreste am Turmfuß umrunden.",
+        "Bei geöffnetem Turm die Aussicht prüfen, danach auf dem Waldweg zum Heidenloch oder zurück zum Parkplatz gehen."
+      ],
+      "faq": [
+        [
+          "Welcher Turm ist das?",
+          "Der Heiligenbergturm steht beim Stephanskloster und ist nicht der Bismarckturm oberhalb des Philosophenwegs."
+        ],
+        [
+          "Muss man im Winter mit Schließungen rechnen?",
+          "Ja. Im Januar und Februar ist der Turm geschlossen; die Stadt veröffentlicht zusätzliche Schließungen."
+        ],
+        [
+          "Lohnt sich der Halt ohne Turmaufstieg?",
+          "Ja. Die Klosterreste und die Außenansicht des Turms bleiben die beiden Hauptmotive am Boden."
+        ],
+        [
+          "Welche Seite zeigt die Altstadt?",
+          "Vom Turm Richtung Süden blicken. Über der Altstadt liegen das Schloss und der Königstuhl."
+        ],
+        [
+          "Wie besuche ich beide Teile des Denkmals?",
+          "Den Rundgang unten bei den Klostermauern beginnen und anschließend bei geöffnetem Zugang auf den Turm steigen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heiligenberg Tower and St Stephen’s Monastery",
+      "subtitle": "A lookout and medieval foundations on the southern summit",
+      "intro": "The stone tower stands next to the remains of St Stephen’s Monastery. Read the layout at ground level before climbing for a clear-day view of Heidelberg, the castle and Königstuhl.",
+      "operator": "The City of Heidelberg provides access information, closure notices and details of the view from Heiligenberg Tower.",
+      "history": "Built in 1885, the 16.5-metre tower reused stone from the former monastery according to the city. Medieval foundations and a nineteenth-century lookout stand together here.",
+      "features": [
+        "Stone lookout tower",
+        "St Stephen’s Monastery remains",
+        "Views towards Old Town and Königstuhl"
+      ],
+      "plan": "Walk round the foundations first, then climb if the tower is open. Add the Heidenloch shaft for a short circuit.",
+      "photo": "From the edge of the ruins, frame the tower and foundations together. On the lookout use a tighter frame to isolate the castle through the trees.",
+      "transport": "Take the signposted path from the central hikers’ car park. Approaching from Neuenheim involves a separate woodland climb up Heiligenberg.",
+      "access": "The tower has stairs. At ground level, the surviving walls can be viewed from the path.",
+      "hours": "Wednesday–Sunday, 10 am–7 pm March–September and 10 am–4:30 pm October–December. Closed in January and February. Weather may force additional closures.",
+      "tickets": "The viewpoint has no regular ticket sales point.",
+      "cultural": "The tower is a nineteenth-century lookout, while the foundations show the hilltop’s medieval use.",
+      "observe": "Look south over Old Town for the castle skyline. When distance views are poor, focus on the wall layout below the tower.",
+      "route": [
+        "Walk from the hikers’ car park to the southern summit.",
+        "Make a circuit of the monastery foundations at the foot of the tower.",
+        "Ascend if open, then follow the wooded trail to Heidenloch or return to the car park."
+      ],
+      "faq": [
+        [
+          "Which tower is this?",
+          "Heiligenberg Tower stands by St Stephen’s Monastery. Bismarck Tower is a separate monument above Philosophers’ Walk."
+        ],
+        [
+          "Are there seasonal closures?",
+          "The tower is closed in January and February. The city also posts additional closures."
+        ],
+        [
+          "Is it worth stopping without climbing?",
+          "Yes. The old monastery walls and the tower exterior are the two main sights at ground level."
+        ],
+        [
+          "Which direction is Old Town?",
+          "Look south from the tower. The castle and Königstuhl rise above Old Town."
+        ],
+        [
+          "How should I visit both parts of the site?",
+          "Start at the monastery walls below and climb the tower afterwards if access is open."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "圣山瞭望塔与圣斯德望修道院遗址",
+      "subtitle": "南侧山头的石塔和中世纪墙基",
+      "intro": "石砌瞭望塔紧邻圣斯德望修道院遗址。登塔前先在地面辨认修道院的格局，晴天登上平台可以眺望海德堡老城、城堡与王座山。",
+      "operator": "海德堡市发布圣山瞭望塔的开放时段、临时关闭安排与观景信息。",
+      "history": "据海德堡市资料，这座 16.5 米高的塔建于 1885 年，使用了早期修道院遗址的石材。在同一处可以看到中世纪建筑遗存与十九世纪观景设施。",
+      "features": [
+        "石砌瞭望塔",
+        "圣斯德望修道院墙基",
+        "面向老城和王座山的视野"
+      ],
+      "plan": "先沿墙基观察修道院格局，确认塔开放后再登顶。想走短环线，可以把旁边的圣山古井一并安排进去。",
+      "photo": "在遗址边缘可以同时拍到石塔和墙基。登塔后若想突出城堡，可把画面收紧，避开两侧枝叶。",
+      "transport": "从圣山中央徒步停车场沿 Heiligenbergturm 路标走。从诺伊恩海姆出发，则需先走一段上山的林间步道。",
+      "access": "登塔需要走楼梯。留在地面也可以沿步道观看修道院墙基。",
+      "hours": "周三至周日开放。3–9 月 10:00–19:00，10–12 月 10:00–16:30。1–2 月关闭，恶劣天气时也可能临时关闭。",
+      "tickets": "观景点没有常设售票点。",
+      "cultural": "石塔属于十九世纪的观景建筑。塔脚保留的墙基则反映了中世纪修道院对山头的利用。",
+      "observe": "向南面俯瞰老城可寻找城堡轮廓。远景能见度不佳时，可以把视线转向塔脚的历史墙基。",
+      "route": [
+        "从中央徒步停车场步行到南侧山头。",
+        "先绕看圣斯德望修道院的墙基。",
+        "石塔开放时登塔观景，再沿林间步道去古井或折返停车场。"
+      ],
+      "faq": [
+        [
+          "这座塔是俾斯麦塔吗？",
+          "不是。圣山瞭望塔在圣斯德望修道院旁，俾斯麦塔另外位于哲学家小径上方。"
+        ],
+        [
+          "冬天会关闭吗？",
+          "一月和二月关闭，其他临时关闭信息由海德堡市发布。"
+        ],
+        [
+          "不登塔值得去吗？",
+          "值得，地面可看修道院墙基和石塔外观。"
+        ],
+        [
+          "在哪一侧找老城和城堡？",
+          "从塔上向南望，城堡和王座山在老城上方。"
+        ],
+        [
+          "怎样兼顾石塔和修道院遗址？",
+          "先在塔底绕看修道院墙基，再视开放情况登塔。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "heidenloch",
+    "area": "north",
+    "mapQuery": "Heidenloch Heiligenberg Heidelberg",
+    "source": "https://www.heidelberg.de/english/Home/Visit/heiligenberg%20geopoint.html",
+    "address": "Beim Wanderparkplatz Heiligenberg, 69121 Heidelberg",
+    "duration": "10–20 min",
+    "photo": "Heidenloch-HD-01.jpg",
+    "de": {
+      "name": "Heidenloch Heidelberg",
+      "subtitle": "Historischer Felsschacht am Heiligenberg",
+      "intro": "Am Waldrand nahe dem Wanderparkplatz liegt das Heidenloch unter einer Schutzkonstruktion. Die unscheinbare Öffnung führt in einen rund 55 Meter tiefen Schacht, an den sich seit Langem Geschichten knüpfen.",
+      "operator": "Das Heidenloch ist ein Kulturdenkmal im städtisch ausgewiesenen Geopunkt Heiligenberg; die Stadt Heidelberg informiert über das Gelände und seine Wege.",
+      "history": "Zeitpunkt und ursprünglicher Zweck des Schachts sind Gegenstand unterschiedlicher Deutungen. Die Stadt stellt ihn im Zusammenhang mit der langen Nutzungsgeschichte des Berges vor.",
+      "features": [
+        "Rund 55 Meter tiefer Schacht",
+        "Gesicherter Blick von oben",
+        "Kurzer Abstecher ab dem Wanderparkplatz"
+      ],
+      "plan": "Das Heidenloch am Anfang der Runde besuchen: Die Form des Schachts vom gesicherten Rand aus betrachten und anschließend zur südlichen Kuppe mit dem Heiligenbergturm gehen.",
+      "photo": "Die Schutzkonstruktion mit dem Waldboden im Vordergrund fotografieren. Für die Öffnung eine Aufnahme von der erlaubten Besucherposition machen.",
+      "transport": "Vom zentralen Wanderparkplatz folgen Besucher der Beschilderung zum Heidenloch. Wer zu Fuß von Neuenheim kommt, rechnet den Anstieg auf den Heiligenberg separat.",
+      "access": "Der Schacht wird ausschließlich von außen betrachtet. Auf dem Weg bleiben und die Sicherung weder besteigen noch öffnen.",
+      "hours": "Außenbesichtigung am Waldweg bei Tageslicht. Der Schacht selbst ist für Besucher gesperrt.",
+      "tickets": "Die Besichtigung von außen ist kostenlos.",
+      "cultural": "Die Existenz eines tiefen Schachts ist greifbar; sein ursprünglicher Zweck ist eine Frage der Forschung. Die Tafeln helfen, dokumentierte Angaben von Überlieferungen zu unterscheiden.",
+      "observe": "Der Blick an der Öffnung wirkt zunächst unspektakulär. Erst die angegebene Tiefe lässt den Maßstab unter dem Waldboden erahnen.",
+      "route": [
+        "Vom Parkplatz zur ausgeschilderten Schachtanlage gehen.",
+        "Vom gesicherten Rand die Öffnung und die Erläuterungen betrachten.",
+        "Zum Heiligenbergturm weitergehen oder auf demselben Weg zurückkehren."
+      ],
+      "faq": [
+        [
+          "Darf man in den Schacht hinunter?",
+          "Nein. Besucher betrachten ihn von der gesicherten Außenseite."
+        ],
+        [
+          "Wie tief ist das Heidenloch?",
+          "Die Stadt Heidelberg gibt eine Tiefe von rund 55 Metern an."
+        ],
+        [
+          "Lässt sich der Halt mit dem Aussichtsturm verbinden?",
+          "Ja. Der Heiligenbergturm und die Ruine des Stephansklosters liegen nahebei."
+        ],
+        [
+          "Sehe ich den Schacht schon vom Parkplatz?",
+          "Die Öffnung liegt unter einer Schutzkonstruktion. Folge der Beschilderung vom zentralen Wanderparkplatz."
+        ],
+        [
+          "Was lässt sich am Schacht gut fotografieren?",
+          "Vom Waldweg zeigt die Schutzkonstruktion den Standort im Gelände. Am gesicherten Rand lassen sich Details der Öffnung aufnehmen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heidenloch, Heidelberg",
+      "subtitle": "Historic rock shaft on Heiligenberg",
+      "intro": "A shelter near the hikers’ car park covers the Heidenloch opening at the edge of the woods. The modest-looking wellhead leads into a shaft around 55 metres deep that has inspired local stories for generations.",
+      "operator": "Heidenloch is a protected monument in the city’s Heiligenberg Geopoint. The City of Heidelberg publishes information about the site and its paths.",
+      "history": "There are different theories about the date and original purpose of the shaft. The city presents it within the hill’s long history of human activity.",
+      "features": [
+        "Rock shaft about 55 metres deep",
+        "Protected viewing position above the shaft",
+        "Short detour from the hikers’ car park"
+      ],
+      "plan": "Visit at the start of your circuit. Look down from the protected side, then continue to the southern hilltop and Heiligenberg Tower.",
+      "photo": "Frame the shelter with the forest floor in the foreground. Photograph the opening only from the designated visitor position.",
+      "transport": "Follow the Heidenloch signs from the central hikers’ car park. Approaching on foot from Neuenheim adds the climb up Heiligenberg.",
+      "access": "The shaft is viewed from outside only. Stay on the path and leave the protective structure closed and unobstructed.",
+      "hours": "Exterior viewing from the woodland trail is best in daylight. Visitors cannot enter the shaft.",
+      "tickets": "There is no charge to see the exterior.",
+      "cultural": "The shaft is tangible, but its original purpose remains a research question. The interpretation boards help distinguish documented details from folklore.",
+      "observe": "The opening can look modest at first. Its published depth gives a better sense of the scale below the woodland floor.",
+      "route": [
+        "Take the signed path from the car park to the shaft.",
+        "View the opening and read the interpretation from the protected edge.",
+        "Continue to Heiligenberg Tower or return by the same path."
+      ],
+      "faq": [
+        [
+          "Can visitors go down the shaft?",
+          "No. It is viewed from the protected exterior."
+        ],
+        [
+          "How deep is Heidenloch?",
+          "The City of Heidelberg describes it as around 55 metres deep."
+        ],
+        [
+          "What can I pair it with?",
+          "Heiligenberg Tower and St Stephen’s Monastery ruins are close by."
+        ],
+        [
+          "Can I see the shaft from the car park?",
+          "The opening sits beneath a shelter. Follow the signs from the central hikers’ car park."
+        ],
+        [
+          "What is a good photo at the shaft?",
+          "The woodland path shows the shelter in context. Use the protected viewing position for a detail of the opening."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "圣山古井 Heidenloch",
+      "subtitle": "林间步道旁的历史岩石竖井",
+      "intro": "圣山中央徒步停车场旁，防护设施下便是古井入口。井口不起眼，下方却是约 55 米深的岩石竖井，也是许多当地传说的由来。",
+      "operator": "古井是海德堡圣山地质文化点内的文化遗迹。海德堡市提供场地和步道资料。",
+      "history": "竖井何时开凿、最早用作什么，仍有不同解释。海德堡市将它放在圣山长期有人活动的历史背景中介绍。",
+      "features": [
+        "约 55 米深的岩石竖井",
+        "从防护设施外向下观察",
+        "可从中央徒步停车场短距离步行到达"
+      ],
+      "plan": "把这里安排在环线开头，从防护设施外观察井口，再往南侧的圣山瞭望塔走。",
+      "photo": "拍防护设施时纳入周围的林地。需要拍井口时，从指定的游客位置取景。",
+      "transport": "从圣山中央徒步停车场沿 Heidenloch 路标走。从诺伊恩海姆徒步出发，还要计算上山路程。",
+      "access": "游客只能从外侧观察竖井。请沿正式步道行走，勿攀爬或开启防护设施。",
+      "hours": "适合白天从林间步道外侧观看，竖井内部不对游客开放。",
+      "tickets": "在外侧参观无需门票。",
+      "cultural": "可以亲眼看见井口；至于这口井最初的用途，则仍是研究议题。解说牌有助于分辨历史资料与地方传说。",
+      "observe": "井口看起来并不大。了解竖井的深度之后，更容易想象林地以下的空间。",
+      "route": [
+        "从徒步停车场沿路标到古井。",
+        "从有防护的一侧观察井口并读说明。",
+        "继续步行去圣山瞭望塔，或沿来路折返。"
+      ],
+      "faq": [
+        [
+          "可以下井吗？",
+          "不可以，只能从外侧受防护的位置观看。"
+        ],
+        [
+          "井有多深？",
+          "海德堡市公布的深度约为 55 米。"
+        ],
+        [
+          "附近还能看什么？",
+          "圣山瞭望塔和圣斯德望修道院遗址都在附近。"
+        ],
+        [
+          "在停车场能直接看到井口吗？",
+          "井口在防护设施里，从中央徒步停车场跟着古井路标就能找到。"
+        ],
+        [
+          "古井怎么拍好看？",
+          "从林间步道拍防护设施与周边林地，再从受保护的观赏位置拍井口细节。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tiefburg",
+    "area": "north",
+    "mapQuery": "Tiefburg Handschuhsheim Heidelberg",
+    "source": "https://www.tiefburg.de/tiefburg.htm",
+    "address": "Dossenheimer Landstraße 6, 69121 Heidelberg",
+    "duration": "25–45 min",
+    "photo": "Tiefburg Handschuhsheim.jpg",
+    "de": {
+      "name": "Tiefburg Handschuhsheim",
+      "subtitle": "Ehemalige Wasserburg mitten im Stadtteil",
+      "intro": "Graben, Brücke und Steinmauern ziehen sich direkt durch den Ortskern von Handschuhsheim. Von der Straße lässt sich gut ablesen, warum die Burg ihren Namen der tiefen Lage im Tal verdankt.",
+      "operator": "Die Tiefburg gehört der Stadt Heidelberg. Der Stadtteilverein Handschuhsheim betreut sie ehrenamtlich, veröffentlicht Öffnungstermine und vermittelt Führungen.",
+      "history": "Die örtliche Adelsfamilie ließ im Mittelalter eine Wasserburg anlegen. Nach Zerstörungen im Dreißigjährigen Krieg und 1689 blieben Teile erhalten; 1950 erwarb die Stadt die Anlage.",
+      "features": [
+        "Ehemaliger Wassergraben",
+        "Historische Gewölbebrücke am Zugang",
+        "Burganlage im alten Ortskern"
+      ],
+      "plan": "Am Vorplatz beginnen und die ehemalige Grabenlinie verfolgen. Mit bestätigtem Termin auch den Innenbereich besuchen. Am Samstagvormittag lässt sich die Burg mit dem Wochenmarkt am Vorplatz verbinden.",
+      "photo": "Vom Rand des Vorplatzes Brücke und Mauer in ein Bild nehmen. Seitlich wird der Höhenunterschied zwischen Straße und Graben am deutlichsten.",
+      "transport": "Mit der Straßenbahn nach Handschuhsheim fahren und von der Dossenheimer Landstraße zum Vorplatz gehen. Die Stadtteilmärkte und der Straßenverkehr teilen sich hier den historischen Ortskern.",
+      "access": "Öffentliche Außenperspektiven sind ohne Innenzutritt möglich. Bei privaten Veranstaltungen bleibt das Burginnere geschlossen.",
+      "hours": "Innenbesichtigung zu veröffentlichten Terminen oder nach Vereinbarung beim Stadtteilverein. Die Außenansicht liegt am öffentlichen Vorplatz.",
+      "tickets": "Der Blick von der Straße kostet nichts. Konditionen für Führungen oder Veranstaltungen beim Verein erfragen.",
+      "cultural": "Die Wasserburg war ein befestigter Adelssitz im Tal. Der heutige Vereinsbetrieb verbindet das Bauwerk mit dem Stadtteilleben.",
+      "observe": "An der Brücke wird die frühere Grabenbreite anschaulich. Für die Innenbesichtigung nach den Erläuterungen zur Burg- und Dorfgeschichte fragen.",
+      "route": [
+        "Den Zugang am Vorplatz suchen.",
+        "Die Graben- und Brückenansicht vom öffentlichen Raum betrachten.",
+        "Bei einem Öffnungstermin hineingehen oder am Stadtteilmarkt und durch die angrenzenden Gassen weiterlaufen."
+      ],
+      "faq": [
+        [
+          "Kann ich spontan in die Burg?",
+          "Die Außenansicht ist jederzeit erreichbar. Für den Innenbereich den Kalender des Stadtteilvereins prüfen."
+        ],
+        [
+          "Wo findet der Wochenmarkt statt?",
+          "Samstags von 7 bis 13 Uhr auf dem Tiefburgvorplatz."
+        ],
+        [
+          "Wie unterscheidet sich die Tiefburg vom Heidelberger Schloss?",
+          "Die Tiefburg liegt als ehemalige Wasserburg im Tal in Handschuhsheim. Das Schloss steht oberhalb der Altstadt."
+        ],
+        [
+          "Was erkennt man ohne Innenbesichtigung?",
+          "Vom Vorplatz sieht man die Außenmauern, die Brücke und den Verlauf des früheren Wassergrabens."
+        ],
+        [
+          "Wo bekomme ich eine Führung?",
+          "Kontaktiere den Stadtteilverein Handschuhsheim und vereinbare einen Termin."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Tiefburg, Handschuhsheim",
+      "subtitle": "A former moated castle in the middle of a village centre",
+      "intro": "A moat, bridge and stone walls sit within the streets of Handschuhsheim. From the public forecourt it is easy to see why the castle takes its name from its low position in the valley.",
+      "operator": "The City of Heidelberg owns the castle. The Handschuhsheim district association cares for it as volunteers, publishes opening dates and arranges tours.",
+      "history": "The local noble family laid out a moated castle in the medieval period. Parts survived destruction during the Thirty Years’ War and in 1689; the city acquired the property in 1950.",
+      "features": [
+        "Former moat",
+        "Historic arched entrance bridge",
+        "Castle site in the old village centre"
+      ],
+      "plan": "Start on the forecourt and trace the old moat line. Visit the interior when you have a confirmed opening time. On Saturday morning you can also visit the market in front of the castle.",
+      "photo": "From the forecourt edge, frame the bridge and the wall together. A side angle shows the drop from the street level into the moat.",
+      "transport": "Take the tram to Handschuhsheim and walk from Dossenheimer Landstraße to the forecourt. The historic centre shares its space with district markets and local traffic.",
+      "access": "Exterior viewpoints are available from public space. The castle interior is closed during private events.",
+      "hours": "Interior visits follow published dates or arrangements with the district association. Exterior views are available from the public forecourt.",
+      "tickets": "The street view is free. Ask the association about charges for tours or events.",
+      "cultural": "The castle began as a fortified seat in the valley. The district association’s use continues to link the building with neighbourhood life.",
+      "observe": "By the bridge you can read the old width of the moat. On an inside visit, ask about the castle’s connection to the village.",
+      "route": [
+        "Find the entrance from the castle forecourt.",
+        "Look at the moat and the bridge from public space.",
+        "Enter at a listed opening or continue through the market and neighbouring streets."
+      ],
+      "faq": [
+        [
+          "Can I go inside without booking?",
+          "You can see the outside at any time. Check the association calendar for interior openings."
+        ],
+        [
+          "Where is the weekly market?",
+          "On the castle forecourt, Saturdays from 7 am to 1 pm."
+        ],
+        [
+          "Is it the same as Heidelberg Castle?",
+          "No. Tiefburg is a former moated castle in the valley in Handschuhsheim. Heidelberg Castle stands on the slope above Old Town."
+        ],
+        [
+          "What can I see without entering?",
+          "The forecourt gives views of the outside walls, bridge and line of the old moat."
+        ],
+        [
+          "How can I arrange a tour?",
+          "Contact the Handschuhsheim district association to arrange a date."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "汉德舒斯海姆蒂夫堡",
+      "subtitle": "街区中心的中世纪水堡遗址",
+      "intro": "在汉德舒斯海姆旧街区，护城沟、石桥与城墙紧贴周围街道。从堡前广场往下望，可以理解这座位于低处的谷地城堡为何得名 Tiefburg。",
+      "operator": "蒂夫堡由海德堡市所有，汉德舒斯海姆街区协会以志愿方式管理，发布开放日期并安排导览。",
+      "history": "当地贵族家族在中世纪建造了水堡。建筑在三十年战争和 1689 年的破坏后仍有部分保留，1950 年由海德堡市购得。",
+      "features": [
+        "旧护城沟",
+        "入口的历史拱桥",
+        "旧街区中心的水堡格局"
+      ],
+      "plan": "从堡前广场出发，先辨认护城沟的走向。想进入城堡，按协会公布的日期安排。周六上午可以顺路逛广场上的市集。",
+      "photo": "在堡前广场边缘把石桥和城墙一起纳入画面。侧向拍摄能较清楚地展示街面和护城沟之间的高差。",
+      "transport": "搭电车到汉德舒斯海姆，从 Dossenheimer Landstraße 步行至堡前广场。老街区同时承担市集与日常通行功能，过街留意车辆。",
+      "access": "从公共街道可以观赏城堡外观。遇私人活动时城堡内部不开放。",
+      "hours": "城堡内部依街区协会公布日期开放，或预约参观。公共广场可看外观。",
+      "tickets": "街道上的外观可免费欣赏。导览与活动的收费向街区协会查询。",
+      "cultural": "水堡原是谷地上的防御性贵族居所。街区协会的使用延续了城堡与本地居民生活的联系。",
+      "observe": "从拱桥旁更容易看清旧护城沟的宽度。进入城堡时可关注城堡与村镇历史的关系。",
+      "route": [
+        "在堡前广场找到城堡入口。",
+        "站在公共区域观察护城沟和石桥。",
+        "开放时进入参观，或继续逛广场市集及附近街巷。"
+      ],
+      "faq": [
+        [
+          "可以临时进去参观吗？",
+          "可以随时在外面看。内部开放日请先看街区协会日历。"
+        ],
+        [
+          "市集在哪里？",
+          "周六 7:00–13:00 在蒂夫堡门前广场举行。"
+        ],
+        [
+          "这里和海德堡城堡有什么区别？",
+          "蒂夫堡是汉德舒斯海姆谷地里的旧水堡，海德堡城堡则建在老城上方的山坡上。"
+        ],
+        [
+          "不进城堡能看到什么？",
+          "从堡前广场能看到城墙、拱桥和旧护城沟的走向。"
+        ],
+        [
+          "怎么预约导览？",
+          "联系汉德舒斯海姆街区协会约时间。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "neckarwiese",
+    "area": "north",
+    "mapQuery": "Neckarwiese Neuenheim Heidelberg",
+    "source": "https://www.hddienste.de/service-fur-buerger/im-stadtgebiet/",
+    "address": "Uferstraße / Iqbal-Ufer, 69120 Heidelberg",
+    "duration": "30–75 min",
+    "photo": "Heidelberg, Neckarwiese.jpg",
+    "de": {
+      "name": "Neckarwiese Heidelberg",
+      "subtitle": "Offene Flusswiese am Neuenheimer Ufer",
+      "intro": "Am nördlichen Neckarufer öffnet sich eine weite Grünfläche zwischen Wasser und Neuenheim. Sie eignet sich für eine Pause nach der Altstadt, einen Spaziergang flussabwärts oder einen Blick zurück über den Neckar.",
+      "operator": "Die Stadt Heidelberg regelt die Nutzung des Neckarvorlands. Die Heidelberger Dienste reinigen die Neckarwiesen in Neuenheim.",
+      "history": "Die Lage am Fluss erklärt den Charakter der Wiese als öffentlicher Erholungsraum. Im Unterschied zur Bebauung am Südufer bleibt hier eine breite Sichtachse zum Wasser erhalten.",
+      "features": [
+        "Breite Uferwiese",
+        "Wechselnde Fluss- und Brückenblicke",
+        "Gut kombinierbar mit dem Neuenheimer Markt"
+      ],
+      "plan": "Vom Nordkopf der Theodor-Heuss-Brücke auf den Uferweg wechseln. Eine Wiesenpause mit einem Spaziergang Richtung Ernst-Walz-Brücke verbinden oder über Neuenheim zum Markt gehen.",
+      "photo": "Vom Weg nah am Ufer bekommt das gegenüberliegende Stadtbild mehr Raum. Die Brücken bilden eine seitliche Begrenzung für weite Flussaufnahmen.",
+      "transport": "Von der Altstadt am Nordufer entlang oder vom Bismarckplatz über die Theodor-Heuss-Brücke. In Neuenheim gibt es begrenzte Straßenparkplätze mit örtlichen Parkregeln.",
+      "access": "Der Uferweg und die Wiese eignen sich für unterschiedliche Gehgeschwindigkeiten. Bei nassem Boden auf dem Weg bleiben; am ungesicherten Ufer Abstand zur Wasserkante halten.",
+      "hours": "Die öffentliche Uferwiese ist frei zugänglich. Hinweise zur Nutzung und zu vorübergehenden Sperrungen vor Ort beachten.",
+      "tickets": "Für den Besuch der Wiese ist kein Eintritt erforderlich.",
+      "cultural": "Die Wiese ist ein alltäglicher Treffpunkt für Neuenheim. Ein Spaziergang zeigt, wie der öffentliche Uferraum Radverkehr, Erholung und die Verbindung zu den Brücken zusammenführt.",
+      "observe": "Die Sicht zum Schloss ändert sich je nach Uferabschnitt; auch die weite Flussbiegung zwischen den Brücken lohnt einen Halt.",
+      "route": [
+        "Am nördlichen Brückenkopf den Abgang zum Neckarufer nehmen.",
+        "Flussabwärts am Wiesenrand spazieren und einen Platz mit Sicht auf das Wasser wählen.",
+        "Über die Uferstraße ins Viertel zurückkehren oder am Fluss weitergehen."
+      ],
+      "faq": [
+        [
+          "Kostet die Neckarwiese Eintritt?",
+          "Sie ist eine öffentliche Grünfläche und kostenlos zugänglich."
+        ],
+        [
+          "Wo ist ein einfacher Startpunkt?",
+          "Der nördliche Kopf der Theodor-Heuss-Brücke eignet sich für die Orientierung."
+        ],
+        [
+          "Was tun, wenn die Wiese nach Regen nass ist?",
+          "Auf den befestigten Uferwegen bleiben; auch von dort sieht man Fluss und Brücken."
+        ],
+        [
+          "Wie gehe ich zur Wiese, ohne den Hang hinaufzumüssen?",
+          "Am Nordufer bleiben und dem Uferweg folgen. Der steile Philosophenweg ist ein eigener Aufstieg."
+        ],
+        [
+          "Kann ich vor dem Besuch etwas für ein Picknick einkaufen?",
+          "Mittwochs und samstags bietet der Neuenheimer Wochenmarkt morgens eine nahe Einkaufsmöglichkeit."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Heidelberg Neckar Meadow",
+      "subtitle": "A broad riverside lawn on the Neuenheim bank",
+      "intro": "A wide strip of greenery opens between the north bank of the Neckar and Neuenheim. It works as a break after Old Town, a downstream stroll or a place to look back across the river.",
+      "operator": "The City of Heidelberg regulates use of the riverside grounds. Heidelberger Dienste cleans the Neckar meadows in Neuenheim.",
+      "history": "The riverfront location shapes the meadow’s role as public recreation space. Compared with the built-up south bank, the broad strip here preserves open sightlines to the water.",
+      "features": [
+        "Broad riverside lawn",
+        "Changing river and bridge views",
+        "Easy to pair with the Neuenheim market"
+      ],
+      "plan": "From the north end of Theodor Heuss Bridge, head down to the walkway. Add a short walk towards Ernst Walz Bridge or turn inland for the market.",
+      "photo": "The near-water path gives the opposite bank more space in the frame. Use a bridge at the side for a wide river composition.",
+      "transport": "Walk along the north bank from the Old Bridge or cross Theodor Heuss Bridge from Bismarckplatz. Neuenheim street parking is limited and subject to local rules.",
+      "access": "The waterfront paths and lawn suit different walking speeds. Keep to the path if the ground is wet and stand back from the water along unfenced stretches.",
+      "hours": "The public river meadow is freely accessible. Follow local use notices and any temporary closures.",
+      "tickets": "There is no admission charge for the meadow.",
+      "cultural": "The meadow is an everyday meeting place for Neuenheim. A walk shows how this public waterfront connects recreation, cycling and the bridges.",
+      "observe": "The castle sightline changes along the bank. Look also for the wide stretch of river between the bridges.",
+      "route": [
+        "Take the path down to the river from the north end of the bridge.",
+        "Follow the meadow edge downstream and pause with a view of the water.",
+        "Return to the neighbourhood via Uferstraße or continue by the river."
+      ],
+      "faq": [
+        [
+          "Is there an admission charge?",
+          "The meadow is public and free to visit."
+        ],
+        [
+          "Where is an easy place to start?",
+          "The north end of Theodor Heuss Bridge is a useful landmark."
+        ],
+        [
+          "What if the lawn is wet after rain?",
+          "Keep to the paved waterfront paths. You can still see the river and bridges from there."
+        ],
+        [
+          "How do I reach it without a hill climb?",
+          "Stay on the north bank and follow the waterfront. The steep approach to Philosophers’ Walk is a separate route."
+        ],
+        [
+          "Where can I buy picnic food?",
+          "On Wednesday and Saturday mornings the Neuenheim Market Square is a nearby option."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡内卡河草坪",
+      "subtitle": "诺伊恩海姆河北岸的开阔绿地",
+      "intro": "内卡河北岸与诺伊恩海姆街区之间，沿河伸展着一大片草地。逛完老城可以来这里休息、沿河向下游走一段，或回望对岸街景。",
+      "operator": "海德堡市管理沿河公共地带的使用规则，海德堡服务公司负责清洁诺伊恩海姆一侧的内卡河草坪。",
+      "history": "滨河位置决定了它作为公共休憩空间的用途。与南岸密集的街屋相比，这一段北岸有一条面向河水的开阔视线。",
+      "features": [
+        "宽阔滨河草地",
+        "沿步道变化的河景和桥景",
+        "适合顺路逛诺伊恩海姆市集"
+      ],
+      "plan": "从特奥多尔·豪斯桥北端下到河边，沿草坪走向恩斯特·瓦尔茨桥。想逛市集则可从河岸转入诺伊恩海姆街区。",
+      "photo": "在靠河的步道上取景，可以给对岸街景留出更多空间。拍宽幅河景时，可用一座桥给画面收边。",
+      "transport": "可从老桥沿北岸步行，也可从俾斯麦广场经特奥多尔·豪斯桥过河。诺伊恩海姆街边车位有限，请留意分区停车规定。",
+      "access": "沿河步道适合放慢节奏。雨后留在铺装路面，无护栏处与水边保持距离。",
+      "hours": "公共草坪可自由进入，临时封闭和使用规则以现场公告为准。",
+      "tickets": "到草坪散步和休息不收费。",
+      "cultural": "内卡河草坪也是诺伊恩海姆居民日常见面的地方。沿岸走一段，可以看到步道、骑行路线和跨河桥梁怎样串联。",
+      "observe": "城堡随岸线位置而显现或被遮挡。两座桥之间开阔的河面也值得驻足。",
+      "route": [
+        "到特奥多尔·豪斯桥北端，从连接步道下到河边。",
+        "沿草坪边缘顺流步行，找一个视线开阔的地方停留。",
+        "经 Uferstraße 回街区，或继续沿河散步。"
+      ],
+      "faq": [
+        [
+          "草坪需要门票吗？",
+          "不需要，这里是公共绿地。"
+        ],
+        [
+          "从哪里起步容易找？",
+          "特奥多尔·豪斯桥北端是清楚的地标。"
+        ],
+        [
+          "雨后草地很湿怎么办？",
+          "沿铺装河岸步道走，仍可欣赏河面和桥景。"
+        ],
+        [
+          "不想爬坡怎么到草坪？",
+          "留在内卡河北岸，顺着河边步道走。陡坡通往山上的哲学家小径，是另一条路线。"
+        ],
+        [
+          "野餐前可以在哪里买吃的？",
+          "周三和周六上午，可以到附近的诺伊恩海姆集市广场采购。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "bismarckturm",
+    "area": "north",
+    "mapQuery": "Bismarckturm Heidelberg Heiligenberg",
+    "source": "https://haidelberg.de/docs/schanzen-noerdlich-des-neckar",
+    "address": "Bismarcksäulenweg, 69120 Heidelberg",
+    "duration": "15–30 min",
+    "photo": "Bismarcksäule Heidelberg 1.jpg",
+    "de": {
+      "name": "Bismarckturm Heidelberg",
+      "subtitle": "Sandsteinmonument oberhalb des Philosophenwegs",
+      "intro": "Ein kurzer Waldabstecher führt vom offenen Philosophenweg zu einem gedrungenen Sandsteinturm. Der Bau lässt sich vom Hangweg als eigenständiges Denkmal entdecken; am Sockel und an der Schauseite fällt seine klare, monumentale Gliederung auf.",
+      "operator": "Für die öffentlichen Waldwege am Heiligenberg ist die Stadt Heidelberg Ansprechpartnerin. Der Heidelberger Geschichtsverein dokumentiert die Geschichte der Bismarcksäule.",
+      "history": "Die 16 Meter hohe Säule wurde 1903 eingeweiht. Sie geht auf den Entwurf des Architekten Wilhelm Kreis zurück, zu dessen Bauform eine Feuerschale gehörte.",
+      "features": [
+        "Sandsteinbau von 1903",
+        "Historisches Adlerrelief",
+        "Eigener Waldabzweig oberhalb des Philosophenwegs"
+      ],
+      "plan": "Vom Philosophenweg der Beschilderung zur Bismarcksäule folgen. Für den Halt den Rundgang außen planen und auf derselben Verbindung zum Panoramapfad zurückgehen.",
+      "photo": "Vom unteren Weg zeigt eine leicht seitliche Perspektive zwei Turmseiten. Näher am Bau lassen sich die groben Steinblöcke und das Relief einzeln aufnehmen.",
+      "transport": "Über die Bergstraße zum Philosophenweg und von dort zum Anschluss Richtung Bismarcksäulenweg. Vom Altstadtufer führt der Weg zuerst über den Neckar und dann bergauf.",
+      "access": "Der Abstecher hat Steigung und unebenen Waldboden. Für einen Besuch vor allem den Zugang am Turmfuß einplanen.",
+      "hours": "Die Außenansicht ist vom Waldweg bei Tageslicht erreichbar. Einen Aufstieg nur einplanen, wenn der Zugang vor Ort freigegeben ist.",
+      "tickets": "Der Rundgang am Turmfuß kostet keinen Eintritt.",
+      "cultural": "Die Bismarcksäule gehört zur Denkmalkultur des Kaiserreichs. Ihr architektonischer Aufbau erklärt die ursprüngliche Rolle als Denkmal und Feuerzeichen.",
+      "observe": "Am Sockel auf den Wechsel von massiven Steinlagen und vorspringenden Kanten achten. Das Relief sitzt auf der Schauseite des Turms.",
+      "route": [
+        "Auf dem Philosophenweg den Abzweig zum Bismarcksäulenweg nehmen.",
+        "Vom Waldweg zunächst den ganzen Turm betrachten und dann auf das Relief achten.",
+        "Zum Philosophenweg zurückkehren und die Tour Richtung Neuenheim oder Alte Brücke fortsetzen."
+      ],
+      "faq": [
+        [
+          "Ist das der Aussichtsturm beim Stephanskloster?",
+          "Nein. Die Bismarcksäule liegt am Südhang oberhalb des Philosophenwegs; der Heiligenbergturm steht weiter oben beim Kloster."
+        ],
+        [
+          "Muss ich hinaufsteigen, damit sich der Abstecher lohnt?",
+          "Nein. Außen sind Sandsteinstruktur, Sockel und Relief sichtbar."
+        ],
+        [
+          "Wie viel zusätzliche Zeit sollte ich vorsehen?",
+          "Für den Abstecher und die Außenansicht sind 15–30 Minuten ein Richtwert."
+        ],
+        [
+          "Wie finde ich den richtigen Abzweig?",
+          "Vom Philosophenweg aus auf die Hinweise Bismarcksäule oder Bismarcksäulenweg achten."
+        ],
+        [
+          "Welche Schauseite lohnt sich für Details?",
+          "Auf der Vorderseite nach dem Adlerrelief suchen und dann vom Waldweg die Steinlagen fotografieren."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Bismarck Tower, Heidelberg",
+      "subtitle": "Sandstone monument above Philosophers’ Walk",
+      "intro": "A short woodland detour from the open section of Philosophers’ Walk leads to a compact sandstone tower. Approaching on the hillside path, you can see its distinct monumental design in the base and prominent front face.",
+      "operator": "The City of Heidelberg is the point of contact for public woodland paths on Heiligenberg. The Heidelberg Historical Society documents the history of the Bismarck column.",
+      "history": "The 16-metre column was inaugurated in 1903. Architect Wilhelm Kreis devised the design, which incorporated a fire bowl at the top.",
+      "features": [
+        "Sandstone tower inaugurated in 1903",
+        "Historic eagle relief",
+        "Separate woodland detour from Philosophers’ Walk"
+      ],
+      "plan": "Follow signs for the Bismarck column from Philosophers’ Walk. Plan time for an exterior circuit before returning by the same connection to the panorama trail.",
+      "photo": "Shoot from just below the tower at an angle to show two faces. Closer to the building, frame the heavy stone blocks and relief as separate details.",
+      "transport": "Reach Philosophers’ Walk from Bergstraße and continue to the Bismarcksäulenweg connection. From Old Town you first cross the river and then walk uphill.",
+      "access": "The detour is on sloping and uneven woodland ground. Treat the base of the tower as the main destination.",
+      "hours": "The exterior is accessible from the woodland trail in daylight. Plan a climb only if access is open on site.",
+      "tickets": "There is no admission charge to walk around the base.",
+      "cultural": "The column belongs to a tradition of monuments from Imperial Germany. Its design reflects its role as both a memorial and a fire beacon.",
+      "observe": "At the base, look for thick stone courses and the projecting corners. The relief is on the main face of the tower.",
+      "route": [
+        "Take the Bismarcksäulenweg turnoff from Philosophers’ Walk.",
+        "See the whole tower from the path, then look for the relief.",
+        "Return to Philosophers’ Walk and continue towards Neuenheim or the Old Bridge."
+      ],
+      "faq": [
+        [
+          "Is this the lookout by St Stephen’s Monastery?",
+          "No. Bismarck Tower stands on the southern slope above Philosophers’ Walk. Heiligenberg Tower is farther uphill by the monastery ruins."
+        ],
+        [
+          "Is it worth visiting without climbing?",
+          "Yes. From ground level you can see the sandstone masonry, base and relief."
+        ],
+        [
+          "How much extra time is useful?",
+          "Allow 15–30 minutes for the detour and viewing the exterior."
+        ],
+        [
+          "How do I find the right turn?",
+          "Look for Bismarcksäule or Bismarcksäulenweg signs from Philosophers’ Walk."
+        ],
+        [
+          "Which side is worth seeing up close?",
+          "Look for the eagle relief on the front face and photograph the stonework from the forest path."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "海德堡俾斯麦塔",
+      "subtitle": "哲学家小径上方的砂岩纪念塔",
+      "intro": "从开阔的哲学家小径转入山坡林路，很快就能看到一座粗壮的砂岩塔。从步道接近，塔底和正面清晰的结构很容易辨认。",
+      "operator": "圣山的公共林间步道由海德堡市负责相关事务。海德堡历史协会整理并公布了俾斯麦塔的历史资料。",
+      "history": "这座 16 米高的纪念塔于 1903 年落成。建筑沿用建筑师威廉·克赖斯的设计，塔顶原设火盆。",
+      "features": [
+        "1903 年落成的砂岩塔",
+        "历史鹰形浮雕",
+        "哲学家小径上方的独立林间支路"
+      ],
+      "plan": "从哲学家小径循 Bismarcksäule 指示上行。主要安排在塔外绕看，随后循同一条支路回到观景步道。",
+      "photo": "在下方步道略偏一侧取景，可以同时看到塔的两面。靠近后再拍砂岩石块和浮雕细节。",
+      "transport": "可沿 Bergstraße 到哲学家小径，再转 Bismarcksäulenweg 支路。从老城出发需先过河，再走一段上坡。",
+      "access": "支路有坡度，林地路面不平。建议把塔脚和外观作为主要游览内容。",
+      "hours": "白天可从林间步道观看外观。登塔须以现场开放安排为准。",
+      "tickets": "在塔脚游览无需门票。",
+      "cultural": "俾斯麦塔属于德意志帝国时期的纪念建筑。建筑原来的形态同时体现了纪念与点火示意的用途。",
+      "observe": "在塔底观察厚重的水平石层和凸出的转角，再寻找面向林间步道的正面浮雕。",
+      "route": [
+        "从哲学家小径拐入 Bismarcksäulenweg。",
+        "在林间步道看建筑整体，然后走近观察浮雕。",
+        "原路回到哲学家小径，继续往诺伊恩海姆或老桥方向走。"
+      ],
+      "faq": [
+        [
+          "这里是圣斯德望修道院旁的观景塔吗？",
+          "不是。俾斯麦塔在哲学家小径上方的南坡，圣山瞭望塔在更高处的修道院旁。"
+        ],
+        [
+          "不登塔值得走一趟吗？",
+          "值得，在地面就能看到砂岩砌筑、塔底结构和浮雕。"
+        ],
+        [
+          "往返支路多留多久？",
+          "安排 15–30 分钟走支路和看外观。"
+        ],
+        [
+          "怎样找到俾斯麦塔的支路？",
+          "在哲学家小径找 Bismarcksäule 或 Bismarcksäulenweg 指示。"
+        ],
+        [
+          "想看细部应该站哪一面？",
+          "先到高塔正面找鹰形浮雕，再沿步道侧拍石层和转角。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "stift-neuburg",
+    "area": "north",
+    "mapQuery": "Benediktinerabtei Stift Neuburg Heidelberg",
+    "source": "https://www.stift-neuburg.de/zu-gast-im-kloster/klosterfuehrungen-tagesgaeste/",
+    "address": "Stiftweg 2, 69118 Heidelberg",
+    "duration": "35–75 min",
+    "photo": "Abtei Neuburg.jpg",
+    "de": {
+      "name": "Stift Neuburg Heidelberg",
+      "subtitle": "Benediktinerabtei am Hang über dem Neckartal",
+      "intro": "Oberhalb des Neuenheimer und Ziegelhäuser Neckarufers führt der Stiftweg zur Abtei Neuburg. Öffentliche Wege und die Klosterkirche geben Raum für eine stille Pause; auf dem Rückweg weitet sich der Blick wieder zum Tal.",
+      "operator": "Die Benediktinerabtei Stift Neuburg betreut die Kirche und den Klosterbereich. Die Gemeinschaft bietet Besuchsinformationen und Führungen an.",
+      "history": "Die Stadt Heidelberg führt die Gründung des Klosters im Jahr 1130 auf die Reichsabtei Lorsch zurück. 1926 erwarben Benediktiner das Stift und knüpften an die klösterliche Tradition an.",
+      "features": [
+        "Benediktinische Klosterkirche",
+        "Öffentliche Wege am Hang",
+        "Neckartalblick auf dem Rückweg"
+      ],
+      "plan": "Vom Stiftweg auf den öffentlichen Klosterwegen bleiben und die Kirche als stillen Ort besuchen. Für eine Führung vorab die Termine der Abtei ansehen.",
+      "photo": "Vom öffentlichen Zugang eignet sich ein seitlicher Blick für Dachformen und Hanglage. Fotos im Kirchenraum nur nach den Regeln der Abtei und ohne Störung des Gebets.",
+      "transport": "Mit dem Bus zur Haltestelle Stift Neuburg fahren und den ansteigenden Stiftweg nehmen. Für den Rückweg zwischen Bus und einem weiteren Halt in Ziegelhausen wählen.",
+      "access": "Private Klosterbereiche sind dem Konvent vorbehalten. Die Kirche dient Gottesdienst und Gebet; währenddessen leise bleiben.",
+      "hours": "Die Abtei öffnet die Kirche tagsüber zum Gebet und zur stillen Einkehr. Für Pforte und Führungen gelten gesonderte Zeiten.",
+      "tickets": "Öffentliche Klosterwege und Kirche sind frei zugänglich. Konditionen für Führungen veröffentlicht die Abtei.",
+      "cultural": "Im Kloster prägen die Gebetszeiten den Tagesablauf. Die Aufteilung in öffentliche Wege und Klausurbereiche gehört zum seit Jahrhunderten gewachsenen Klosterleben.",
+      "observe": "Beim Hinaufgehen auf die Abfolge vom Talweg zur Kirche achten. Bei einem Blick zurück wird die Lage über der Flussbiegung deutlich.",
+      "route": [
+        "Von der Bushaltestelle Stift Neuburg bergauf zum Abteigelände gehen.",
+        "Die freigegebenen Wege und die Klosterkirche besuchen.",
+        "Am Stiftweg zur Haltestelle zurückkehren oder die Fahrt nach Ziegelhausen fortsetzen."
+      ],
+      "faq": [
+        [
+          "Darf ich alle Klosterhöfe betreten?",
+          "Nein. Die Abtei kennzeichnet öffentliche Wege und Bereiche, die der Gemeinschaft vorbehalten sind."
+        ],
+        [
+          "Braucht man eine Anmeldung für die Kirche?",
+          "Für einen stillen Besuch der tagsüber geöffneten Kirche ist keine Führung nötig."
+        ],
+        [
+          "Welche Haltestelle liegt am Zustieg?",
+          "Stift Neuburg. Von dort führt der Stiftweg ansteigend zur Abtei."
+        ],
+        [
+          "Wo finde ich den Ablauf der Gottesdienste?",
+          "Die Abtei veröffentlicht ihre Gebetszeiten auf der Besuchsseite. Leises Verweilen ist besonders außerhalb der Feiern einfach einzuplanen."
+        ],
+        [
+          "Was lässt sich damit in Ziegelhausen verbinden?",
+          "Die Textilsammlung Max Berk ist eine Ergänzung, wenn dort gerade eine Sonderausstellung läuft."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Neuburg Abbey, Heidelberg",
+      "subtitle": "Benedictine abbey above the Neckar Valley",
+      "intro": "Above the river between Neuenheim and Ziegelhausen, Stiftweg leads uphill to Neuburg Abbey. The public paths and abbey church offer a quiet pause before the valley opens up again on the way back.",
+      "operator": "The Benedictine community of Neuburg runs the abbey church and monastic grounds and publishes visitor and guided-tour information.",
+      "history": "The City of Heidelberg traces the foundation to Lorsch Abbey in 1130. Benedictines acquired Neuburg in 1926 and renewed its monastic tradition.",
+      "features": [
+        "Benedictine abbey church",
+        "Public hillside paths",
+        "Neckar Valley views on the return"
+      ],
+      "plan": "Stay on the public paths off Stiftweg and visit the church quietly. Check the abbey’s dates in advance if you want a tour.",
+      "photo": "From the public approach, use an angle that shows the roofs and hillside. Inside the church, follow abbey rules and avoid interrupting prayer.",
+      "transport": "Take a bus to Stift Neuburg and follow Stiftweg uphill. Return to the stop or continue by bus into Ziegelhausen.",
+      "access": "Private monastic areas are reserved for the community. The church is used for worship and prayer, so keep quiet during visits.",
+      "hours": "The abbey opens the church during the day for prayer and quiet visits. The gate office and guided tours have separate hours.",
+      "tickets": "Public paths and the church are freely accessible. Find guided-tour terms on the abbey’s website.",
+      "cultural": "Daily prayer shapes the abbey’s routine. The division between public paths and private cloister areas is part of longstanding monastic life.",
+      "observe": "Notice the progression from valley road to church as you climb. At the turn downhill, look back across the river bend to see the abbey’s position.",
+      "route": [
+        "Walk uphill along Stiftweg from the Stift Neuburg bus stop.",
+        "Follow the public paths and visit the abbey church.",
+        "Return to the bus stop or continue by bus to Ziegelhausen."
+      ],
+      "faq": [
+        [
+          "Can I walk through all the courtyards?",
+          "No. The abbey identifies public paths and areas reserved to the community."
+        ],
+        [
+          "Do I need to book a church visit?",
+          "A quiet visit during daytime opening does not require a tour."
+        ],
+        [
+          "Which stop is best for the abbey?",
+          "Stift Neuburg. The approach from there goes uphill along Stiftweg."
+        ],
+        [
+          "Where can I find the service schedule?",
+          "The abbey publishes prayer times on its visitor page. Plan a quiet look around outside those services."
+        ],
+        [
+          "What can I combine it with in Ziegelhausen?",
+          "The Max Berk Textile Collection is an option when a temporary exhibition is on."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "诺伊堡修道院",
+      "subtitle": "内卡河谷山坡上的本笃会修道院",
+      "intro": "在诺伊恩海姆与齐格尔豪森之间的河岸，沿 Stiftweg 上行即可到达诺伊堡修道院。公共步道和修道院教堂适合安静停留，返程时河谷景致渐渐展开。",
+      "operator": "诺伊堡本笃会修道院管理教堂及院区，并提供参观信息和导览。",
+      "history": "据海德堡市资料，洛尔施修道院于 1130 年设立这里的修道院。本笃会于 1926 年购得院产，延续修道传统。",
+      "features": [
+        "本笃会修道院教堂",
+        "山坡上的公共步道",
+        "返程可看内卡河谷"
+      ],
+      "plan": "沿 Stiftweg 进入后，请在开放步道上行走，安静参观教堂。想参加导览可先查看修道院公布的日期。",
+      "photo": "从公共入口侧向取景，同时表现建筑屋顶和山坡位置。教堂内拍摄应遵守修道院规定，避免打扰祈祷。",
+      "transport": "乘公交到 Stift Neuburg 站，再沿 Stiftweg 上坡。返程可下坡搭车，或乘车继续去齐格尔豪森。",
+      "access": "院内部分区域供修士使用。教堂承担礼拜与祈祷功能，参观时保持安静。",
+      "hours": "教堂白天向祈祷和安静到访者开放。门房和导览有各自的时间安排。",
+      "tickets": "公共步道和教堂可自由进入。导览安排及费用请查看修道院发布的信息。",
+      "cultural": "每日祈祷安排着修道院的生活节奏。公共步道与修士专用区域的划分也是修道传统的一部分。",
+      "observe": "上坡时观察从谷地道路到修道院教堂的空间变化。下坡时回望河弯，更能看清院址与河流的关系。",
+      "route": [
+        "从 Stift Neuburg 公交站沿 Stiftweg 上坡。",
+        "沿开放步道走到教堂，安静参观。",
+        "循原路回到车站，或继续乘车前往齐格尔豪森。"
+      ],
+      "faq": [
+        [
+          "所有庭院都可进入吗？",
+          "不可以，公共步道和修士专用范围按院内标识区分。"
+        ],
+        [
+          "参观教堂要预约吗？",
+          "白天安静参观教堂无需报名参加导览。"
+        ],
+        [
+          "到哪一站下车？",
+          "在 Stift Neuburg 站下车，再沿 Stiftweg 上坡。"
+        ],
+        [
+          "在哪看礼拜时间？",
+          "修道院访客页面列出祈祷时间，想安静观赏教堂可避开礼拜。"
+        ],
+        [
+          "齐格尔豪森还适合去哪儿？",
+          "马克斯·贝尔克纺织收藏馆有临展时，可排在同一天。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "textilsammlung-max-berk",
+    "area": "north",
+    "mapQuery": "Textilsammlung Max Berk Heidelberg Ziegelhausen",
+    "source": "https://www.heidelberg.de/Museum-Heidelberg/startseite/museum/besuch%2Bder%2Btextilsammlung.html",
+    "address": "Brahmsstraße 8, 69118 Heidelberg",
+    "duration": "45–75 min",
+    "photo": "Textilsammlung Max Berk außen.jpg",
+    "de": {
+      "name": "Textilsammlung Max Berk",
+      "subtitle": "Textilmuseum in einer ehemaligen Barockkirche",
+      "intro": "In einer früheren evangelischen Kirche in Ziegelhausen werden Stoffe, historische Kleidung und Quilts ausgestellt. Die Präsentation wechselt mit den Sonderausstellungen, sodass ein Besuch vom jeweiligen Thema und den gezeigten Techniken geprägt ist.",
+      "operator": "Die Textilsammlung Max Berk gehört zum Kurpfälzischen Museum der Stadt Heidelberg. Das Museum veröffentlicht Termine, Eintrittspreise und Führungen.",
+      "history": "Der Heidelberger Unternehmer Max Berk gründete die Sammlung 1978 in der ehemaligen Kirche von 1733. Heute verbindet das Museum historische Textiltechniken und internationale Textilien mit zeitgenössischer Textilkunst.",
+      "features": [
+        "Barockkirche mit ehemaligem Pfarrhaus",
+        "Historische Patchworkquilts",
+        "Wechselnde Textilausstellungen"
+      ],
+      "plan": "Vor der Anfahrt die laufende Sonderausstellung ansehen. Mit einem Überblick beginnen und sich dann für Nähte, Muster und Materialkombinationen an einigen Stücken bewusst Zeit nehmen.",
+      "photo": "Kirchenfassade und angrenzendes Pfarrhaus von der Brahmsstraße fotografieren. Innen nach der jeweils geltenden Fotoregel fragen.",
+      "transport": "Bus 36 hält direkt am Textilmuseum. Von der S-Bahn-Station Schlierbach-Ziegelhausen führt der Fußweg über die Neckarbrücke auf die Nordseite.",
+      "access": "Der Museumsbetrieb folgt den Sonderausstellungen. Bei besonderen Anforderungen an Stufen oder Sitzgelegenheiten vorab beim Museum anfragen.",
+      "hours": "Während laufender Sonderausstellungen Mittwoch, Samstag und Sonntag 13–18 Uhr. Das Museum veröffentlicht Schließzeiten beim Ausstellungswechsel.",
+      "tickets": "Regulär 2,50 €, ermäßigt 1,50 €. Kinder und Jugendliche bis 16 Jahre erhalten freien Eintritt. Aktuelle Sonderkonditionen veröffentlicht das Museum.",
+      "cultural": "Heute erzählen Stoffe in einem früheren Kirchenraum von Herstellung, Gebrauch und Mode. In der Quilt-Sammlung sind handwerkliche Techniken ebenso interessant wie Motive und Gestaltung.",
+      "observe": "Bei einem Quilt zuerst das Gesamtmuster lesen, dann wiederkehrende Nähte, Farbwechsel und Verbindungen zwischen den Stoffteilen suchen.",
+      "route": [
+        "Von der Haltestelle Textilmuseum zur früheren Barockkirche treten.",
+        "Die Sonderausstellung besuchen und ausgewählte Stücke im Detail vergleichen.",
+        "Nach dem Rundgang zu Fuß zur Neckarbrücke oder zur Bushaltestelle zurückkehren."
+      ],
+      "faq": [
+        [
+          "Ist das Haus zwischen den Sonderausstellungen offen?",
+          "Nein. Das Museum öffnet während laufender Sonderausstellungen."
+        ],
+        [
+          "Welche Haltestelle ist am nächsten?",
+          "Textilmuseum, bedient von Bus 36. Von der S-Bahn führt der Fußweg über die Neckarbrücke."
+        ],
+        [
+          "Wie teuer ist der Eintritt?",
+          "Regulär 2,50 €, ermäßigt 1,50 €; bis einschließlich 16 Jahre ist der Besuch kostenlos."
+        ],
+        [
+          "Ist jeder historische Quilt ständig ausgestellt?",
+          "Nein. Die Bestände werden passend zur Sonderausstellung präsentiert. Schau auf der Museumsseite nach dem aktuellen Thema."
+        ],
+        [
+          "Kann ich den Besuch mit einem Fußweg am Fluss verbinden?",
+          "Ja. Vom Museum zur Neckarbrücke gehen und den Fluss auf dem Weg zur S-Bahn überqueren."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Max Berk Textile Collection",
+      "subtitle": "Textile museum in a former Baroque church",
+      "intro": "A former Protestant church in Ziegelhausen houses exhibitions of fabrics, historic clothing and quilts. The individual display follows the current exhibition, so the techniques and objects on view change from one visit to the next.",
+      "operator": "The Max Berk Textile Collection is part of the City of Heidelberg’s Palatinate Museum. The museum posts its exhibition dates, admission details and tours.",
+      "history": "Heidelberg businessman Max Berk opened the collection in the former 1733 church in 1978. It now brings together historic textile skills, international fabrics and contemporary textile art.",
+      "features": [
+        "Baroque church and adjoining former rectory",
+        "Historic patchwork quilts",
+        "Changing textile exhibitions"
+      ],
+      "plan": "Choose your visit around the current exhibition. Start with an overview, then take time to compare seams, motifs and materials across several works.",
+      "photo": "Photograph the façade and adjoining rectory from Brahmsstraße. Ask which photography rules apply to the current exhibition before shooting indoors.",
+      "transport": "Bus 36 stops outside at Textilmuseum. From Schlierbach-Ziegelhausen S-Bahn station, cross the Neckar bridge on foot to the north bank.",
+      "access": "Opening follows the exhibition calendar. Contact the museum before visiting if steps or seating affect your plans.",
+      "hours": "During temporary exhibitions, Wednesday, Saturday and Sunday 1–6 pm. The museum posts closures between exhibitions.",
+      "tickets": "Standard admission €2.50, reduced €1.50. Admission is free for children and young people aged 16 and under. Check the museum for current special rates.",
+      "cultural": "Fabrics in a former church tell stories about making, use and fashion. In the quilt collection, construction techniques invite as much attention as imagery and design.",
+      "observe": "Read the overall quilt pattern first, then look for recurring seams, colour changes and joins between areas of fabric.",
+      "route": [
+        "Walk from the Textilmuseum stop to the former Baroque church.",
+        "Visit the temporary exhibition and compare details of several pieces.",
+        "After the exhibition, walk back to the bus stop or continue towards the Neckar bridge."
+      ],
+      "faq": [
+        [
+          "Is the museum open between exhibitions?",
+          "No. It opens during current temporary exhibitions."
+        ],
+        [
+          "Which stop is closest?",
+          "Textilmuseum on bus 36. From the S-Bahn station, use the walkway across the Neckar bridge."
+        ],
+        [
+          "How much does admission cost?",
+          "Standard admission is €2.50 and reduced admission is €1.50. Visitors aged 16 and under enter free."
+        ],
+        [
+          "Does the museum show every historic quilt all the time?",
+          "No. Pieces are chosen to suit the temporary exhibition. Check the museum’s website for the current subject."
+        ],
+        [
+          "Can I combine the visit with a walk by the river?",
+          "Yes. Walk from the museum to the Neckar bridge and cross on the way to the S-Bahn."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "马克斯·贝尔克纺织收藏馆",
+      "subtitle": "由巴洛克教堂改建的纺织博物馆",
+      "intro": "在齐格尔豪森的一座旧新教教堂里，可以欣赏布料、历史服饰与拼布被。展陈随临展主题调整，每次看展都有不同的工艺和作品可看。",
+      "operator": "马克斯·贝尔克纺织收藏馆属于海德堡市普法尔茨博物馆，展览日期、门票和导览由博物馆发布。",
+      "history": "海德堡实业家马克斯·贝尔克于 1978 年在这座建于 1733 年的旧教堂里设立收藏馆。馆藏涵盖历史纺织工艺、世界各地的织物及当代纺织艺术。",
+      "features": [
+        "巴洛克教堂和相连的旧牧师住宅",
+        "历史拼布被收藏",
+        "定期更换的纺织专题展"
+      ],
+      "plan": "出发前查看当期展览。入馆可先读主题介绍，再挑几件展品，静下来看接缝、图样和布料的组合。",
+      "photo": "从 Brahmsstraße 拍旧教堂外立面和相连的牧师住宅。馆内拍摄请按本期展览规定。",
+      "transport": "36 路公交在 Textilmuseum 站停靠，车站就在馆外。也可乘城铁到 Schlierbach-Ziegelhausen 站，步行过内卡河桥到北岸。",
+      "access": "博物馆开放随临展安排。如需了解台阶、休息座位等细节，出发前可联系馆方。",
+      "hours": "临展期间周三、周六及周日 13:00–18:00 开放。换展闭馆时间由馆方发布。",
+      "tickets": "普通票 2.50 欧元，优惠票 1.50 欧元。16 岁及以下免费。特殊展览的票价以馆方公告为准。",
+      "cultural": "展品在旧教堂内讲述织物的制作、使用与穿着史。拼布被既可看图案，也可留意布块组合和缝制方法。",
+      "observe": "先观察一床拼布被的大图案，再找重复的针脚、色彩变化和不同布块之间的接缝。",
+      "route": [
+        "在 Textilmuseum 站下车，到旧教堂入口。",
+        "看当期临展，挑选几件作品比较细部工艺。",
+        "参观后步行回公交站，或到内卡河桥看河景。"
+      ],
+      "faq": [
+        [
+          "两场临展之间也开放吗？",
+          "不开放，收藏馆在临展期间接待游客。"
+        ],
+        [
+          "离入口最近的是哪一站？",
+          "36 路公交的 Textilmuseum 站。也可从城铁站走过内卡河桥。"
+        ],
+        [
+          "门票多少钱？",
+          "普通票 2.50 欧元，优惠票 1.50 欧元，16 岁及以下免费。"
+        ],
+        [
+          "每床历史拼布被都常年展出吗？",
+          "不会。馆方按临展主题选出作品，出发前可先看网站上的当期展览。"
+        ],
+        [
+          "看完展适合走到河边吗？",
+          "适合。从馆内出来往内卡河桥走，经桥步行去城铁站。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "neuenheimer-marktplatz",
+    "area": "north",
+    "mapQuery": "Neuenheimer Marktplatz Ladenburger Straße Heidelberg",
+    "source": "https://www.heidelberg.de/wochenmarkt",
+    "address": "Ladenburger Straße / Lutherstraße, 69120 Heidelberg",
+    "duration": "25–50 min",
+    "photo": "Heidelberg Neuenheim Marktplatz.jpg",
+    "de": {
+      "name": "Neuenheimer Marktplatz",
+      "subtitle": "Wochenmarkt und Nachbarschaftsplatz nördlich des Neckars",
+      "intro": "An der Ecke Ladenburger Straße und Lutherstraße öffnet sich der Marktplatz mitten in Neuenheim. Mittwochs und samstags stehen hier Marktstände; an anderen Tagen lässt sich der Platz als kurzer Halt zwischen Viertel und Neckarufer nutzen.",
+      "operator": "Das Ordnungsamt der Stadt Heidelberg organisiert die städtischen Wochenmärkte und veröffentlicht Marktzeiten und zugelassene Warengruppen.",
+      "history": "Der Platz gehört zum kleinteilig bebauten Neuenheimer Stadtteilzentrum. Zusammen mit den Geschäften der Ladenburger Straße bildet er einen Schwerpunkt des Alltags im früheren Dorf.",
+      "features": [
+        "Wochenmarkt am Mittwoch und Samstag",
+        "Einkaufsmöglichkeiten im Viertel",
+        "Kurzer Fußweg zur Neckarwiese"
+      ],
+      "plan": "Vor dem Mittag kommen, eine Runde an den Ständen drehen und saisonale Lebensmittel für eine Pause am Fluss auswählen. Bei einem Besuch außerhalb der Marktzeiten lohnt der Blick auf den Platz und die angrenzenden Straßen.",
+      "photo": "Die Stände mit den Häusern am Platzrand im Hintergrund fotografieren. Für Nahaufnahmen von Personen am Stand vorher fragen.",
+      "transport": "Von der Haltestelle Brückenstraße in die Ladenburger Straße abbiegen. Vom Bismarckplatz aus geht es über die Theodor-Heuss-Brücke und zu Fuß ins Viertel.",
+      "access": "Der Platz ist ohne Eintritt erreichbar. Bei großem Andrang um die Stände außen herumgehen und auf die angrenzende Verkehrsfläche achten.",
+      "hours": "Der Platz ist öffentlich zugänglich. Wochenmarkt ist mittwochs und samstags von 7–13 Uhr.",
+      "tickets": "Für Platz und Marktbesuch gibt es keinen Eintritt. Einkäufe werden an den Ständen bezahlt.",
+      "cultural": "Das Angebot reicht je nach Stand und Jahreszeit von Obst und Gemüse bis zu Blumen. Ein Frühstückseinkauf zeigt, wie der Markt im Wohnviertel genutzt wird.",
+      "observe": "Vom Rand des Platzes sieht man die Anordnung der Stände am besten. Außerhalb der Marktzeiten fallen die kleinen Gassen und kurzen Wege stärker auf.",
+      "route": [
+        "Von der Brückenstraße über die Ladenburger Straße zum Platz gehen.",
+        "Eine Runde entlang der Marktstände drehen und für den Flussstopp einkaufen.",
+        "Über die Lutherstraße und Uferstraße Richtung Neckarwiese weitergehen."
+      ],
+      "faq": [
+        [
+          "Wann ist Wochenmarkt?",
+          "Mittwoch und Samstag von 7 bis 13 Uhr. Ferien- oder Feiertagsänderungen veröffentlicht die Stadt."
+        ],
+        [
+          "Ist das der Marktplatz neben der Heiliggeistkirche?",
+          "Nein. Der Neuenheimer Platz liegt am Nordufer. Der Altstadt-Marktplatz liegt südlich des Neckars."
+        ],
+        [
+          "Lässt sich der Platz gut mit einem Uferspaziergang verbinden?",
+          "Ja. Über die Lutherstraße geht es südwärts zur Uferstraße und zur Neckarwiese."
+        ],
+        [
+          "Wann ist ein guter Zeitpunkt für den Einkauf?",
+          "Vor dem Mittag bleibt Zeit zum Vergleichen, bevor die Marktstände gegen 13 Uhr schließen."
+        ],
+        [
+          "Was kann ich an einem Tag ohne Markt machen?",
+          "Auf dem Platz die Umgebung betrachten, dann entlang der Ladenburger Straße zu den Geschäften oder ans Neckarufer gehen."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Neuenheim Market Square",
+      "subtitle": "Neighbourhood square and produce market north of the Neckar",
+      "intro": "At the junction of Ladenburger Straße and Lutherstraße, the market square opens up in the middle of Neuenheim. Vendors set up on Wednesdays and Saturdays. On other days it makes a short stop between the neighbourhood streets and the Neckar.",
+      "operator": "The public order department of the City of Heidelberg organises municipal weekly markets and publishes their hours and permitted categories of goods.",
+      "history": "The square sits in the small-scale streets of central Neuenheim. Together with the shops of Ladenburger Straße, it forms an everyday centre in the former village.",
+      "features": [
+        "Wednesday and Saturday market",
+        "Neighbourhood shopping",
+        "Short walk to the Neckar meadow"
+      ],
+      "plan": "Arrive before midday, browse the stalls and choose seasonal food for a riverside break. Outside market hours, explore the square and its adjoining streets.",
+      "photo": "Frame the stalls with the buildings around the square behind them. Ask before taking close-up photographs of anyone at a stall.",
+      "transport": "From the Brückenstraße stop, turn into Ladenburger Straße. From Bismarckplatz, cross Theodor Heuss Bridge and walk into Neuenheim.",
+      "access": "Access to the square is free. When stalls are crowded, walk the outside edge and take care where local traffic meets the square.",
+      "hours": "The square is public. The weekly market runs Wednesdays and Saturdays, 7 am–1 pm.",
+      "tickets": "There is no charge to enter the square or market. Purchases are paid for at the individual stalls.",
+      "cultural": "Depending on the season and stallholder, the market offers produce, flowers and other goods. Shopping for breakfast is a simple way to see the market in everyday use.",
+      "observe": "The edge of the square is the best place to see the arrangement of the stalls. On quieter days the short surrounding streets become more apparent.",
+      "route": [
+        "Walk along Ladenburger Straße from Brückenstraße to the square.",
+        "Make a circuit of the stalls and pick up something for your river break.",
+        "Continue via Lutherstraße and Uferstraße towards Neckar Meadow."
+      ],
+      "faq": [
+        [
+          "When is the weekly market?",
+          "Wednesday and Saturday from 7 am to 1 pm. The city publishes any holiday schedule changes."
+        ],
+        [
+          "Is this the square by the Church of the Holy Spirit?",
+          "No. Neuenheim Market Square is north of the Neckar. The Old Town Market Square is on the south bank."
+        ],
+        [
+          "Can I combine the square with a riverside walk?",
+          "Yes. Follow Lutherstraße south to Uferstraße and the Neckar meadow."
+        ],
+        [
+          "When is a good time to shop?",
+          "Before midday, when there is time to compare stalls before they close around 1 pm."
+        ],
+        [
+          "What can I do on a day without a market?",
+          "Look around the square, then follow Ladenburger Straße to the shops or walk down to the river."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "诺伊恩海姆集市广场",
+      "subtitle": "内卡河北岸的街区广场与周市",
+      "intro": "Ladenburger Straße 和 Lutherstraße 交会的位置，就是诺伊恩海姆集市广场。周三和周六摊位在场地上排开，其他日子也适合在逛街区或走向河边的途中停一下。",
+      "operator": "海德堡市秩序管理部门组织市属周市，并发布市场时段和允许经营的商品种类。",
+      "history": "广场位于诺伊恩海姆中心一带尺度较小的街巷中，与 Ladenburger Straße 的沿街商铺共同服务当地居民。",
+      "features": [
+        "周三及周六街区市集",
+        "周边独立商铺",
+        "步行可到内卡河草坪"
+      ],
+      "plan": "上午到广场转一圈，挑选当季食物带到河边休息。没有市集的日子，可留意广场周围的店面和短街巷。",
+      "photo": "把摊位和广场边的建筑一起纳入画面。拍摊主或游客近景前先征得同意。",
+      "transport": "从 Brückenstraße 站下车，转进 Ladenburger Straße。也可从俾斯麦广场经特奥多尔·豪斯桥步行过河。",
+      "access": "广场免费进入。赶集人多时沿摊位外缘走，留意与广场相接的通行车道。",
+      "hours": "广场对公众开放，周市在周三、周六 7:00–13:00 举行。",
+      "tickets": "进广场和逛市集不收费，购物按摊位标价结算。",
+      "cultural": "市集商品随季节与摊主而变，常见有果蔬、花卉和其他农产品。买份早餐就能感受周市如何融入本地居民的日常。",
+      "observe": "在广场边看摊位排列最清楚。非市集日，人少时更能看出广场和几条相邻街巷之间的关系。",
+      "route": [
+        "从 Brückenstraße 沿 Ladenburger Straße 走进广场。",
+        "沿摊位走一圈，挑选适合带到河边的食物。",
+        "沿 Lutherstraße 和 Uferstraße 去内卡河草坪。"
+      ],
+      "faq": [
+        [
+          "周市什么时候开？",
+          "周三和周六 7:00–13:00，节假日变动以海德堡市公告为准。"
+        ],
+        [
+          "这是圣灵教堂旁的集市广场吗？",
+          "不是。诺伊恩海姆集市广场位于北岸，圣灵教堂旁的老城集市广场在南岸。"
+        ],
+        [
+          "逛完可以走到河边吗？",
+          "可以，沿 Lutherstraße 朝南走，经 Uferstraße 可到内卡河草坪。"
+        ],
+        [
+          "几点去逛比较从容？",
+          "午前到达，有时间货比几家，也离约 13:00 收摊还有余量。"
+        ],
+        [
+          "没有市集的日子还能做什么？",
+          "看看广场及周围街屋，再沿 Ladenburger Straße 逛商铺，或下到河边散步。"
+        ]
+      ]
+    }
+  }
+]

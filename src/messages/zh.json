@@ -419,9 +419,10 @@
     "ctaHint": "含距离、门票与游览贴士"
   },
   "attractions": {
+    "areas": {"oldtown": "老城与城堡山", "north": "内卡河北岸与圣山", "outer": "海德堡其他街区与山地", "daytrip": "从海德堡出发的一日游"},
     "meta": {
-      "title": "海德堡必去景点：Top 6 攻略与实用贴士 2026",
-      "description": "海德堡必去景点一览：海德堡城堡、王座山、哲学家小径、老城区等——含与老桥的距离、门票信息与游览贴士。"
+      "title": "海德堡老桥周边景点｜老城、内卡河岸与博物馆",
+      "description": "按老城、内卡河北岸与海德堡其他街区查找景点，查看各地的实景照片、地图、开放信息与到达方式。"
     },
     "badge": "海德堡旅行指南",
     "title": "老桥周边的海德堡必去景点",
@@ -644,7 +645,40 @@
   "accessibility": { "language": "切换语言", "theme": "切换主题外观", "closeGallery": "关闭图片画廊", "previousPhoto": "上一张照片", "nextPhoto": "下一张照片", "photoAltSuffix": "德国海德堡老桥", "galleryFallback": "海德堡老桥", "cookieToggle": "切换 Cookie 设置：{label}", "mapFrame": "Google 地图－海德堡老桥" },
   "siteUi": { "since": "自 1284 年起", "notFoundTitle": "页面不存在", "notFoundText": "无法访问该页面地址。", "notFoundHome": "返回首页" },
   "moreSights": [ { "slug": "brueckentor", "name": "海德堡老桥门", "distance": "老桥入口", "desc": "守护内卡河畔的历史双塔城门。" }, { "slug": "brueckenaffe", "name": "海德堡桥猴", "distance": "老桥门旁", "desc": "老桥入口的著名青铜雕塑与拍照地标。" }, { "slug": "jesuitenkirche", "name": "耶稣会教堂", "distance": "老城区", "desc": "大学广场附近明亮而庄严的巴洛克教堂。" }, { "slug": "studentenkarzer", "name": "学生禁闭室", "distance": "大学街区", "desc": "保留历史学生涂鸦的大学禁闭室。" } ],
+  "nearbyAttractions": {
+    "photos": "景点实景照片",
+    "title": "周边游览",
+    "all": "查看全部周边景点",
+    "about": "关于{name}",
+    "directions": "在 Google 地图查看{name}"
+  },
   "guideUi": {
+    "kind": "景点类型",
+    "area": "游览区域",
+    "visitorNotes": "查看参观须知",
+    "types": {
+      "square": "广场",
+      "church": "教堂",
+      "monument": "历史地标",
+      "museum": "博物馆或纪念馆",
+      "castle": "城堡或宫殿",
+      "outdoors": "步道与公共绿地",
+      "viewpoint": "观景点",
+      "quarter": "历史街区",
+      "monastery": "修道院或遗址",
+      "building": "历史建筑",
+      "science": "天文参访场馆",
+      "cemetery": "历史墓园",
+      "familyPark": "家庭游乐园"
+    },
+    "stayByArea": {
+      "oldtown": "住在老城主街附近，适合把这里与老桥、老城博物馆安排在同一天。若拖行李，先确认酒店入口是否在步行区。",
+      "north": "住在诺伊恩海姆，可从河北岸安排河边散步和圣山行程。晚上想在老城用餐，可把跨河步行算进返程。",
+      "outer": "若有几天要往返不同街区，选择中央车站附近作落脚点。去王座山时，再按当天计划选择由老城换缆车或查公交。",
+      "daytrip": "以海德堡为住宿基地，适合把这里安排为单独的一日行程。若打算晚餐后才离开，先查返回市区的最后几班车。"
+    },
+    "transitPlanner": "在 VRN 查询公交与列车班次",
+    "operator": "管理或维护主体",
     "back": "全部周边景点",
     "explore": "探索景点",
     "tips": "游览建议",
@@ -653,7 +687,7 @@
     "basic": "基本资料",
     "location": "所在地",
     "time": "建议停留",
-    "access": "开放与门票",
+    "access": "现场通行条件",
     "check": "请以现场最新公告为准",
     "history": "历史与建筑特色",
     "route": "步行路线",
